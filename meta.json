@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T20:31:26+08:00",
+  "generated_at": "2026-11-29T13:57:09+08:00",
   "counts": {
     "published": 21,
     "ongoing": 11,
     "upcoming": 1,
     "unknown": 9,
-    "total_db": 407,
+    "total_db": 409,
     "all_cities": {
-      "published": 204,
-      "ongoing": 141,
-      "upcoming": 54,
+      "published": 193,
+      "ongoing": 134,
+      "upcoming": 50,
       "unknown": 9
     }
   },
@@ -20,6 +20,6 @@
     "channels": 1,
     "new": 0,
     "blocked": 1,
-    "seconds": 84
+    "seconds": 166
   }
 }
