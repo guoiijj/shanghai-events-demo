@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T15:11:40+08:00",
+  "generated_at": "2026-11-30T15:16:13+08:00",
   "city_count": 75,
-  "total_published": 181,
+  "total_published": 185,
   "cities": [
     {
       "code": "sh",
@@ -74,6 +74,16 @@
       "unknown": 0
     },
     {
+      "code": "xa",
+      "name": "西安",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 10,
+      "ongoing": 4,
+      "upcoming": 6,
+      "unknown": 0
+    },
+    {
       "code": "qd",
       "name": "青岛",
       "tier": 2,
@@ -111,16 +121,6 @@
       "published": 6,
       "ongoing": 5,
       "upcoming": 1,
-      "unknown": 0
-    },
-    {
-      "code": "xa",
-      "name": "西安",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 6,
-      "ongoing": 3,
-      "upcoming": 3,
       "unknown": 0
     },
     {
