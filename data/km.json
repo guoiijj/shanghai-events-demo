@@ -75,7 +75,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-01"
+    "last_verified": "2026-11-25"
   },
   {
     "id": "6c9e19fcbe8f",
@@ -102,32 +102,6 @@
       "昆明·免费活动"
     ],
     "last_verified": "2026-11-25"
-  },
-  {
-    "id": "d3f04acfb6e3",
-    "title": "云南省博物馆长期展览活动",
-    "category": "exhibition",
-    "sub_tags": [
-      "文物展"
-    ],
-    "start_time": "2024-04-19",
-    "end_time": "2026-12-31",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "云南省博物馆",
-    "address": "云南省昆明市官渡区广福路6393号",
-    "price_info": null,
-    "description": "云南省博物馆是一个综合性博物馆,截止至2021年11月15日，云南省博物馆馆藏文物230118件，其中一级文物509件，二级文物1396件，三级文物12432件。",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 30,
-    "days_to_start": -956,
-    "source_url": "https://km.bendibao.com/xiuxian/2024419/84148.shtm",
-    "source_count": 1,
-    "source_names": [
-      "昆明·展览"
-    ],
-    "last_verified": "2026-12-01"
   },
   {
     "id": "f2e9b6d23302",
@@ -177,7 +151,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-01"
+    "last_verified": "2026-11-25"
   },
   {
     "id": "cb37860b859b",
@@ -280,32 +254,6 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-11-25"
-  },
-  {
-    "id": "d49fa009f21c",
-    "title": "公益电影放映会《屋顶足球》",
-    "category": "exhibition",
-    "sub_tags": [
-      "影展"
-    ],
-    "start_time": "2026-12-06",
-    "end_time": "2026-12-06",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "五华区图书馆",
-    "address": "云南省昆明市西山区东寺街114号",
-    "price_info": null,
-    "description": "五华区图书馆免费放映公益电影《屋顶足球》，可到馆观影",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 5,
-    "days_to_start": 5,
-    "source_url": "https://km.bendibao.com/xiuxian/20261130/108829.shtm",
-    "source_count": 1,
-    "source_names": [
-      "昆明·展览"
-    ],
-    "last_verified": "2026-12-01"
   },
   {
     "id": "3aea529f8483",
