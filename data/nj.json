@@ -16,14 +16,14 @@
     "description": "国内知名的赏枫胜地。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 17,
-    "days_to_start": -44,
+    "days_left": 15,
+    "days_to_start": -46,
     "source_url": "http://nj.bendibao.com/xiuxian/2025113/177044.shtm",
     "source_count": 2,
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "da73fc257335",
@@ -42,14 +42,14 @@
     "description": "江苏省13市篮球联赛",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 30,
-    "days_to_start": -91,
+    "days_left": 28,
+    "days_to_start": -93,
     "source_url": "http://nj.bendibao.com/xiuxian/2026130/178846.shtm",
     "source_count": 8,
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "279b7be16d30",
@@ -68,13 +68,143 @@
     "description": "亲历校园风采，在最美春光里漫步百年学府。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 30,
-    "days_to_start": -334,
+    "days_left": 28,
+    "days_to_start": -336,
     "source_url": "http://nj.bendibao.com/xiuxian/2026327/179649.shtm",
     "source_count": 2,
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "8f224b387469",
+    "title": "南京·NEXT特摄同人only3.0",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2026-12-19",
+    "end_time": "2026-12-19",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上秦淮国际文化交流中心",
+    "address": null,
+    "price_info": null,
+    "description": "10000㎡超大场地，逛展宽松不拥挤，地铁站往返场地设有免费接驳班车!",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 16,
+    "days_to_start": 16,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261130/184424.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·免费活动"
+    ],
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "08459fc1c88d",
+    "title": "南京·米家同人ONLY2.0初雪序章",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2026-12-19",
+    "end_time": "2026-12-19",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "南京六角广场",
+    "address": "南京市玄武区玄武大道6号",
+    "price_info": null,
+    "description": "3000+㎡室内空间，凭手环自由出入，商场有空调，主办方提供暖宝宝",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 16,
+    "days_to_start": 16,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261130/184425.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·免费活动"
+    ],
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "b253f0674fde",
+    "title": "南京·XJ米家同人only",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2026-12-19",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "环亚凯瑟琳广场",
+    "address": "玄武区北京东路1号（鼓楼地铁站4B口步行440米）",
+    "price_info": null,
+    "description": "12.19/12.20生日的朋友们，现场还有蛋糕分享快乐哦！",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 17,
+    "days_to_start": 16,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261130/184427.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·免费活动"
+    ],
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "3d930e015e12",
+    "title": "南京·THO同人only9·国潮来袭",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2026-12-20",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "御和圆大酒店",
+    "address": null,
+    "price_info": null,
+    "description": "COS红美铃可以免票入场",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 17,
+    "days_to_start": 17,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261130/184426.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·免费活动"
+    ],
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "1d3b694941c1",
+    "title": "慢游小镇跨年嘉年华",
+    "category": "other",
+    "sub_tags": [
+      "音乐节"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "南京高淳国际慢城",
+    "address": "南京市高淳区桠溪街道生态路6号",
+    "price_info": null,
+    "description": "跨年音乐嘉年华，两天室外舞台免费预约，室内LIVEHOUSE专场汇聚多支乐队，还有神秘嘉宾空降",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 29,
+    "days_to_start": 28,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261130/184423.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·免费活动"
+    ],
+    "last_verified": "2026-12-02"
   }
 ]

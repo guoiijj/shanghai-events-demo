@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T20:32:35+08:00",
+  "generated_at": "2026-12-03T21:51:36+08:00",
   "city_count": 75,
-  "total_published": 163,
+  "total_published": 167,
   "cities": [
     {
       "code": "sh",
       "name": "上海",
       "tier": 1,
       "tier_label": "一线",
-      "published": 18,
-      "ongoing": 8,
+      "published": 19,
+      "ongoing": 9,
       "upcoming": 1,
       "unknown": 9
     },
@@ -84,6 +84,16 @@
       "unknown": 0
     },
     {
+      "code": "nj",
+      "name": "南京",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 8,
+      "ongoing": 3,
+      "upcoming": 5,
+      "unknown": 0
+    },
+    {
       "code": "cd",
       "name": "成都",
       "tier": 2,
@@ -108,18 +118,8 @@
       "name": "武汉",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 5,
-      "ongoing": 5,
-      "upcoming": 0,
-      "unknown": 0
-    },
-    {
-      "code": "nj",
-      "name": "南京",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 3,
-      "ongoing": 3,
+      "published": 4,
+      "ongoing": 4,
       "upcoming": 0,
       "unknown": 0
     },
@@ -224,16 +224,6 @@
       "unknown": 0
     },
     {
-      "code": "wx",
-      "name": "无锡",
-      "tier": 3,
-      "tier_label": "二线",
-      "published": 3,
-      "ongoing": 1,
-      "upcoming": 2,
-      "unknown": 0
-    },
-    {
       "code": "zh",
       "name": "珠海",
       "tier": 3,
@@ -256,6 +246,16 @@
     {
       "code": "ty",
       "name": "太原",
+      "tier": 3,
+      "tier_label": "二线",
+      "published": 2,
+      "ongoing": 1,
+      "upcoming": 1,
+      "unknown": 0
+    },
+    {
+      "code": "wx",
+      "name": "无锡",
       "tier": 3,
       "tier_label": "二线",
       "published": 2,
