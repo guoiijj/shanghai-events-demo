@@ -1,27 +1,28 @@
 [
   {
-    "id": "90cc66d96a29",
-    "title": "东莞厚街汽车文化嘉年华",
-    "category": "market",
+    "id": "6729bd79badd",
+    "title": "2026粤港澳大湾区海洋运动会环岛公路自行车比赛",
+    "category": "other",
     "sub_tags": [
-      "综合市集"
+      "田径比赛"
     ],
-    "start_time": "2026-11-27",
-    "end_time": "2026-12-04",
+    "start_time": "2026-12-05",
+    "end_time": "2026-12-05",
     "time_detail": null,
     "is_time_fuzzy": false,
-    "location_name": "厚街体育馆",
-    "address": "东莞市厚街镇寮厦新村北路附近",
+    "location_name": "东莞市滨海湾新区管委会",
+    "address": "东莞市滨海湾新区湾区1号",
     "price_info": null,
-    "description": "新车齐亮相、购车福利、非遗展演、百款特色美食和趣味游乐项目",
+    "description": "竞赛组在绕圈中比拼速度与耐力，骑游组在骑行上感受城市风光与活力。",
     "confidence": 0.9,
     "status": "ongoing",
     "days_left": 0,
-    "days_to_start": -7,
-    "source_url": "https://dg.bendibao.com/xiuxian/20261123/183857.shtm",
-    "source_count": 1,
+    "days_to_start": 0,
+    "source_url": "http://dg.bendibao.com/xiuxian/20261117/183810.shtm",
+    "source_count": 4,
     "source_names": [
-      "东莞·免费活动"
+      "东莞·免费活动",
+      "东莞·周末活动"
     ],
     "last_verified": "2026-11-30"
   },
@@ -42,9 +43,35 @@
     "description": "集中展示粮油、蔬菜、香蕉、特色花卉和水生植物5大类365个特色品种。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 7,
-    "days_to_start": -6,
+    "days_left": 6,
+    "days_to_start": -7,
     "source_url": "https://dg.bendibao.com/xiuxian/20261127/183909.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-11-30"
+  },
+  {
+    "id": "bea2b07aea3b",
+    "title": "东莞宠物与渔业活动免费开放活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "景区开放"
+    ],
+    "start_time": "2026-12-05",
+    "end_time": "2026-12-13",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "东莞市动物疫病预防控制中心同沙基地",
+    "address": null,
+    "price_info": null,
+    "description": "探秘爬宠、莞产鳗鱼和锦鲤，宠物与渔业活动免费开放",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 8,
+    "days_to_start": 0,
+    "source_url": "https://dg.bendibao.com/xiuxian/20261127/183915.shtm",
     "source_count": 1,
     "source_names": [
       "东莞·周末活动"
@@ -68,63 +95,10 @@
     "description": "看晚会、听讲座、逛市集…",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 27,
-    "days_to_start": -337,
+    "days_left": 26,
+    "days_to_start": -338,
     "source_url": "http://dg.bendibao.com/xiuxian/2025626/177529.shtm",
     "source_count": 2,
-    "source_names": [
-      "东莞·周末活动"
-    ],
-    "last_verified": "2026-11-30"
-  },
-  {
-    "id": "6729bd79badd",
-    "title": "2026粤港澳大湾区海洋运动会环岛公路自行车比赛",
-    "category": "other",
-    "sub_tags": [
-      "田径比赛"
-    ],
-    "start_time": "2026-12-05",
-    "end_time": "2026-12-05",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "东莞市滨海湾新区管委会",
-    "address": "东莞市滨海湾新区湾区1号",
-    "price_info": null,
-    "description": "竞赛组在绕圈中比拼速度与耐力，骑游组在骑行上感受城市风光与活力。",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 1,
-    "days_to_start": 1,
-    "source_url": "http://dg.bendibao.com/xiuxian/20261117/183810.shtm",
-    "source_count": 4,
-    "source_names": [
-      "东莞·免费活动",
-      "东莞·周末活动"
-    ],
-    "last_verified": "2026-11-30"
-  },
-  {
-    "id": "bea2b07aea3b",
-    "title": "东莞宠物与渔业活动免费开放活动",
-    "category": "exhibition",
-    "sub_tags": [
-      "景区开放"
-    ],
-    "start_time": "2026-12-05",
-    "end_time": "2026-12-13",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "东莞市动物疫病预防控制中心同沙基地",
-    "address": null,
-    "price_info": null,
-    "description": "探秘爬宠、莞产鳗鱼和锦鲤，宠物与渔业活动免费开放",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 9,
-    "days_to_start": 1,
-    "source_url": "https://dg.bendibao.com/xiuxian/20261127/183915.shtm",
-    "source_count": 1,
     "source_names": [
       "东莞·周末活动"
     ],

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T20:31:59+08:00",
+  "generated_at": "2026-12-05T01:09:17+08:00",
   "city_count": 75,
-  "total_published": 167,
+  "total_published": 168,
   "cities": [
     {
       "code": "sh",
@@ -18,8 +18,8 @@
       "name": "广州",
       "tier": 1,
       "tier_label": "一线",
-      "published": 11,
-      "ongoing": 8,
+      "published": 12,
+      "ongoing": 9,
       "upcoming": 3,
       "unknown": 0
     },
@@ -59,8 +59,8 @@
       "tier": 2,
       "tier_label": "新一线",
       "published": 13,
-      "ongoing": 7,
-      "upcoming": 6,
+      "ongoing": 8,
+      "upcoming": 5,
       "unknown": 0
     },
     {
@@ -69,8 +69,8 @@
       "tier": 2,
       "tier_label": "新一线",
       "published": 10,
-      "ongoing": 4,
-      "upcoming": 6,
+      "ongoing": 6,
+      "upcoming": 4,
       "unknown": 0
     },
     {
@@ -99,8 +99,18 @@
       "tier": 2,
       "tier_label": "新一线",
       "published": 6,
-      "ongoing": 5,
-      "upcoming": 1,
+      "ongoing": 6,
+      "upcoming": 0,
+      "unknown": 0
+    },
+    {
+      "code": "qd",
+      "name": "青岛",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 6,
+      "ongoing": 4,
+      "upcoming": 2,
       "unknown": 0
     },
     {
@@ -108,9 +118,9 @@
       "name": "东莞",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 5,
-      "ongoing": 3,
-      "upcoming": 2,
+      "published": 4,
+      "ongoing": 4,
+      "upcoming": 0,
       "unknown": 0
     },
     {
@@ -121,16 +131,6 @@
       "published": 4,
       "ongoing": 4,
       "upcoming": 0,
-      "unknown": 0
-    },
-    {
-      "code": "qd",
-      "name": "青岛",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 3,
-      "ongoing": 2,
-      "upcoming": 1,
       "unknown": 0
     },
     {
@@ -198,9 +198,9 @@
       "name": "南昌",
       "tier": 3,
       "tier_label": "二线",
-      "published": 22,
-      "ongoing": 8,
-      "upcoming": 14,
+      "published": 20,
+      "ongoing": 7,
+      "upcoming": 13,
       "unknown": 0
     },
     {
@@ -239,8 +239,8 @@
       "tier": 3,
       "tier_label": "二线",
       "published": 2,
-      "ongoing": 0,
-      "upcoming": 2,
+      "ongoing": 1,
+      "upcoming": 1,
       "unknown": 0
     },
     {
