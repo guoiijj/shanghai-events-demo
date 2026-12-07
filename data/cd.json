@@ -23,7 +23,8 @@
     "source_names": [
       "成都·周末活动"
     ],
-    "last_verified": "2026-12-01"
+    "last_verified": "2026-12-01",
+    "organizer": "成都博物馆"
   },
   {
     "id": "8850f60d7f8f",
@@ -49,32 +50,7 @@
     "source_names": [
       "成都·周末活动"
     ],
-    "last_verified": "2026-11-25"
-  },
-  {
-    "id": "f214c160bd8b",
-    "title": "2026/2027第二届川超",
-    "category": "exhibition",
-    "sub_tags": [
-      "球赛"
-    ],
-    "start_time": "2026-11-21",
-    "end_time": "2027-07-31",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "双流体育中心体育场",
-    "address": "成都市双流区东升街办白河路延伸段双流体育中心双流区体育局附近",
-    "price_info": null,
-    "description": "四川省城市足球联赛第二届，21支市州代表队分三组主客场双循环，揭幕战德阳赛区开打，实名制购票入场，购票可获赠观察豆",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 236,
-    "days_to_start": -16,
-    "source_url": "https://cd.bendibao.com/xiuxian/20261116/215931.shtm",
-    "source_count": 1,
-    "source_names": [
-      "成都·周末活动"
-    ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "成都交子大道天府双塔"
   }
 ]

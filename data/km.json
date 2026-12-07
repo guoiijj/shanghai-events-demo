@@ -23,7 +23,8 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "昆明植物园"
   },
   {
     "id": "45a3c6be01c7",
@@ -49,7 +50,8 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "呈贡文体中心"
   },
   {
     "id": "6c9e19fcbe8f",
@@ -75,7 +77,8 @@
     "source_names": [
       "昆明·免费活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "昆明植物园"
   },
   {
     "id": "f2e9b6d23302",
@@ -99,7 +102,8 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "金马碧鸡坊"
   },
   {
     "id": "206b7eec8436",
@@ -125,7 +129,8 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "云南省博物馆"
   },
   {
     "id": "cb37860b859b",
@@ -151,33 +156,8 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25"
-  },
-  {
-    "id": "6e9267cef092",
-    "title": "2026—2027赛季中国排球超级联赛云南赛区（云南经济管理学院安宁校区主场）",
-    "category": "other",
-    "sub_tags": [
-      "球赛"
-    ],
-    "start_time": "2026-11-28",
-    "end_time": "2027-03-07",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "云南经济管理学院",
-    "address": "安宁校区地址：云南省昆明安宁市职教园区麒麟路17号 昆明校区地址：云南省昆明市五华区海屯路296号",
-    "price_info": null,
-    "description": "国家级排球联赛主场时隔三十年重返昆明，17场主场赛事全程免费观赛，需提前扫码预约，座位先到先得",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 90,
-    "days_to_start": -9,
-    "source_url": "https://km.bendibao.com/xiuxian/20261123/108689.shtm",
-    "source_count": 1,
-    "source_names": [
-      "昆明·免费活动"
-    ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "昆明双桥夜市"
   },
   {
     "id": "5c7fe65db2c5",
@@ -201,85 +181,8 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25"
-  },
-  {
-    "id": "3aea529f8483",
-    "title": "Schoolgirl byebye 2026巡演",
-    "category": "exhibition",
-    "sub_tags": [
-      "livehouse"
-    ],
-    "start_time": "2026-12-11",
-    "end_time": "2026-12-11",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "MODERNSKY LAB",
-    "address": "云南省昆明市西山区滇池路569号南亚风情newmall3楼",
-    "price_info": null,
-    "description": "氤氲梦幻吉他音墙，温柔治愈的 indie pop 现场，唱响《傍晚去太子湾吗》等金曲，诉说细腻浪漫心事，沉浸式感受松弛柔软氛围。",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 4,
-    "days_to_start": 4,
-    "source_url": "http://km.bendibao.com/xiuxian/20261026/108296.shtm",
-    "source_count": 2,
-    "source_names": [
-      "昆明·周末活动"
-    ],
-    "last_verified": "2026-11-25"
-  },
-  {
-    "id": "32bba31ad4e2",
-    "title": "布衣乐队《云起时》巡演昆明站",
-    "category": "exhibition",
-    "sub_tags": [
-      "livehouse"
-    ],
-    "start_time": "2026-12-23",
-    "end_time": "2026-12-23",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "昆明空格现场(新迎店)",
-    "address": "昆明市盘龙区东华街道办事处白云路168号瑞鼎城悦容汇购物公园B1008B-1号商铺",
-    "price_info": null,
-    "description": "2026年布衣乐队《云起时》巡演昆明站来袭啦！其中将于昆明市空格现场(新迎店)举办。",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 16,
-    "days_to_start": 16,
-    "source_url": "http://km.bendibao.com/xiuxian/20261026/108288.shtm",
-    "source_count": 2,
-    "source_names": [
-      "昆明·周末活动"
-    ],
-    "last_verified": "2026-11-25"
-  },
-  {
-    "id": "8d04841ed967",
-    "title": "丢火车2026“萨尔图”系列专场昆明站",
-    "category": "other",
-    "sub_tags": [
-      "livehouse"
-    ],
-    "start_time": "2027-01-17",
-    "end_time": "2027-01-17",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "MODERNSKY LAB",
-    "address": "云南省昆明市西山区滇池路569号南亚风情newmall3楼",
-    "price_info": null,
-    "description": "丢火车2026“萨尔图”系列昆明站专场来袭！",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 41,
-    "days_to_start": 41,
-    "source_url": "https://km.bendibao.com/xiuxian/20261123/108685.shtm",
-    "source_count": 1,
-    "source_names": [
-      "昆明·免费活动"
-    ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "昆明融创海世界"
   },
   {
     "id": "6392a8ae8ceb",
@@ -305,6 +208,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "云南省昆明滇池国际会展中心"
   }
 ]

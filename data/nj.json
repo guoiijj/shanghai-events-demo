@@ -23,33 +23,8 @@
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-12-02"
-  },
-  {
-    "id": "da73fc257335",
-    "title": "2026江苏省城市篮球联赛",
-    "category": "exhibition",
-    "sub_tags": [
-      "球赛"
-    ],
-    "start_time": "2026-09-01",
-    "end_time": "2026-12-31",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "南京奥体中心体育馆",
-    "address": "江苏省南京市建邺区兴隆街道江东中路222号",
-    "price_info": null,
-    "description": "江苏省13市篮球联赛",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 24,
-    "days_to_start": -97,
-    "source_url": "http://nj.bendibao.com/xiuxian/2026130/178846.shtm",
-    "source_count": 8,
-    "source_names": [
-      "南京·周末活动"
-    ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-02",
+    "organizer": "南京栖霞山风景名胜区"
   },
   {
     "id": "279b7be16d30",
@@ -75,7 +50,8 @@
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-02",
+    "organizer": "南京大学"
   },
   {
     "id": "8f224b387469",
@@ -101,7 +77,8 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-02",
+    "organizer": "上秦淮国际文化交流中心"
   },
   {
     "id": "08459fc1c88d",
@@ -127,7 +104,8 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-02",
+    "organizer": "南京六角广场"
   },
   {
     "id": "b253f0674fde",
@@ -153,7 +131,8 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-02",
+    "organizer": "环亚凯瑟琳广场"
   },
   {
     "id": "3d930e015e12",
@@ -179,32 +158,7 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-02"
-  },
-  {
-    "id": "1d3b694941c1",
-    "title": "慢游小镇跨年嘉年华",
-    "category": "other",
-    "sub_tags": [
-      "音乐节"
-    ],
-    "start_time": "2026-12-31",
-    "end_time": "2027-01-01",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "南京高淳国际慢城",
-    "address": "南京市高淳区桠溪街道生态路6号",
-    "price_info": null,
-    "description": "跨年音乐嘉年华，两天室外舞台免费预约，室内LIVEHOUSE专场汇聚多支乐队，还有神秘嘉宾空降",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 25,
-    "days_to_start": 24,
-    "source_url": "https://nj.bendibao.com/xiuxian/20261130/184423.shtm",
-    "source_count": 1,
-    "source_names": [
-      "南京·免费活动"
-    ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-02",
+    "organizer": "御和圆大酒店"
   }
 ]

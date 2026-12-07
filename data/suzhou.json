@@ -23,7 +23,8 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "太湖国际会议中心"
   },
   {
     "id": "98e869bb11d5",
@@ -49,7 +50,8 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "苏州湾阅湖台"
   },
   {
     "id": "59056ed203b8",
@@ -75,7 +77,8 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "太湖国际会议中心南广场"
   },
   {
     "id": "bb67bfb08feb",
@@ -101,7 +104,8 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "大渔湾湖滨风情商业街"
   },
   {
     "id": "ca96556df549",
@@ -127,59 +131,8 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-12-01"
-  },
-  {
-    "id": "4fc69ee7291f",
-    "title": "苏州万象天地奇想剧场",
-    "category": "exhibition",
-    "sub_tags": [
-      "灯光秀"
-    ],
-    "start_time": "2026-11-16",
-    "end_time": "2027-01-15",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "苏州万象天地",
-    "address": "姑苏区金阊街道枫桥路36号",
-    "price_info": null,
-    "description": "「奇想马戏团」，戏台已搭好，灯光已亮！",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 39,
-    "days_to_start": -21,
-    "source_url": "https://suzhou.bendibao.com/xiuxian/20261119/140006.shtm",
-    "source_count": 1,
-    "source_names": [
-      "苏州·周末活动"
-    ],
-    "last_verified": "2026-11-25"
-  },
-  {
-    "id": "28aa72585dde",
-    "title": "26-27学年西浦本科校园开放日",
-    "category": "exhibition",
-    "sub_tags": [
-      "高校开放"
-    ],
-    "start_time": "2026-11-21",
-    "end_time": "2027-05-02",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "西交利物浦大学",
-    "address": "工业园区仁爱路111号(南京大学苏州研究院对面)",
-    "price_info": null,
-    "description": "实地探访西浦校园，含招生宣讲、校友分享、院系咨询及实验室与校园参观，部分学院另设专场活动",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 146,
-    "days_to_start": -16,
-    "source_url": "https://suzhou.bendibao.com/xiuxian/20261118/139997.shtm",
-    "source_count": 1,
-    "source_names": [
-      "苏州·周末活动"
-    ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-12-01",
+    "organizer": "昆山戏曲百戏博物馆"
   },
   {
     "id": "4c74ee388f2a",
@@ -205,33 +158,8 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25"
-  },
-  {
-    "id": "b195ea4f7229",
-    "title": "苏州流行摇滚民谣跨年演唱会",
-    "category": "exhibition",
-    "sub_tags": [
-      "livehouse"
-    ],
-    "start_time": "2026-12-31",
-    "end_time": "2027-01-01",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "山丘livehouse红唐店",
-    "address": "苏州市虎丘区滨河路999号喜年生活广场西侧一楼(近淮海街)",
-    "price_info": null,
-    "description": "跨年一起来听演唱会！新年快乐",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 25,
-    "days_to_start": 24,
-    "source_url": "http://suzhou.bendibao.com/xiuxian/2026108/139445.shtm",
-    "source_count": 2,
-    "source_names": [
-      "苏州·周末活动"
-    ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "常熟国际博览中心"
   },
   {
     "id": "ed4e2a60d06f",
@@ -257,7 +185,8 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "苏州盒马NB昆山碧乐时光店"
   },
   {
     "id": "b9aa308c4c98",
@@ -283,7 +212,8 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "木渎影视城会展中心"
   },
   {
     "id": "0441aec87231",
@@ -309,6 +239,7 @@
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25"
+    "last_verified": "2026-11-25",
+    "organizer": "花桥国际博览中心"
   }
 ]

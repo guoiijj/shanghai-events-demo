@@ -23,7 +23,8 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "长沙博物馆"
   },
   {
     "id": "6e70abe06852",
@@ -49,31 +50,8 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07"
-  },
-  {
-    "id": "147db55f6938",
-    "title": "2026年长沙全年体育赛事活动安排",
-    "category": "exhibition",
-    "sub_tags": [],
-    "start_time": "2026-01-01",
-    "end_time": "2026-12-31",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "长沙",
-    "address": null,
-    "price_info": null,
-    "description": "长沙2026年体育赛事活动汇总",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 24,
-    "days_to_start": -340,
-    "source_url": "http://cs.bendibao.com/xiuxian/202617/132119.shtm",
-    "source_count": 2,
-    "source_names": [
-      "长沙·周末活动"
-    ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "扬帆夜市"
   },
   {
     "id": "2bcc1526c479",
@@ -99,7 +77,8 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "四方坪夜市"
   },
   {
     "id": "4700db8e3ef6",
@@ -123,7 +102,8 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "坡子街派出所"
   },
   {
     "id": "3de016032b4c",
@@ -147,7 +127,8 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "长沙非物质文化遗产馆"
   },
   {
     "id": "d815fb07a152",
@@ -173,7 +154,8 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "杜甫江阁"
   },
   {
     "id": "4837adc8c7e1",
@@ -197,7 +179,8 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "湖南自修大学旧址"
   },
   {
     "id": "cacae8f6e359",
@@ -221,7 +204,8 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "新民学会旧址"
   },
   {
     "id": "171a3118ac65",
@@ -247,6 +231,7 @@
     "source_names": [
       "长沙·免费活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "长沙国际会展中心"
   }
 ]

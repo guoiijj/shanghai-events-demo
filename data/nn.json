@@ -21,7 +21,8 @@
     "source_names": [
       "南宁·周末活动"
     ],
-    "last_verified": "2026-11-21"
+    "last_verified": "2026-11-21",
+    "organizer": "南宁大明山"
   },
   {
     "id": "9e2089496cc3",
@@ -47,84 +48,7 @@
     "source_names": [
       "南宁·周末活动"
     ],
-    "last_verified": "2026-11-21"
-  },
-  {
-    "id": "e1f8dd79a15f",
-    "title": "2026海龟先生巡演南宁站",
-    "category": "exhibition",
-    "sub_tags": [
-      "livehouse"
-    ],
-    "start_time": "2026-12-19",
-    "end_time": "2026-12-19",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "南宁福馆Full House",
-    "address": "南宁市青秀区金浦路23号民歌湖广场地演剧场",
-    "price_info": null,
-    "description": "海龟先生新专辑《假如春天来临，》巡演南宁站，现场演绎九首新歌，以摇滚乐重新集结",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 12,
-    "days_to_start": 12,
-    "source_url": "https://nn.bendibao.com/xiuxian/2026116/80834.shtm",
-    "source_count": 1,
-    "source_names": [
-      "南宁·周末活动"
-    ],
-    "last_verified": "2026-11-21"
-  },
-  {
-    "id": "f3eacdf3f027",
-    "title": "2026年贰佰巡演南宁站",
-    "category": "exhibition",
-    "sub_tags": [
-      "livehouse"
-    ],
-    "start_time": "2026-12-25",
-    "end_time": "2026-12-25",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "南宁池沼CHIZHAO LIVEHOUSE",
-    "address": "南宁市江南区亭洪路45号百益上河城",
-    "price_info": null,
-    "description": "贰佰「贰话不说」巡演南宁站，全新编排现场演出，安静共度温柔夜晚",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 18,
-    "days_to_start": 18,
-    "source_url": "https://nn.bendibao.com/xiuxian/2026116/80833.shtm",
-    "source_count": 1,
-    "source_names": [
-      "南宁·周末活动"
-    ],
-    "last_verified": "2026-11-21"
-  },
-  {
-    "id": "e27c5a3ec21e",
-    "title": "音乐剧《她的海》南宁站",
-    "category": "exhibition",
-    "sub_tags": [
-      "音乐剧"
-    ],
-    "start_time": "2027-01-09",
-    "end_time": "2027-01-10",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "广西文化艺术中心(保利)大剧院",
-    "address": "南宁市良庆区龙堤路25号",
-    "price_info": null,
-    "description": "原创音乐剧《她的海》以清代珠江口疍家女海盗石香姑传奇为题材，东方海洋美学舞台呈现，实景战船与海域布景，导演徐俊、作曲家金培达、词作家梁芒联手打造，吴宣仪实力演绎。",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 34,
-    "days_to_start": 33,
-    "source_url": "https://nn.bendibao.com/xiuxian/2026119/80848.shtm",
-    "source_count": 1,
-    "source_names": [
-      "南宁·周末活动"
-    ],
-    "last_verified": "2026-11-21"
+    "last_verified": "2026-11-21",
+    "organizer": "青秀山"
   }
 ]

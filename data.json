@@ -1,34 +1,5 @@
 [
   {
-    "id": "107d10e63afc",
-    "title": "约翰尼·德普：边缘形象",
-    "category": "exhibition",
-    "sub_tags": [
-      "艺术展",
-      "中国首秀",
-      "演展联票",
-      "大师纪念"
-    ],
-    "start_time": "2026-07-17",
-    "end_time": "2026-12-13",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "上海艺仓美术馆",
-    "address": null,
-    "price_info": "联票140元（含演出票）",
-    "description": "约翰尼·德普在中国的首个美术馆大展，与德国古典电子跨界乐队“交响狂徒”上海音乐会组成演展联票，首轮优惠票平均半价发售。",
-    "confidence": 0.85,
-    "status": "ongoing",
-    "days_left": 6,
-    "days_to_start": -143,
-    "source_url": "http://sh.bendibao.com/xiuxian/202699/309131.shtm",
-    "source_count": 1,
-    "source_names": [
-      "上海本地宝 · 周末去哪玩"
-    ],
-    "last_verified": "2026-10-29"
-  },
-  {
     "id": "844fca48acfd",
     "title": "双子山蘑力乐园二期开园",
     "category": "exhibition",
@@ -52,7 +23,8 @@
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "上海世博文化公园"
   },
   {
     "id": "4da316762380",
@@ -78,7 +50,8 @@
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "滴水湖"
   },
   {
     "id": "3f66efb7e633",
@@ -102,7 +75,8 @@
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "陆家嘴中心L+mall"
   },
   {
     "id": "4757eca72d88",
@@ -133,7 +107,8 @@
       "上海本地宝 · 休闲",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "上海博物馆东馆"
   },
   {
     "id": "350369b4937c",
@@ -160,7 +135,8 @@
       "上海本地宝 · 展览",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "上海科技馆"
   },
   {
     "id": "f39c9ecf72ca",
@@ -192,7 +168,8 @@
       "上海本地宝 · 展览",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-07",
+    "organizer": "上海博物馆人民广场馆"
   },
   {
     "id": "5ea6fc51a1f6",
@@ -223,7 +200,8 @@
     "source_names": [
       "上海本地宝 · 周末去哪玩"
     ],
-    "last_verified": "2026-10-29"
+    "last_verified": "2026-10-29",
+    "organizer": "放鹤谷鲜花农场"
   },
   {
     "id": "aafa22b1c9f0",
@@ -252,33 +230,8 @@
     "source_names": [
       "上海本地宝 · 周末去哪玩"
     ],
-    "last_verified": "2026-10-28"
-  },
-  {
-    "id": "0e47ab8c2daf",
-    "title": "交通银行2027易跑·登高迎新跑",
-    "category": "exhibition",
-    "sub_tags": [
-      "马拉松"
-    ],
-    "start_time": "2027-01-01",
-    "end_time": "2027-01-01",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "上海世博文化公园",
-    "address": "通耀路55号",
-    "price_info": null,
-    "description": "2027年迎新跑，新年登高",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 25,
-    "days_to_start": 25,
-    "source_url": "https://sh.bendibao.com/xiuxian/2026127/310753.shtm",
-    "source_count": 1,
-    "source_names": [
-      "上海·周末活动"
-    ],
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-10-28",
+    "organizer": "国家会展中心（上海）"
   },
   {
     "id": "0ea0673dbb34",
@@ -308,7 +261,8 @@
     "source_names": [
       "上海本地宝 · 周末去哪玩"
     ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "organizer": "CHOUCHOU&FRIENDS全球旗舰店"
   },
   {
     "id": "1447745b1bb0",
@@ -339,35 +293,8 @@
     "source_names": [
       "上海本地宝 · 周末去哪玩"
     ],
-    "last_verified": "2026-10-28"
-  },
-  {
-    "id": "47d3c2bb0870",
-    "title": "前滩休闲公园贤者主题花园",
-    "category": "other",
-    "sub_tags": [
-      "游戏主题",
-      "免费",
-      "公园"
-    ],
-    "start_time": "2026-09-24",
-    "end_time": null,
-    "time_detail": null,
-    "is_time_fuzzy": true,
-    "location_name": "前滩休闲公园",
-    "address": null,
-    "price_info": null,
-    "description": "无畏契约贤者主题花园在前滩休闲公园对公众开放，是赛事期间面向市民的线下主题打卡场景。",
-    "confidence": 0.65,
-    "status": "unknown",
-    "days_left": null,
-    "days_to_start": -74,
-    "source_url": "http://sh.bendibao.com/xiuxian/2026924/309471.shtm",
-    "source_count": 1,
-    "source_names": [
-      "上海本地宝 · 周末去哪玩"
-    ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-28",
+    "organizer": "永源路街区"
   },
   {
     "id": "4aa052bb377f",
@@ -396,35 +323,8 @@
     "source_names": [
       "历史数据"
     ],
-    "last_verified": "2026-10-26"
-  },
-  {
-    "id": "70751e11f6f9",
-    "title": "无畏契约冠军赛主题海底捞门店",
-    "category": "other",
-    "sub_tags": [
-      "联名",
-      "餐饮",
-      "主题门店"
-    ],
-    "start_time": "2026-09-28",
-    "end_time": null,
-    "time_detail": null,
-    "is_time_fuzzy": true,
-    "location_name": "海底捞多家门店",
-    "address": null,
-    "price_info": null,
-    "description": "无畏契约与海底捞开启全国联动，多家门店升级为冠军赛主题门店，覆盖赛事期间的餐饮消费场景。",
-    "confidence": 0.55,
-    "status": "unknown",
-    "days_left": null,
-    "days_to_start": -70,
-    "source_url": "http://sh.bendibao.com/xiuxian/2026924/309471.shtm",
-    "source_count": 1,
-    "source_names": [
-      "上海本地宝 · 周末去哪玩"
-    ],
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-10-26",
+    "organizer": "滴水湖—环湖景观带"
   },
   {
     "id": "2950c34b5943",
@@ -451,7 +351,8 @@
     "source_names": [
       "历史数据"
     ],
-    "last_verified": "2026-10-26"
+    "last_verified": "2026-10-26",
+    "organizer": "永嘉路309号口袋公园"
   },
   {
     "id": "99282f1111d7",
@@ -477,7 +378,8 @@
     "source_names": [
       "历史数据"
     ],
-    "last_verified": "2026-10-26"
+    "last_verified": "2026-10-26",
+    "organizer": "常德路688号"
   },
   {
     "id": "c3501467c209",
@@ -504,7 +406,8 @@
     "source_names": [
       "历史数据"
     ],
-    "last_verified": "2026-10-26"
+    "last_verified": "2026-10-26",
+    "organizer": "光复路127号"
   },
   {
     "id": "0dded3766b64",
@@ -531,6 +434,7 @@
     "source_names": [
       "历史数据"
     ],
-    "last_verified": "2026-10-26"
+    "last_verified": "2026-10-26",
+    "organizer": "五角场合生汇L1"
   }
 ]

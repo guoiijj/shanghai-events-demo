@@ -1,31 +1,5 @@
 [
   {
-    "id": "5418e7aa1667",
-    "title": "2026西安荟聚12月冬季主题展与圣诞季活动",
-    "category": "exhibition",
-    "sub_tags": [
-      "飘雪"
-    ],
-    "start_time": "2026-12-05",
-    "end_time": "2026-12-30",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "宜家荟聚购物中心",
-    "address": "西安市雁塔区西部大道与子午大道交汇处西北角",
-    "price_info": null,
-    "description": "小羊肖恩西安首展、时光音乐树、乐队表演、小羊肖恩经典互动、光影秀、飘雪、冷焰火等",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 23,
-    "days_to_start": -2,
-    "source_url": "https://xa.bendibao.com/xiuxian/20261127/155622.shtm",
-    "source_count": 1,
-    "source_names": [
-      "西安·周末活动"
-    ],
-    "last_verified": "2026-11-30"
-  },
-  {
     "id": "996cda3f0f25",
     "title": "2026西安万象城两周年暨第二届长安光影节",
     "category": "exhibition",
@@ -49,7 +23,8 @@
     "source_names": [
       "西安·周末活动"
     ],
-    "last_verified": "2026-11-30"
+    "last_verified": "2026-11-30",
+    "organizer": "西安万象城"
   },
   {
     "id": "0381282ec38d",
@@ -76,7 +51,8 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-11-30"
+    "last_verified": "2026-11-30",
+    "organizer": "西安万象城"
   },
   {
     "id": "7bee4385b466",
@@ -103,7 +79,8 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-11-30"
+    "last_verified": "2026-11-30",
+    "organizer": "西安交通大学"
   },
   {
     "id": "2878457eee8d",
@@ -130,7 +107,8 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-11-30"
+    "last_verified": "2026-11-30",
+    "organizer": "大雁塔广场音乐喷泉"
   },
   {
     "id": "36e64652e65a",
@@ -157,33 +135,8 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-11-30"
-  },
-  {
-    "id": "087f65654f0d",
-    "title": "2027西安大明宫迎新跑",
-    "category": "exhibition",
-    "sub_tags": [
-      "健康跑"
-    ],
-    "start_time": "2027-01-01",
-    "end_time": "2027-01-01",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "大明宫国家遗址公园",
-    "address": "西安市未央区太华南路",
-    "price_info": null,
-    "description": "2027新年迎新第一跑！值得期待！",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 25,
-    "days_to_start": 25,
-    "source_url": "https://xa.bendibao.com/xiuxian/20261126/155573.shtm",
-    "source_count": 1,
-    "source_names": [
-      "西安·周末活动"
-    ],
-    "last_verified": "2026-11-30"
+    "last_verified": "2026-11-30",
+    "organizer": "西安浐灞丝路国际文化艺术中心"
   },
   {
     "id": "488f9128cb3f",
@@ -209,7 +162,8 @@
     "source_names": [
       "西安·周末活动"
     ],
-    "last_verified": "2026-11-30"
+    "last_verified": "2026-11-30",
+    "organizer": "西安国际会展中心"
   },
   {
     "id": "67e759a66736",
@@ -236,6 +190,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-11-30"
+    "last_verified": "2026-11-30",
+    "organizer": "西安浐灞丝路国际文化艺术中心"
   }
 ]
