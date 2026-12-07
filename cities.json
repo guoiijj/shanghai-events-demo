@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T20:32:22+08:00",
+  "generated_at": "2026-12-08T01:09:14+08:00",
   "city_count": 75,
-  "total_published": 116,
+  "total_published": 115,
   "cities": [
     {
       "code": "sh",
@@ -18,8 +18,8 @@
       "name": "广州",
       "tier": 1,
       "tier_label": "一线",
-      "published": 8,
-      "ongoing": 5,
+      "published": 7,
+      "ongoing": 4,
       "upcoming": 3,
       "unknown": 0
     },
