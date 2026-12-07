@@ -1,32 +1,5 @@
 [
   {
-    "id": "f0f9edadaa39",
-    "title": "2026西安千禧奇迹音乐节",
-    "category": "other",
-    "sub_tags": [
-      "音乐节"
-    ],
-    "start_time": "2026-12-05",
-    "end_time": "2026-12-06",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "未央宫国家遗址公园",
-    "address": "未央区371乡道",
-    "price_info": null,
-    "description": "集结多元阵容&搭载顶配舞美，做突破常规，拓宽想象的现场革新者，致力打造沉浸式的音乐现场，缔造全新维度。",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 1,
-    "days_to_start": 0,
-    "source_url": "http://xa.bendibao.com/xiuxian/2026119/155105.shtm",
-    "source_count": 2,
-    "source_names": [
-      "西安·免费活动",
-      "西安·周末活动"
-    ],
-    "last_verified": "2026-11-30"
-  },
-  {
     "id": "5418e7aa1667",
     "title": "2026西安荟聚12月冬季主题展与圣诞季活动",
     "category": "exhibition",
@@ -43,8 +16,8 @@
     "description": "小羊肖恩西安首展、时光音乐树、乐队表演、小羊肖恩经典互动、光影秀、飘雪、冷焰火等",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 25,
-    "days_to_start": 0,
+    "days_left": 23,
+    "days_to_start": -2,
     "source_url": "https://xa.bendibao.com/xiuxian/20261127/155622.shtm",
     "source_count": 1,
     "source_names": [
@@ -69,8 +42,8 @@
     "description": "光影秀+香氛节+奇妙夜游+花镜打卡",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 26,
-    "days_to_start": -9,
+    "days_left": 24,
+    "days_to_start": -11,
     "source_url": "https://xa.bendibao.com/xiuxian/20261127/155621.shtm",
     "source_count": 1,
     "source_names": [
@@ -95,8 +68,8 @@
     "description": "生命之树光影秀",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 116,
-    "days_to_start": -726,
+    "days_left": 114,
+    "days_to_start": -728,
     "source_url": "http://xa.bendibao.com/xiuxian/2024123/135581.shtm",
     "source_count": 2,
     "source_names": [
@@ -122,8 +95,8 @@
     "description": "中国顶尖的学府之一",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 269,
-    "days_to_start": -967,
+    "days_left": 267,
+    "days_to_start": -969,
     "source_url": "http://xa.bendibao.com/xiuxian/2024322/126273.shtm",
     "source_count": 2,
     "source_names": [
@@ -149,8 +122,8 @@
     "description": "拥有世界最长的光带，喷泉的水柱高达几十米，伴随着音乐和灯光的变化，给人以强烈的视觉冲击力。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 422,
-    "days_to_start": -967,
+    "days_left": 420,
+    "days_to_start": -969,
     "source_url": "http://xa.bendibao.com/xiuxian/20231226/122056.shtm",
     "source_count": 2,
     "source_names": [
@@ -176,8 +149,8 @@
     "description": "票价很低、跨年氛围浓，适合轻松逛展和拍照",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 28,
-    "days_to_start": 27,
+    "days_left": 26,
+    "days_to_start": 25,
     "source_url": "http://xa.bendibao.com/xiuxian/2026119/155119.shtm",
     "source_count": 2,
     "source_names": [
@@ -203,8 +176,8 @@
     "description": "2027新年迎新第一跑！值得期待！",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 27,
-    "days_to_start": 27,
+    "days_left": 25,
+    "days_to_start": 25,
     "source_url": "https://xa.bendibao.com/xiuxian/20261126/155573.shtm",
     "source_count": 1,
     "source_names": [
@@ -229,8 +202,8 @@
     "description": "西安市市民一站式采购年货、体验年文化的核心线下平台。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 60,
-    "days_to_start": 47,
+    "days_left": 58,
+    "days_to_start": 45,
     "source_url": "https://xa.bendibao.com/xiuxian/20261126/155559.shtm",
     "source_count": 1,
     "source_names": [
@@ -255,8 +228,8 @@
     "description": "票价亲民、场馆宽敞、适合轻松逛展",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 57,
-    "days_to_start": 56,
+    "days_left": 55,
+    "days_to_start": 54,
     "source_url": "http://xa.bendibao.com/xiuxian/2026119/155118.shtm",
     "source_count": 2,
     "source_names": [

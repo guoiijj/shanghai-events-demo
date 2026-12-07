@@ -1,33 +1,5 @@
 [
   {
-    "id": "2c2fcb30b4d8",
-    "title": "塑我此生：贾科梅蒂艺术大展",
-    "category": "exhibition",
-    "sub_tags": [
-      "艺术展",
-      "大师纪念",
-      "演展联票"
-    ],
-    "start_time": "2026-07-17",
-    "end_time": "2026-12-06",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "上海民生现代美术馆",
-    "address": null,
-    "price_info": "联票90元（含演出票）",
-    "description": "贾科梅蒂艺术大展，与北京人民艺术剧院先锋版话剧《哈姆雷特》组成“大师纪念”演展联票，联票售价90元。",
-    "confidence": 0.85,
-    "status": "ongoing",
-    "days_left": 1,
-    "days_to_start": -141,
-    "source_url": "http://sh.bendibao.com/xiuxian/202699/309131.shtm",
-    "source_count": 1,
-    "source_names": [
-      "上海本地宝 · 周末去哪玩"
-    ],
-    "last_verified": "2026-10-29"
-  },
-  {
     "id": "107d10e63afc",
     "title": "约翰尼·德普：边缘形象",
     "category": "exhibition",
@@ -47,8 +19,8 @@
     "description": "约翰尼·德普在中国的首个美术馆大展，与德国古典电子跨界乐队“交响狂徒”上海音乐会组成演展联票，首轮优惠票平均半价发售。",
     "confidence": 0.85,
     "status": "ongoing",
-    "days_left": 8,
-    "days_to_start": -141,
+    "days_left": 6,
+    "days_to_start": -143,
     "source_url": "http://sh.bendibao.com/xiuxian/202699/309131.shtm",
     "source_count": 1,
     "source_names": [
@@ -73,14 +45,14 @@
     "description": "双子山蘑力乐园二期全新开放，新增国内首台以13种上海本土动物为原型的艺术旋转木马「蘑都飞旋」和森林高空闯关乐园「丛林迷踪」，一期经典项目全部免费开放，适合亲子家庭探险游玩。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 26,
-    "days_to_start": -77,
+    "days_left": 24,
+    "days_to_start": -79,
     "source_url": "http://sh.bendibao.com/xiuxian/2026918/309296.shtm",
     "source_count": 2,
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-07"
   },
   {
     "id": "4da316762380",
@@ -99,14 +71,14 @@
     "description": "2026年，精彩绝伦的烟花盛宴将继续点亮夜空",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 27,
-    "days_to_start": -339,
+    "days_left": 25,
+    "days_to_start": -341,
     "source_url": "http://sh.bendibao.com/xiuxian/20251222/302943.shtm",
     "source_count": 4,
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-07"
   },
   {
     "id": "3f66efb7e633",
@@ -123,14 +95,14 @@
     "description": "超1000㎡实景姆明场景，设暖冬派对、姆明手绘线稿展、雪境冒险、姆明之家四大主题场景，还有500㎡露天冰乐园、人偶巡游、快闪店与手工坊等互动体验",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 88,
-    "days_to_start": -4,
+    "days_left": 86,
+    "days_to_start": -6,
     "source_url": "https://sh.bendibao.com/xiuxian/2026121/310700.shtm",
     "source_count": 1,
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-07"
   },
   {
     "id": "4757eca72d88",
@@ -153,15 +125,15 @@
     "description": "上海博物馆与大都会艺术博物馆共同主办，展出192件/组大都会馆藏珠宝珍品，并联动上博遴选20余件中国古代珠宝文物，分六大单元呈现五千年珠宝文明。",
     "confidence": 0.95,
     "status": "ongoing",
-    "days_left": 151,
-    "days_to_start": -17,
+    "days_left": 149,
+    "days_to_start": -19,
     "source_url": "http://sh.bendibao.com/xiuxian/2026114/310221.shtm",
     "source_count": 2,
     "source_names": [
       "上海本地宝 · 休闲",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-07"
   },
   {
     "id": "350369b4937c",
@@ -180,15 +152,15 @@
     "description": "上海科技馆首次以科幻为核心主题打造的沉浸体验空间，由600平方米艺术展、500平方米VR大空间体验区及文创空间构成，含光之走廊、烧火工工坊、鲸骨殿堂、登天海滩、星海月船等打卡点，融合超高清视听、实时渲染等技术，最高可支持",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 269,
-    "days_to_start": -65,
+    "days_left": 267,
+    "days_to_start": -67,
     "source_url": "http://sh.bendibao.com/xiuxian/2026108/309659.shtm",
     "source_count": 2,
     "source_names": [
       "上海本地宝 · 展览",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-07"
   },
   {
     "id": "f39c9ecf72ca",
@@ -212,15 +184,15 @@
     "description": "上博继古埃及大展后再推全球古代文明大展，联合墨西哥、秘鲁文博机构，汇聚1129组近3000件文物，展陈超7000平方米，分“神圣时空”“黄金帝国”两大板块。",
     "confidence": 0.95,
     "status": "ongoing",
-    "days_left": 344,
-    "days_to_start": -149,
+    "days_left": 342,
+    "days_to_start": -151,
     "source_url": "http://sh.bendibao.com/xiuxian/202659/305770.shtm",
     "source_count": 2,
     "source_names": [
       "上海本地宝 · 展览",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-07"
   },
   {
     "id": "5ea6fc51a1f6",
@@ -245,7 +217,7 @@
     "confidence": 0.75,
     "status": "ongoing",
     "days_left": null,
-    "days_to_start": -46,
+    "days_to_start": -48,
     "source_url": "http://sh.bendibao.com/xiuxian/202698/309073.shtm",
     "source_count": 1,
     "source_names": [
@@ -273,14 +245,40 @@
     "description": "以“冬日暖阳，创作火种”为主题，展馆面积近25万平方米，设1万多个创作摊位，含非遗换新、皮影小舞台、独立动画放映及国漫33年主题展等板块。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 22,
-    "days_to_start": 21,
+    "days_left": 20,
+    "days_to_start": 19,
     "source_url": "http://sh.bendibao.com/xiuxian/20261012/309775.shtm",
     "source_count": 1,
     "source_names": [
       "上海本地宝 · 周末去哪玩"
     ],
     "last_verified": "2026-10-28"
+  },
+  {
+    "id": "0e47ab8c2daf",
+    "title": "交通银行2027易跑·登高迎新跑",
+    "category": "exhibition",
+    "sub_tags": [
+      "马拉松"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海世博文化公园",
+    "address": "通耀路55号",
+    "price_info": null,
+    "description": "2027年迎新跑，新年登高",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 25,
+    "days_to_start": 25,
+    "source_url": "https://sh.bendibao.com/xiuxian/2026127/310753.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·周末活动"
+    ],
+    "last_verified": "2026-12-07"
   },
   {
     "id": "0ea0673dbb34",
@@ -304,7 +302,7 @@
     "confidence": 0.9,
     "status": "unknown",
     "days_left": null,
-    "days_to_start": -73,
+    "days_to_start": -75,
     "source_url": "http://sh.bendibao.com/xiuxian/2026924/309499.shtm",
     "source_count": 1,
     "source_names": [
@@ -335,7 +333,7 @@
     "confidence": 0.7,
     "status": "unknown",
     "days_left": null,
-    "days_to_start": -72,
+    "days_to_start": -74,
     "source_url": "http://sh.bendibao.com/xiuxian/2026924/309471.shtm",
     "source_count": 1,
     "source_names": [
@@ -363,7 +361,7 @@
     "confidence": 0.65,
     "status": "unknown",
     "days_left": null,
-    "days_to_start": -72,
+    "days_to_start": -74,
     "source_url": "http://sh.bendibao.com/xiuxian/2026924/309471.shtm",
     "source_count": 1,
     "source_names": [
@@ -420,7 +418,7 @@
     "confidence": 0.55,
     "status": "unknown",
     "days_left": null,
-    "days_to_start": -68,
+    "days_to_start": -70,
     "source_url": "http://sh.bendibao.com/xiuxian/2026924/309471.shtm",
     "source_count": 1,
     "source_names": [

@@ -14,8 +14,8 @@
     "description": "秋冬惠民季，大明山推出门票与住宿双重优惠：自驾入园门票由96元降至68元，乘景区交通车可免首道门票仅购80元车票，入住研学房可免门票，适合重阳登高、赏秋云海、阖家出游。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 26,
-    "days_to_start": -51,
+    "days_left": 24,
+    "days_to_start": -53,
     "source_url": "https://nn.bendibao.com/xiuxian/20261014/80582.shtm",
     "source_count": 1,
     "source_names": [
@@ -40,35 +40,9 @@
     "description": "青秀山丘石花园满园菊花盛放，可赏菊拍照，并参与菊花知识互动答题、集章打卡、百景寻菊挑战、亲子菊花手工、生态文明科普展、花间学堂等六大科普趣味活动，集章可兑换压花书签、古法造纸材料等冬日限定好礼。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 29,
-    "days_to_start": -14,
+    "days_left": 27,
+    "days_to_start": -16,
     "source_url": "https://nn.bendibao.com/xiuxian/20261119/80930.shtm",
-    "source_count": 1,
-    "source_names": [
-      "南宁·周末活动"
-    ],
-    "last_verified": "2026-11-21"
-  },
-  {
-    "id": "e00afee45196",
-    "title": "反光镜2026《会反光的你》新专辑巡演-南宁站",
-    "category": "exhibition",
-    "sub_tags": [
-      "livehouse"
-    ],
-    "start_time": "2026-12-06",
-    "end_time": "2026-12-06",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "候朋现场HOPELIVE(中山路万象汇店)",
-    "address": "广西南宁市青秀区中山路万象汇L237",
-    "price_info": null,
-    "description": "2026年反光镜乐队巡演南宁站演出时间+地点+门票",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 1,
-    "days_to_start": 1,
-    "source_url": "https://nn.bendibao.com/xiuxian/2026116/80836.shtm",
     "source_count": 1,
     "source_names": [
       "南宁·周末活动"
@@ -92,8 +66,8 @@
     "description": "海龟先生新专辑《假如春天来临，》巡演南宁站，现场演绎九首新歌，以摇滚乐重新集结",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 14,
-    "days_to_start": 14,
+    "days_left": 12,
+    "days_to_start": 12,
     "source_url": "https://nn.bendibao.com/xiuxian/2026116/80834.shtm",
     "source_count": 1,
     "source_names": [
@@ -118,8 +92,8 @@
     "description": "贰佰「贰话不说」巡演南宁站，全新编排现场演出，安静共度温柔夜晚",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 20,
-    "days_to_start": 20,
+    "days_left": 18,
+    "days_to_start": 18,
     "source_url": "https://nn.bendibao.com/xiuxian/2026116/80833.shtm",
     "source_count": 1,
     "source_names": [
@@ -144,8 +118,8 @@
     "description": "原创音乐剧《她的海》以清代珠江口疍家女海盗石香姑传奇为题材，东方海洋美学舞台呈现，实景战船与海域布景，导演徐俊、作曲家金培达、词作家梁芒联手打造，吴宣仪实力演绎。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 36,
-    "days_to_start": 35,
+    "days_left": 34,
+    "days_to_start": 33,
     "source_url": "https://nn.bendibao.com/xiuxian/2026119/80848.shtm",
     "source_count": 1,
     "source_names": [
