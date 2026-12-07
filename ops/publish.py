@@ -41,7 +41,8 @@ def _days_left(e: dict) -> int | None:
 
 def build_feed(store: dict, city: str = "sh") -> list[dict]:
     events = [e for e in store["events"]
-              if e.get("city", "sh") == city and not e.get("hidden") and e.get("status") != "ended"]
+              if e.get("city", "sh") == city and not e.get("hidden")
+              and not e.get("off_topic") and e.get("status") != "ended"]
     today = today_sh()
 
     def _unknown_ok(e):
@@ -89,6 +90,7 @@ def build_feed(store: dict, city: str = "sh") -> list[dict]:
             "source_count": len(sources),
             "source_names": list(dict.fromkeys(s.get("source_name") or "" for s in sources if s.get("source_name"))),
             "last_verified": e.get("last_verified"),
+            "organizer": e.get("organizer"),
         })
     return feed
 
