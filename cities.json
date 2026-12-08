@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T20:32:48+08:00",
+  "generated_at": "2026-12-09T01:08:42+08:00",
   "city_count": 75,
-  "total_published": 115,
+  "total_published": 116,
   "cities": [
     {
       "code": "sh",
       "name": "上海",
       "tier": 1,
       "tier_label": "一线",
-      "published": 15,
-      "ongoing": 7,
+      "published": 18,
+      "ongoing": 10,
       "upcoming": 1,
       "unknown": 7
     },
@@ -18,8 +18,8 @@
       "name": "广州",
       "tier": 1,
       "tier_label": "一线",
-      "published": 7,
-      "ongoing": 4,
+      "published": 6,
+      "ongoing": 3,
       "upcoming": 3,
       "unknown": 0
     },
@@ -59,8 +59,8 @@
       "tier": 2,
       "tier_label": "新一线",
       "published": 9,
-      "ongoing": 8,
-      "upcoming": 1,
+      "ongoing": 9,
+      "upcoming": 0,
       "unknown": 0
     },
     {
@@ -94,16 +94,6 @@
       "unknown": 0
     },
     {
-      "code": "qd",
-      "name": "青岛",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 5,
-      "ongoing": 4,
-      "upcoming": 1,
-      "unknown": 0
-    },
-    {
       "code": "wh",
       "name": "武汉",
       "tier": 2,
@@ -111,6 +101,16 @@
       "published": 4,
       "ongoing": 4,
       "upcoming": 0,
+      "unknown": 0
+    },
+    {
+      "code": "qd",
+      "name": "青岛",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 4,
+      "ongoing": 3,
+      "upcoming": 1,
       "unknown": 0
     },
     {
