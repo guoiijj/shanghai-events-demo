@@ -16,8 +16,8 @@
     "description": "集中展示粮油、蔬菜、香蕉、特色花卉和水生植物5大类365个特色品种。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 2,
-    "days_to_start": -11,
+    "days_left": 1,
+    "days_to_start": -12,
     "source_url": "https://dg.bendibao.com/xiuxian/20261127/183909.shtm",
     "source_count": 1,
     "source_names": [
@@ -43,8 +43,8 @@
     "description": "探秘爬宠、莞产鳗鱼和锦鲤，宠物与渔业活动免费开放",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 4,
-    "days_to_start": -4,
+    "days_left": 3,
+    "days_to_start": -5,
     "source_url": "https://dg.bendibao.com/xiuxian/20261127/183915.shtm",
     "source_count": 1,
     "source_names": [
@@ -70,8 +70,8 @@
     "description": "看晚会、听讲座、逛市集…",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 22,
-    "days_to_start": -342,
+    "days_left": 21,
+    "days_to_start": -343,
     "source_url": "http://dg.bendibao.com/xiuxian/2025626/177529.shtm",
     "source_count": 2,
     "source_names": [
