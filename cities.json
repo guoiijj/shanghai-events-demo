@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T20:12:58+08:00",
+  "generated_at": "2026-12-10T20:32:45+08:00",
   "city_count": 75,
-  "total_published": 115,
+  "total_published": 119,
   "cities": [
     {
       "code": "sh",
       "name": "上海",
       "tier": 1,
       "tier_label": "一线",
-      "published": 18,
+      "published": 20,
       "ongoing": 10,
-      "upcoming": 1,
+      "upcoming": 3,
       "unknown": 7
     },
     {
@@ -44,6 +44,16 @@
       "unknown": 0
     },
     {
+      "code": "km",
+      "name": "昆明",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 10,
+      "ongoing": 9,
+      "upcoming": 1,
+      "unknown": 0
+    },
+    {
       "code": "suzhou",
       "name": "苏州",
       "tier": 2,
@@ -61,16 +71,6 @@
       "published": 9,
       "ongoing": 9,
       "upcoming": 0,
-      "unknown": 0
-    },
-    {
-      "code": "km",
-      "name": "昆明",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 8,
-      "ongoing": 7,
-      "upcoming": 1,
       "unknown": 0
     },
     {

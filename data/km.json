@@ -81,6 +81,60 @@
     "organizer": "昆明植物园"
   },
   {
+    "id": "50ba3fb57873",
+    "title": "玉龙湾·千灯之夜｜清盛夜宴",
+    "category": "market",
+    "sub_tags": [
+      "美食市集"
+    ],
+    "start_time": "2026-12-08",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "玉龙湾景区",
+    "address": "昆明市安宁市太平乡妥乐村玉龙湾",
+    "price_info": null,
+    "description": "湖畔沉浸式餐秀夜宴，集千灯湖畔光影、东南亚风情歌舞演艺、鱼灯巡游、幻彩烟花与清盛定制瓦罐土鸡煲宴席于一体，白天可打卡清盛佛廊、斑斓水市、泰式风情建筑，适合家庭聚餐、朋友聚会、情侣约会与拍照打卡。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 22,
+    "days_to_start": -2,
+    "source_url": "https://km.bendibao.com/xiuxian/2026128/108982.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·市集"
+    ],
+    "last_verified": "2026-12-10",
+    "organizer": null
+  },
+  {
+    "id": "ac45fecfa8df",
+    "title": "费尔岛的祝福 新品主题快闪（史努比快闪店）",
+    "category": "popup_store",
+    "sub_tags": [
+      "快闪"
+    ],
+    "start_time": "2026-11-27",
+    "end_time": "2027-01-10",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "昆明万象城",
+    "address": "云南省昆明市官渡区环城南路1号万象城L1层主中庭",
+    "price_info": null,
+    "description": "Mr.TUBE马克图布×PEANUTS史努比费尔岛主题快闪，史努比和好朋友们亮相冬日小屋，可选购可爱周边；同期漫里街区还有气球派送、整点飘雪、心愿树等冬日玩法",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 31,
+    "days_to_start": -13,
+    "source_url": "https://km.bendibao.com/xiuxian/20261126/108796.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·市集"
+    ],
+    "last_verified": "2026-12-10",
+    "organizer": null
+  },
+  {
     "id": "f2e9b6d23302",
     "title": "“体医融西山·动享好体魄”第二期减脂增肌全民健康挑战赛",
     "category": "exhibition",
@@ -156,7 +210,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-10",
     "organizer": "昆明双桥夜市"
   },
   {
@@ -208,7 +262,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-10",
     "organizer": "云南省昆明滇池国际会展中心"
   }
 ]

@@ -283,6 +283,33 @@
     "organizer": "放鹤谷鲜花农场"
   },
   {
+    "id": "2826168d23b9",
+    "title": "PAC第二届“自在烘焙节”",
+    "category": "market",
+    "sub_tags": [
+      "美食市集"
+    ],
+    "start_time": "2026-12-19",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "PAC购物中心",
+    "address": "上海市静安区常德路688号",
+    "price_info": null,
+    "description": "集结45+沪上顶流烘焙品牌摊位，含黑珍珠、米其林餐厅团队出品，设“面包树”打卡点与烘焙主题街区，可领取“甜蜜攻略报纸”一站式游逛。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 24,
+    "days_to_start": 9,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261210/310829.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·市集"
+    ],
+    "last_verified": "2026-12-10",
+    "organizer": null
+  },
+  {
     "id": "aafa22b1c9f0",
     "title": "2026上海动漫文化博览会 COMICUP33",
     "category": "exhibition",
@@ -311,6 +338,33 @@
     ],
     "last_verified": "2026-10-28",
     "organizer": "国家会展中心（上海）"
+  },
+  {
+    "id": "9f3801707505",
+    "title": "思南·复兴年宵花市",
+    "category": "market",
+    "sub_tags": [
+      "花市"
+    ],
+    "start_time": "2027-01-15",
+    "end_time": "2027-01-24",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "思南公馆",
+    "address": "上海市黄浦区复兴中路509号",
+    "price_info": null,
+    "description": "横跨思南公馆与复兴公园两大场地，汇聚超百家展位，含年宵花市集、美食、音乐演出、IP快闪、艺术装置与互动游戏，并设「年度好礼」原创手作品牌专区",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 45,
+    "days_to_start": 36,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261210/310821.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·市集"
+    ],
+    "last_verified": "2026-12-10",
+    "organizer": null
   },
   {
     "id": "0ea0673dbb34",
