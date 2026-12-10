@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:32:45+08:00",
+  "generated_at": "2026-12-11T01:08:17+08:00",
   "counts": {
     "published": 20,
     "ongoing": 10,
@@ -8,18 +8,18 @@
     "total_db": 433,
     "all_cities": {
       "published": 119,
-      "ongoing": 87,
-      "upcoming": 25,
+      "ongoing": 88,
+      "upcoming": 24,
       "unknown": 7
     }
   },
   "city": "sh",
   "run": {
-    "mode": "sweep",
-    "cities": 15,
-    "channels": 1,
-    "new": 4,
+    "mode": "night",
+    "new": 0,
+    "merged": 0,
     "blocked": 0,
-    "seconds": 163
+    "fail": 73,
+    "done": 0
   }
 }
