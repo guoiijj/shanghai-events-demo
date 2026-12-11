@@ -24,7 +24,8 @@
       "青岛·周末活动"
     ],
     "last_verified": "2026-12-10",
-    "organizer": "张家楼新集贸市场"
+    "organizer": "张家楼新集贸市场",
+    "image": ""
   },
   {
     "id": "013f4b7d3b32",
@@ -51,7 +52,8 @@
       "青岛·周末活动"
     ],
     "last_verified": "2026-12-05",
-    "organizer": "青岛奥帆中心"
+    "organizer": "青岛奥帆中心",
+    "image": ""
   },
   {
     "id": "c45fc00f9535",
@@ -76,7 +78,8 @@
       "青岛·周末活动"
     ],
     "last_verified": "2026-12-05",
-    "organizer": "青岛奥帆中心"
+    "organizer": "青岛奥帆中心",
+    "image": ""
   },
   {
     "id": "09f1c9e20c53",
@@ -103,6 +106,7 @@
       "青岛·免费活动"
     ],
     "last_verified": "2026-12-05",
-    "organizer": "即墨古城"
+    "organizer": "即墨古城",
+    "image": ""
   }
 ]

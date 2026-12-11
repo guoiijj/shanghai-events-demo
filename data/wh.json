@@ -22,7 +22,8 @@
       "武汉·周末活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "武汉恒隆广场"
+    "organizer": "武汉恒隆广场",
+    "image": ""
   },
   {
     "id": "e08830e17f52",
@@ -49,7 +50,8 @@
       "武汉·周末活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "武汉滨江天街"
+    "organizer": "武汉滨江天街",
+    "image": ""
   },
   {
     "id": "a261cb3abd92",
@@ -76,7 +78,8 @@
       "武汉·免费活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "武汉花博汇"
+    "organizer": "武汉花博汇",
+    "image": ""
   },
   {
     "id": "2a17fc02e15b",
@@ -104,6 +107,7 @@
       "武汉·周末活动"
     ],
     "last_verified": "2026-12-08",
-    "organizer": "武汉美术馆(汉口馆)"
+    "organizer": "武汉美术馆(汉口馆)",
+    "image": ""
   }
 ]

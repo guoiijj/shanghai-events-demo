@@ -24,7 +24,8 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "昆明植物园"
+    "organizer": "昆明植物园",
+    "image": ""
   },
   {
     "id": "45a3c6be01c7",
@@ -51,7 +52,8 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "呈贡文体中心"
+    "organizer": "呈贡文体中心",
+    "image": ""
   },
   {
     "id": "6c9e19fcbe8f",
@@ -78,7 +80,8 @@
       "昆明·免费活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "昆明植物园"
+    "organizer": "昆明植物园",
+    "image": ""
   },
   {
     "id": "50ba3fb57873",
@@ -105,7 +108,8 @@
       "昆明·市集"
     ],
     "last_verified": "2026-12-10",
-    "organizer": null
+    "organizer": null,
+    "image": ""
   },
   {
     "id": "ac45fecfa8df",
@@ -132,7 +136,8 @@
       "昆明·市集"
     ],
     "last_verified": "2026-12-10",
-    "organizer": null
+    "organizer": null,
+    "image": ""
   },
   {
     "id": "f2e9b6d23302",
@@ -157,7 +162,8 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "金马碧鸡坊"
+    "organizer": "金马碧鸡坊",
+    "image": ""
   },
   {
     "id": "206b7eec8436",
@@ -184,7 +190,8 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "云南省博物馆"
+    "organizer": "云南省博物馆",
+    "image": ""
   },
   {
     "id": "cb37860b859b",
@@ -211,7 +218,8 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-12-10",
-    "organizer": "昆明双桥夜市"
+    "organizer": "昆明双桥夜市",
+    "image": ""
   },
   {
     "id": "5c7fe65db2c5",
@@ -236,7 +244,8 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-11-25",
-    "organizer": "昆明融创海世界"
+    "organizer": "昆明融创海世界",
+    "image": ""
   },
   {
     "id": "6392a8ae8ceb",
@@ -263,6 +272,7 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-12-10",
-    "organizer": "云南省昆明滇池国际会展中心"
+    "organizer": "云南省昆明滇池国际会展中心",
+    "image": ""
   }
 ]

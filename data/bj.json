@@ -25,7 +25,8 @@
       "北京·周末活动"
     ],
     "last_verified": "2026-12-09",
-    "organizer": "中国园林博物馆"
+    "organizer": "中国园林博物馆",
+    "image": ""
   },
   {
     "id": "82683bccaf8f",
@@ -53,7 +54,8 @@
       "北京·周末活动"
     ],
     "last_verified": "2026-12-09",
-    "organizer": "中国美术馆"
+    "organizer": "中国美术馆",
+    "image": ""
   },
   {
     "id": "e1b3b310ecee",
@@ -79,6 +81,7 @@
       "北京·周末活动"
     ],
     "last_verified": "2026-12-09",
-    "organizer": "国家自然博物馆"
+    "organizer": "国家自然博物馆",
+    "image": ""
   }
 ]

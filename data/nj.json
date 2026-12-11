@@ -24,7 +24,8 @@
       "南京·周末活动"
     ],
     "last_verified": "2026-12-02",
-    "organizer": "南京栖霞山风景名胜区"
+    "organizer": "南京栖霞山风景名胜区",
+    "image": ""
   },
   {
     "id": "279b7be16d30",
@@ -51,7 +52,8 @@
       "南京·周末活动"
     ],
     "last_verified": "2026-12-02",
-    "organizer": "南京大学"
+    "organizer": "南京大学",
+    "image": ""
   },
   {
     "id": "8f224b387469",
@@ -78,7 +80,8 @@
       "南京·免费活动"
     ],
     "last_verified": "2026-12-02",
-    "organizer": "上秦淮国际文化交流中心"
+    "organizer": "上秦淮国际文化交流中心",
+    "image": ""
   },
   {
     "id": "08459fc1c88d",
@@ -105,7 +108,8 @@
       "南京·免费活动"
     ],
     "last_verified": "2026-12-02",
-    "organizer": "南京六角广场"
+    "organizer": "南京六角广场",
+    "image": ""
   },
   {
     "id": "b253f0674fde",
@@ -132,7 +136,8 @@
       "南京·免费活动"
     ],
     "last_verified": "2026-12-02",
-    "organizer": "环亚凯瑟琳广场"
+    "organizer": "环亚凯瑟琳广场",
+    "image": ""
   },
   {
     "id": "3d930e015e12",
@@ -159,6 +164,7 @@
       "南京·免费活动"
     ],
     "last_verified": "2026-12-02",
-    "organizer": "御和圆大酒店"
+    "organizer": "御和圆大酒店",
+    "image": ""
   }
 ]

@@ -24,7 +24,8 @@
       "长沙·周末活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "长沙博物馆"
+    "organizer": "长沙博物馆",
+    "image": ""
   },
   {
     "id": "171a3118ac65",
@@ -51,7 +52,8 @@
       "长沙·免费活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "长沙国际会展中心"
+    "organizer": "长沙国际会展中心",
+    "image": ""
   },
   {
     "id": "6e70abe06852",
@@ -78,7 +80,8 @@
       "长沙·周末活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "扬帆夜市"
+    "organizer": "扬帆夜市",
+    "image": ""
   },
   {
     "id": "2bcc1526c479",
@@ -105,7 +108,8 @@
       "长沙·周末活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "四方坪夜市"
+    "organizer": "四方坪夜市",
+    "image": ""
   },
   {
     "id": "4700db8e3ef6",
@@ -130,7 +134,8 @@
       "长沙·周末活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "坡子街派出所"
+    "organizer": "坡子街派出所",
+    "image": ""
   },
   {
     "id": "3de016032b4c",
@@ -155,7 +160,8 @@
       "长沙·周末活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "长沙非物质文化遗产馆"
+    "organizer": "长沙非物质文化遗产馆",
+    "image": ""
   },
   {
     "id": "d815fb07a152",
@@ -182,7 +188,8 @@
       "长沙·周末活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "杜甫江阁"
+    "organizer": "杜甫江阁",
+    "image": ""
   },
   {
     "id": "4837adc8c7e1",
@@ -207,7 +214,8 @@
       "长沙·周末活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "湖南自修大学旧址"
+    "organizer": "湖南自修大学旧址",
+    "image": ""
   },
   {
     "id": "cacae8f6e359",
@@ -232,6 +240,7 @@
       "长沙·周末活动"
     ],
     "last_verified": "2026-12-07",
-    "organizer": "新民学会旧址"
+    "organizer": "新民学会旧址",
+    "image": ""
   }
 ]
