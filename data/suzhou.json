@@ -1,5 +1,61 @@
 [
   {
+    "id": "91381fbfa423",
+    "title": "第20届苏州国际珠宝展",
+    "category": "exhibition",
+    "sub_tags": [
+      "行业展"
+    ],
+    "start_time": "2026-12-11",
+    "end_time": "2026-12-14",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "苏州国际博览中心",
+    "address": "苏州工业园区苏州大道东688号",
+    "price_info": null,
+    "description": "通勤百搭的简约珍珠、格调雅致的复古典藏，缅甸翡翠、斯里兰卡彩宝次第呈现，日常配饰、收藏珍品一应俱全。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 2,
+    "days_to_start": -1,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/2026228/135435.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "efa3383433e8",
+    "title": "2026香山红叶季",
+    "category": "exhibition",
+    "sub_tags": [
+      "赏叶节"
+    ],
+    "start_time": "2026-11-21",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "香山景区",
+    "address": "苏州市张家港市金港街道南沙江海南路",
+    "price_info": null,
+    "description": "漫山红枫、枫香、乌桕层林尽染，设经典赏红路线与红叶主题氛围打卡点；周末有红叶拓印、红叶主题手作、童趣涂鸦等互动，白鹭线徒步打卡可兑换纪念品，联动酒店住店送门票。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 8,
+    "days_to_start": -21,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/2026122/140123.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
     "id": "7a672291231c",
     "title": "苏州太湖国际会议中心音乐喷泉",
     "category": "exhibition",
@@ -16,14 +72,14 @@
     "description": "水秀主表演区最长168米、最宽12米，水景喷高可达108米，特效及光影元素合计十五种，光影交织，万般变化，具有较强的冲击力和观赏性，可形成壮观的视觉效果。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 20,
-    "days_to_start": -225,
+    "days_left": 19,
+    "days_to_start": -226,
     "source_url": "http://suzhou.bendibao.com/xiuxian/2025219/128766.shtm",
     "source_count": 2,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-12",
     "organizer": "太湖国际会议中心",
     "image": ""
   },
@@ -44,14 +100,14 @@
     "description": "吹着慵懒温柔的海风，看着夕阳染红的天空，当夜幕降临，随着喷泉表演的开始，水柱相继从喷管中涌出，跟着音乐节拍，绚丽色彩变化，起伏而跳跃，真的是视觉与听觉的双重享受！",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 20,
-    "days_to_start": -254,
+    "days_left": 19,
+    "days_to_start": -255,
     "source_url": "http://suzhou.bendibao.com/xiuxian/2024424/123334.shtm",
     "source_count": 2,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-12",
     "organizer": "苏州湾阅湖台",
     "image": ""
   },
@@ -72,14 +128,14 @@
     "description": "音乐喷泉的水秀主表演区最长168米、最宽12米，水景喷高可达108米。喷泉水秀特效及光影元素合计15种，光影交织，万般变化。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 20,
-    "days_to_start": -254,
+    "days_left": 19,
+    "days_to_start": -255,
     "source_url": "http://suzhou.bendibao.com/xiuxian/202547/129772.shtm",
     "source_count": 2,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-12",
     "organizer": "太湖国际会议中心南广场",
     "image": ""
   },
@@ -100,15 +156,71 @@
     "description": "作为苏州地区首个集音乐喷泉、水幕电影、激光造型于一体的大型声光水艺秀，大渔湾昆曲音乐喷泉东西跨度355米、南北跨度150米、最高喷射高度达60米，不仅在技术上创造了多个“最”，还将昆山的独特文化符号昆曲巧妙地植入一幕幕绚",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 20,
-    "days_to_start": -344,
+    "days_left": 19,
+    "days_to_start": -345,
     "source_url": "http://suzhou.bendibao.com/xiuxian/2024422/123243.shtm",
     "source_count": 2,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-12",
     "organizer": "大渔湾湖滨风情商业街",
+    "image": ""
+  },
+  {
+    "id": "ffed256b1f7b",
+    "title": "太湖湿地红杉观鸟季",
+    "category": "exhibition",
+    "sub_tags": [
+      "赏叶节"
+    ],
+    "start_time": "2026-11-28",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "苏州太湖湖滨国家湿地公园",
+    "address": "苏州市吴中区胥香路和环太湖大道交汇处",
+    "price_info": null,
+    "description": "水上森林落羽杉、池杉渐红，可赏红杉倒影、乘船穿行林间，环湖栈道观白鹭苍鹭绿头鸭等候鸟，栈道尽头芦花飞雪，适合拍照打卡",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 19,
+    "days_to_start": -14,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/2026122/140122.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "d5206f060757",
+    "title": "苏州博物馆本馆20周年海报展",
+    "category": "exhibition",
+    "sub_tags": [
+      "艺术展"
+    ],
+    "start_time": "2026-11-11",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "苏州博物馆本馆",
+    "address": "苏州市姑苏区东北街204号",
+    "price_info": null,
+    "description": "以260余张展览海报串联苏博本馆20年展览记忆，呈现从黑白橙极简设计到江南文化、世界文明对话的视觉档案与设计语言变迁",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 22,
+    "days_to_start": -31,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/2026122/140121.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
     "image": ""
   },
   {
@@ -128,15 +240,71 @@
     "description": "牛首、虎首、猴首、猪首四尊圆明园兽首原件重磅亮相，同时集中展出商周青铜器、北朝石刻造像等海外回流珍贵文物，展现中西艺术与科技交融的璀璨成就。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 25,
-    "days_to_start": -41,
+    "days_left": 24,
+    "days_to_start": -42,
     "source_url": "http://suzhou.bendibao.com/xiuxian/20261019/139658.shtm",
     "source_count": 2,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-12",
     "organizer": "昆山戏曲百戏博物馆",
+    "image": ""
+  },
+  {
+    "id": "aff18491bf3d",
+    "title": "苏州丝绸博物馆缂丝千年特展",
+    "category": "exhibition",
+    "sub_tags": [
+      "文物展"
+    ],
+    "start_time": "2026-11-20",
+    "end_time": "2027-02-21",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "苏州丝绸博物馆",
+    "address": "苏州市人民路2001号",
+    "price_info": null,
+    "description": "精选90余件国内博物馆文物藏品与非遗传承人代表作品，首次系统梳理苏州缂丝传承脉络，通过实物、图片、影像呈现缂丝技艺从西域传入到扎根江南的千年历程；三件馆藏一级文物仅展至2026年12月20日。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 71,
+    "days_to_start": -22,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/2026122/140124.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "477aaa9c1574",
+    "title": "金玉满堂——沈阳故宫的奢华典藏展",
+    "category": "exhibition",
+    "sub_tags": [
+      "文物展"
+    ],
+    "start_time": "2026-12-04",
+    "end_time": "2027-04-11",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "太仓市博物馆",
+    "address": "苏州市太仓市城厢街道上海东路100号",
+    "price_info": null,
+    "description": "展出沈阳故宫院藏金器与清宫玉器、珐琅器、漆器等奢华典藏，融汇金玉满堂、富贵吉祥的美好寓意，冬季里送上温暖祝福。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 120,
+    "days_to_start": -8,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/20261210/140178.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
     "image": ""
   },
   {
@@ -156,15 +324,99 @@
     "description": "嘉宾见面会、随机舞蹈、集章游戏等等",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 16,
-    "days_to_start": 15,
+    "days_left": 15,
+    "days_to_start": 14,
     "source_url": "https://suzhou.bendibao.com/xiuxian/20261118/140000.shtm",
     "source_count": 1,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-12",
     "organizer": "常熟国际博览中心",
+    "image": ""
+  },
+  {
+    "id": "d890a379df7c",
+    "title": "“农行杯”吴江区第二十七届迎新跑",
+    "category": "exhibition",
+    "sub_tags": [
+      "健康跑"
+    ],
+    "start_time": "2026-12-26",
+    "end_time": "2026-12-26",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "苏州湾阅湖台",
+    "address": "苏州市吴江区东太湖大道12000号",
+    "price_info": null,
+    "description": "东太湖S湾跑道迎新跑，设10公里挑战组与2.7公里祥羊组，现场有新年主题打卡点和全员抽奖活动",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 14,
+    "days_to_start": 14,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/2026127/140145.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "ae69286bfe0c",
+    "title": "苏州乐园2027跨年迎新季",
+    "category": "market",
+    "sub_tags": [
+      "综合市集"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "苏州乐园",
+    "address": "高新区狮山路B1楼",
+    "price_info": null,
+    "description": "迎新烟花零点绽放、演唱会级跨年大秀连嗨到零点、全新主题巡游日夜四场、森林小镇整点飘雪，园内餐厅延长开放并免费供应姜茶。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 22,
+    "days_to_start": 19,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/20261211/140182.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "3bb1b80584e8",
+    "title": "张家港吾悦广场跨年狂欢",
+    "category": "exhibition",
+    "sub_tags": [
+      "放飞气球"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "张家港吾悦广场",
+    "address": "苏州市张家港市杨舍镇金港大道338号",
+    "price_info": null,
+    "description": "跨年夜有B站干杯夜、跨年音乐会、新年第一场雪、心愿放飞、烟火全羊、抽华为手机等，还有会员积分兑换与零售满减福利",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 19,
+    "days_to_start": 19,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/20261211/140183.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
     "image": ""
   },
   {
@@ -184,15 +436,43 @@
     "description": "元旦假期来昆山逛漫展",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 22,
-    "days_to_start": 21,
+    "days_left": 21,
+    "days_to_start": 20,
     "source_url": "https://suzhou.bendibao.com/xiuxian/20261117/139993.shtm",
     "source_count": 1,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-12",
     "organizer": "苏州盒马NB昆山碧乐时光店",
+    "image": ""
+  },
+  {
+    "id": "742aa3ad610f",
+    "title": "2027苏州阳澄湖杯半岛迎新跑",
+    "category": "exhibition",
+    "sub_tags": [
+      "健康跑"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "海合安苏州阳澄半岛乐园",
+    "address": "苏州工业园区阳澄湖大道188号",
+    "price_info": null,
+    "description": "把所有期许藏进步伐，用奔跑迎接崭新一年",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 20,
+    "days_to_start": 20,
+    "source_url": "https://suzhou.bendibao.com/xiuxian/2026129/140169.shtm",
+    "source_count": 1,
+    "source_names": [
+      "苏州·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
     "image": ""
   },
   {
@@ -212,14 +492,14 @@
     "description": "漫展沉浸式剧本杀、各类精彩游戏",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 23,
-    "days_to_start": 22,
+    "days_left": 22,
+    "days_to_start": 21,
     "source_url": "https://suzhou.bendibao.com/xiuxian/20261118/139998.shtm",
     "source_count": 1,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-12",
     "organizer": "木渎影视城会展中心",
     "image": ""
   },
@@ -240,14 +520,14 @@
     "description": "随着寒假及新年的靠近，一起与魔都理想乡“次元迎新年”",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 44,
-    "days_to_start": 43,
+    "days_left": 43,
+    "days_to_start": 42,
     "source_url": "https://suzhou.bendibao.com/xiuxian/20261118/139999.shtm",
     "source_count": 1,
     "source_names": [
       "苏州·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-12",
     "organizer": "花桥国际博览中心",
     "image": ""
   }
