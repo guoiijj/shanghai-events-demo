@@ -1,5 +1,38 @@
 [
   {
+    "id": "e15adbbf9079",
+    "title": "银盐冬日礼物季",
+    "category": "market",
+    "sub_tags": [
+      "复古",
+      "手绘",
+      "市集",
+      "圣诞",
+      "手作",
+      "中古玩具"
+    ],
+    "start_time": "2026-12-10",
+    "end_time": "2026-12-13",
+    "time_detail": "12.10-11 13:00-20:00；12.12-13 11:00-21:0",
+    "is_time_fuzzy": false,
+    "location_name": "HAI550",
+    "address": "淮海中路550号",
+    "price_info": "免费免约",
+    "description": "HAI550一层冬日市集，45+特色摊位，含金橡树、卡西欧、糖分商店等，可打卡领帆布袋、免费DIY礼包装，还有冬日礼互换局和扭蛋机。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 2,
+    "days_to_start": -1,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
+    "source_count": 3,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null,
+    "image": "http://sns-webpic-qc.xhscdn.com/202612112250/2d170f0869de4445dbc6785e8cfc3f59/notes_pre_post/1040g3k0328jk8s9k2s1g5o8cgoj09d1j1frfe8g!nd_dft_wlteh_webp_3"
+  },
+  {
     "id": "e61468f934bc",
     "title": "上海曲水园第五届寒兰展",
     "category": "other",
@@ -22,36 +55,6 @@
       "上海·免费活动"
     ],
     "last_verified": "2026-12-09",
-    "organizer": null,
-    "image": ""
-  },
-  {
-    "id": "e15adbbf9079",
-    "title": "银盐冬日礼物季",
-    "category": "market",
-    "sub_tags": [
-      "复古",
-      "手绘",
-      "市集"
-    ],
-    "start_time": "2026-12-10",
-    "end_time": "2026-12-13",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "HAI550",
-    "address": "淮海中路550号",
-    "price_info": null,
-    "description": "复古手绘风集市，适合淘小玩意儿和拍照，位于HAI550一层。",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 2,
-    "days_to_start": -1,
-    "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
-    "source_count": 1,
-    "source_names": [
-      "小红书"
-    ],
-    "last_verified": "2026-12-11",
     "organizer": null,
     "image": ""
   },
@@ -606,6 +609,35 @@
     "last_verified": "2026-12-11",
     "organizer": null,
     "image": "https://img3.doubanio.com/pview/event_poster/raw/public/277e82fb25aaf29.jpg"
+  },
+  {
+    "id": "05977b18a256",
+    "title": "凡几十周年市集",
+    "category": "market",
+    "sub_tags": [
+      "市集",
+      "文创"
+    ],
+    "start_time": "2026-12-18",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "A.F.A-ROJO艺文空间",
+    "address": "上海市长宁区淮海西路570号",
+    "price_info": null,
+    "description": "凡几品牌十周年主题市集，在上海A.F.A-ROJO艺文空间举办，为期三天，现场同步招募兼职工作人员。",
+    "confidence": 0.8,
+    "status": "upcoming",
+    "days_left": 9,
+    "days_to_start": 7,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b15223c0000000004026bc9",
+    "source_count": 1,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null,
+    "image": "http://sns-webpic-qc.xhscdn.com/202612112250/28ac83bac3359ba5fcdaa1b7daace04d/1040g008328ea7q9e78005n3vk3nklq75937341g!nd_dft_wlteh_webp_3"
   },
   {
     "id": "2826168d23b9",

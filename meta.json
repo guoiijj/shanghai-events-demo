@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T22:47:41+08:00",
+  "generated_at": "2026-12-11T22:51:20+08:00",
   "counts": {
-    "published": 32,
+    "published": 33,
     "ongoing": 20,
-    "upcoming": 5,
+    "upcoming": 6,
     "unknown": 7,
-    "total_db": 446,
+    "total_db": 447,
     "all_cities": {
-      "published": 131,
+      "published": 132,
       "ongoing": 98,
-      "upcoming": 26,
+      "upcoming": 27,
       "unknown": 7
     }
   },
