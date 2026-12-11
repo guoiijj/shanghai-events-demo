@@ -25,6 +25,64 @@
     "organizer": null
   },
   {
+    "id": "e15adbbf9079",
+    "title": "银盐冬日礼物季",
+    "category": "market",
+    "sub_tags": [
+      "复古",
+      "手绘",
+      "市集"
+    ],
+    "start_time": "2026-12-10",
+    "end_time": "2026-12-13",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "HAI550",
+    "address": "淮海中路550号",
+    "price_info": null,
+    "description": "复古手绘风集市，适合淘小玩意儿和拍照，位于HAI550一层。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 2,
+    "days_to_start": -1,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
+    "source_count": 1,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
+    "id": "846ab7578417",
+    "title": "上海圣诞贝展",
+    "category": "exhibition",
+    "sub_tags": [
+      "小众",
+      "亲子",
+      "贝壳"
+    ],
+    "start_time": "2026-12-11",
+    "end_time": "2026-12-13",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海诺宝中心酒店",
+    "address": null,
+    "price_info": null,
+    "description": "小众贝壳展，展出各种奇形怪状的贝壳，适合带娃增长见识。",
+    "confidence": 0.8,
+    "status": "ongoing",
+    "days_left": 2,
+    "days_to_start": 0,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
+    "source_count": 1,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
     "id": "ae7454752504",
     "title": "The Stage白玉兰观景台「极地绮愿冰屋」冬日限定活动",
     "category": "other",
@@ -183,6 +241,122 @@
     "organizer": null
   },
   {
+    "id": "aece8f372718",
+    "title": "迪士尼小镇圣诞树寻踪",
+    "category": "other",
+    "sub_tags": [
+      "圣诞",
+      "免费",
+      "亲子"
+    ],
+    "start_time": "2026-12-11",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海迪士尼度假区",
+    "address": null,
+    "price_info": null,
+    "description": "迪士尼小镇布置超大圣诞树，无需购买乐园门票即可打卡，夜晚亮灯后氛围感十足。",
+    "confidence": 0.8,
+    "status": "ongoing",
+    "days_left": 23,
+    "days_to_start": 0,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
+    "source_count": 1,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
+    "id": "deefbdb80a16",
+    "title": "哈利·波特 魔法冬日霍格沃茨之约",
+    "category": "exhibition",
+    "sub_tags": [
+      "哈利波特",
+      "IP展",
+      "打卡"
+    ],
+    "start_time": "2026-12-11",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "环贸iapm商场",
+    "address": null,
+    "price_info": null,
+    "description": "现场还原逼真的霍格沃茨特快列车，哈迷可穿魔法袍前往重温魔法世界。",
+    "confidence": 0.8,
+    "status": "ongoing",
+    "days_left": 23,
+    "days_to_start": 0,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
+    "source_count": 1,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
+    "id": "34a1192e6e80",
+    "title": "POP MART祝你心愿达成主题展",
+    "category": "exhibition",
+    "sub_tags": [
+      "潮玩",
+      "IP展",
+      "免费"
+    ],
+    "start_time": "2026-12-10",
+    "end_time": "2027-01-10",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海港汇恒隆广场",
+    "address": null,
+    "price_info": null,
+    "description": "星星人主题展，设有毛茸茸的巨型装置，治愈感强，适合泡泡玛特粉丝打卡。",
+    "confidence": 0.85,
+    "status": "ongoing",
+    "days_left": 30,
+    "days_to_start": -1,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
+    "source_count": 1,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
+    "id": "e7a175ca9620",
+    "title": "minini x SESAME STREET全国首展",
+    "category": "popup_store",
+    "sub_tags": [
+      "IP联名",
+      "快闪",
+      "亲子"
+    ],
+    "start_time": "2026-12-11",
+    "end_time": "2027-02-21",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海荟聚",
+    "address": null,
+    "price_info": null,
+    "description": "芝麻街联名快闪全国首展，色彩鲜艳的小怪兽装置充满活力。",
+    "confidence": 0.8,
+    "status": "ongoing",
+    "days_left": 72,
+    "days_to_start": 0,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
+    "source_count": 1,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
     "id": "a1f52be0936b",
     "title": "「ART SHANGHAI 欧洲国家珍藏展」情以载物：法国宫廷御窑塞弗尔的求臻之旅，1740-1900",
     "category": "exhibition",
@@ -324,6 +498,36 @@
     ],
     "last_verified": "2026-12-09",
     "organizer": "上海博物馆人民广场馆"
+  },
+  {
+    "id": "b54f57d450a5",
+    "title": "蟠龙天地北欧森系圣诞市集",
+    "category": "market",
+    "sub_tags": [
+      "圣诞",
+      "免费",
+      "拍照打卡",
+      "市集"
+    ],
+    "start_time": "2026-11-20",
+    "end_time": null,
+    "time_detail": "每周五至周日及节假日",
+    "is_time_fuzzy": true,
+    "location_name": "蟠龙新天地·粮仓码头",
+    "address": "上海蟠龙新天地",
+    "price_info": "免费入场，无需预约",
+    "description": "蟠龙天地粮仓码头举办的北欧森系圣诞市集，每周五至周日及节假日开放，现场有圣诞装饰与星星船巡游，适合拍照打卡。",
+    "confidence": 0.8,
+    "status": "ongoing",
+    "days_left": null,
+    "days_to_start": -21,
+    "source_url": "https://www.xiaohongshu.com/search_result/6b002e1e00000000250091d7",
+    "source_count": 1,
+    "source_names": [
+      "小红书"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
   },
   {
     "id": "5ea6fc51a1f6",
