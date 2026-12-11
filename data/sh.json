@@ -79,6 +79,31 @@
     "organizer": "上海世博文化公园"
   },
   {
+    "id": "cf400c87f96f",
+    "title": "罗丹艺术中心《罗丹：现代雕塑的启承》",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2024-09-30",
+    "end_time": "2026-12-31",
+    "time_detail": "2024年09月30日 周一 00:00 ~ 2026年12月31日 周四 23:59",
+    "is_time_fuzzy": true,
+    "location_name": "罗丹艺术中心",
+    "address": "上海 浦东新区 (上海)自由贸易试验区世博大道1929号1幢",
+    "price_info": "60.00元",
+    "description": "",
+    "confidence": 0.85,
+    "status": "ongoing",
+    "days_left": 20,
+    "days_to_start": -802,
+    "source_url": "https://www.douban.com/event/36703024/",
+    "source_count": 1,
+    "source_names": [
+      "豆瓣同城"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
     "id": "4da316762380",
     "title": "滴水湖元旦光影烟花秀",
     "category": "exhibition",
@@ -333,6 +358,31 @@
     "organizer": "放鹤谷鲜花农场"
   },
   {
+    "id": "db107c9144a9",
+    "title": "Fotografiska展览通票 | 周三爵士之夜",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2026-12-16",
+    "end_time": "2026-12-30",
+    "time_detail": "12月16日 周三 10:30 ~ 12月30日 周三 23:00",
+    "is_time_fuzzy": true,
+    "location_name": "Fotografiska影像艺术中心单日通票",
+    "address": "上海 静安区 光复路127号",
+    "price_info": "120.00元",
+    "description": "",
+    "confidence": 0.85,
+    "status": "upcoming",
+    "days_left": 19,
+    "days_to_start": 5,
+    "source_url": "https://www.douban.com/event/36976894/",
+    "source_count": 1,
+    "source_names": [
+      "豆瓣同城"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
     "id": "2826168d23b9",
     "title": "PAC第二届“自在烘焙节”",
     "category": "market",
@@ -414,6 +464,31 @@
       "上海·市集"
     ],
     "last_verified": "2026-12-10",
+    "organizer": null
+  },
+  {
+    "id": "5f53492a9e69",
+    "title": "《老洋房里的上海灵魂》---静安别墅国际艺术展,老洋房下午茶",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2027-01-16",
+    "end_time": "2027-01-31",
+    "time_detail": "2027年01月16日 周六 00:00 ~ 2027年01月31日 周日 23:59",
+    "is_time_fuzzy": true,
+    "location_name": "Shanghai Time静安别墅老洋房艺术空间",
+    "address": "上海 静安区 南京西路1025弄静安别墅",
+    "price_info": "180.00元",
+    "description": "",
+    "confidence": 0.85,
+    "status": "upcoming",
+    "days_left": 51,
+    "days_to_start": 36,
+    "source_url": "https://www.douban.com/event/37420412/",
+    "source_count": 1,
+    "source_names": [
+      "豆瓣同城"
+    ],
+    "last_verified": "2026-12-11",
     "organizer": null
   },
   {
