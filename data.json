@@ -133,6 +133,56 @@
     "organizer": null
   },
   {
+    "id": "fd2e6bf99a69",
+    "title": "EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2026-12-11",
+    "end_time": "2027-01-03",
+    "time_detail": "12月11日 周五 10:00 ~ 2027年01月03日 周日 21:00",
+    "is_time_fuzzy": true,
+    "location_name": "新世纪福音战士·30周年纪念活动-上海新世界E展空间",
+    "address": "上海 黄浦区 南京西路2-68号(上海新世界城11楼)",
+    "price_info": "79.00元",
+    "description": "",
+    "confidence": 0.85,
+    "status": "ongoing",
+    "days_left": 23,
+    "days_to_start": 0,
+    "source_url": "https://www.douban.com/event/38001772/",
+    "source_count": 1,
+    "source_names": [
+      "豆瓣同城"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
+    "id": "a1f52be0936b",
+    "title": "「ART SHANGHAI 欧洲国家珍藏展」情以载物：法国宫廷御窑塞弗尔的求臻之旅，1740-1900",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2026-12-10",
+    "end_time": "2027-02-28",
+    "time_detail": "12月10日 周四 00:00 ~ 2027年02月28日 周日 23:59",
+    "is_time_fuzzy": true,
+    "location_name": "Art Shanghai 欧洲国家珍藏展-外滩源壹号",
+    "address": "上海 黄浦区 外滩源33",
+    "price_info": "79.0元",
+    "description": "",
+    "confidence": 0.85,
+    "status": "ongoing",
+    "days_left": 79,
+    "days_to_start": -1,
+    "source_url": "https://www.douban.com/event/38200743/",
+    "source_count": 1,
+    "source_names": [
+      "豆瓣同城"
+    ],
+    "last_verified": "2026-12-11",
+    "organizer": null
+  },
+  {
     "id": "3f66efb7e633",
     "title": "姆明暖冬滑雪主题·全国首展",
     "category": "other",
