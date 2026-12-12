@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "d7d1519f722d",
+    "title": "天津方特跨年雪山火锅节",
+    "category": "exhibition",
+    "sub_tags": [
+      "冰雪节"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "天津方特欢乐世界",
+    "address": "天津市滨海新区中生大道4888号",
+    "price_info": null,
+    "description": "冰雪游戏、巨型雪山火锅、冰雪巡游 和城堡花礼秀将轮番 “上桌” 带你 “涮” 一场不一样的跨年狂欢",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 19,
+    "days_to_start": 19,
+    "source_url": "https://tj.bendibao.com/xiuxian/20261211/176632.shtm",
+    "source_count": 1,
+    "source_names": [
+      "天津·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "c9aca023e45b",
+    "title": "天津滨海科技馆科学游园会",
+    "category": "exhibition",
+    "sub_tags": [
+      "游园会"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "滨海科技馆",
+    "address": "天津市滨海新区旭升路347号滨海文化中心WL1-029",
+    "price_info": null,
+    "description": "来滨海科技馆闯关、看展演、逛影院、兑文创。任务盲盒、剧本解谜攒智慧币，实验秀、静电秀、行星讲堂轮番开演，三大特效剧场错峰轮播",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 22,
+    "days_to_start": 20,
+    "source_url": "https://tj.bendibao.com/xiuxian/20261211/176631.shtm",
+    "source_count": 1,
+    "source_names": [
+      "天津·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  }
+]
