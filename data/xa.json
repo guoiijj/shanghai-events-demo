@@ -23,7 +23,7 @@
     "source_names": [
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-12",
     "organizer": "西安万象城",
     "image": ""
   },
@@ -52,7 +52,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-12",
     "organizer": "西安万象城",
     "image": ""
   },
@@ -81,7 +81,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-12",
     "organizer": "西安交通大学",
     "image": ""
   },
@@ -110,8 +110,36 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-12",
     "organizer": "大雁塔广场音乐喷泉",
+    "image": ""
+  },
+  {
+    "id": "3ad24b28cdb2",
+    "title": "2027白鹿原影视城跨年音乐派对活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "唱歌活动"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "白鹿原影视城",
+    "address": "西安市蓝田县前卫镇107省道(将军岭隧道西1公里处)",
+    "price_info": null,
+    "description": "零点启新（倒数＋雪花＋气球＋彩带＋泡泡＋电音＋篝火）",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 20,
+    "days_to_start": 19,
+    "source_url": "https://xa.bendibao.com/xiuxian/20261210/155847.shtm",
+    "source_count": 1,
+    "source_names": [
+      "西安·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
     "image": ""
   },
   {
@@ -139,7 +167,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-12",
     "organizer": "西安浐灞丝路国际文化艺术中心",
     "image": ""
   },
@@ -167,7 +195,7 @@
     "source_names": [
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-12",
     "organizer": "西安国际会展中心",
     "image": ""
   },
@@ -196,7 +224,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-12",
     "organizer": "西安浐灞丝路国际文化艺术中心",
     "image": ""
   }

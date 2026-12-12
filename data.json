@@ -54,7 +54,7 @@
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": null,
     "image": ""
   },
@@ -112,7 +112,7 @@
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": null,
     "image": ""
   },
@@ -140,7 +140,7 @@
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": "上海世博文化公园",
     "image": ""
   },
@@ -194,7 +194,7 @@
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": "滴水湖",
     "image": ""
   },
@@ -222,7 +222,7 @@
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": null,
     "image": ""
   },
@@ -343,6 +343,34 @@
     "image": ""
   },
   {
+    "id": "ee74df64e5b1",
+    "title": "上海鲜花港年宵花展",
+    "category": "exhibition",
+    "sub_tags": [
+      "花市"
+    ],
+    "start_time": "2026-12-12",
+    "end_time": "2027-02-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海鲜花港",
+    "address": "上海市浦东新区东海农场振东路2号",
+    "price_info": null,
+    "description": "汇集花卉、绿植、文创好物300多个品种，设新春吉祥如意区、优雅兰韵区、鲜花浪漫区、热植体验区、亲子花艺体验区等六大花境分区，可赏花打卡、花艺手作、参与打卡抽礼包，是上海冬日赏花与年宵采购的好去处。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 53,
+    "days_to_start": 0,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261211/310862.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
     "id": "e7a175ca9620",
     "title": "minini x SESAME STREET全国首展",
     "category": "popup_store",
@@ -420,7 +448,7 @@
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": "陆家嘴中心L+mall",
     "image": ""
   },
@@ -453,7 +481,7 @@
       "上海本地宝 · 休闲",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": "上海博物馆东馆",
     "image": ""
   },
@@ -482,7 +510,7 @@
       "上海本地宝 · 展览",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": "上海科技馆",
     "image": ""
   },
@@ -516,7 +544,7 @@
       "上海本地宝 · 展览",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-12",
     "organizer": "上海博物馆人民广场馆",
     "image": ""
   },
@@ -663,7 +691,7 @@
     "source_names": [
       "上海·市集"
     ],
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-12",
     "organizer": null,
     "image": ""
   },
@@ -699,6 +727,88 @@
     "image": ""
   },
   {
+    "id": "603b05c78a21",
+    "title": "“中国体育彩票”2027上海长滩观光塔垂直登高赛",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海长滩观光塔",
+    "address": "上海市宝山区云海路59号",
+    "price_info": null,
+    "description": "元旦登高赛，从B1攀至18层、垂直高度180米，设精英组、大众组、团体组，完赛可获奖牌，精英组前三名有奖金",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 20,
+    "days_to_start": 20,
+    "source_url": "https://sh.bendibao.com/xiuxian/2026129/310808.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "8761519fe400",
+    "title": "2027年奉贤区元旦迎新欢乐跑",
+    "category": "exhibition",
+    "sub_tags": [
+      "健康跑"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海海湾户外运动场",
+    "address": "上海市奉贤区海湾镇明城路288号",
+    "price_info": null,
+    "description": "首次向全民开放的职业越野赛道，设10公里精英组（芯片计时）、长者健步走、亲子越野跑家庭组，报名即享赛事包、纪念T恤、完赛奖牌等礼包，现场还有迎新市集、AI海湾头条定制报纸等互动",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 20,
+    "days_to_start": 20,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261211/310851.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "e932d3b597ea",
+    "title": "Park嘉年花·2027年宵花派对市集（第四届年宵花市集）",
+    "category": "exhibition",
+    "sub_tags": [
+      "花市"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-24",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "嘉北郊野公园",
+    "address": "上海市嘉定区嘉安公路",
+    "price_info": null,
+    "description": "年宵花市集设喜气影棚全家福/宠物拍摄、年花与9.9元植物超市、四驱车竞速、非遗手作与轻食，购福袋可抽奖，三届元老可免费拍全家福",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 43,
+    "days_to_start": 20,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261211/310861.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
     "id": "9f3801707505",
     "title": "思南·复兴年宵花市",
     "category": "market",
@@ -722,7 +832,7 @@
     "source_names": [
       "上海·市集"
     ],
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-12",
     "organizer": null,
     "image": ""
   },

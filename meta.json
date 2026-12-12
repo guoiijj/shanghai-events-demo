@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-12T01:09:25+08:00",
+  "generated_at": "2026-12-12T12:32:30+08:00",
   "counts": {
-    "published": 33,
-    "ongoing": 20,
-    "upcoming": 6,
+    "published": 37,
+    "ongoing": 21,
+    "upcoming": 9,
     "unknown": 7,
-    "total_db": 466,
+    "total_db": 471,
     "all_cities": {
-      "published": 151,
-      "ongoing": 112,
-      "upcoming": 32,
+      "published": 157,
+      "ongoing": 113,
+      "upcoming": 37,
       "unknown": 7
     }
   },
   "city": "sh",
   "run": {
-    "mode": "night",
-    "new": 19,
-    "merged": 23,
+    "mode": "sweep",
+    "cities": 15,
+    "channels": 1,
+    "new": 6,
     "blocked": 0,
-    "fail": 69,
-    "done": 6
+    "seconds": 147
   }
 }
