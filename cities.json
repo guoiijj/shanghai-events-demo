@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T16:32:19+08:00",
+  "generated_at": "2026-12-12T20:32:19+08:00",
   "city_count": 75,
-  "total_published": 164,
+  "total_published": 177,
   "cities": [
     {
       "code": "sh",
@@ -51,6 +51,16 @@
       "published": 19,
       "ongoing": 11,
       "upcoming": 8,
+      "unknown": 0
+    },
+    {
+      "code": "dg",
+      "name": "东莞",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 14,
+      "ongoing": 4,
+      "upcoming": 10,
       "unknown": 0
     },
     {
@@ -124,16 +134,6 @@
       "unknown": 0
     },
     {
-      "code": "dg",
-      "name": "东莞",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 2,
-      "ongoing": 2,
-      "upcoming": 0,
-      "unknown": 0
-    },
-    {
       "code": "tj",
       "name": "天津",
       "tier": 2,
@@ -151,6 +151,16 @@
       "published": 2,
       "ongoing": 2,
       "upcoming": 0,
+      "unknown": 0
+    },
+    {
+      "code": "zz",
+      "name": "郑州",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 1,
+      "ongoing": 0,
+      "upcoming": 1,
       "unknown": 0
     },
     {
@@ -176,16 +186,6 @@
     {
       "code": "nb",
       "name": "宁波",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 0,
-      "ongoing": 0,
-      "upcoming": 0,
-      "unknown": 0
-    },
-    {
-      "code": "zz",
-      "name": "郑州",
       "tier": 2,
       "tier_label": "新一线",
       "published": 0,

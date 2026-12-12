@@ -1,5 +1,61 @@
 [
   {
+    "id": "a9881490808c",
+    "title": "东莞茶山南社第十届忠孝文化活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "文化节"
+    ],
+    "start_time": "2026-12-11",
+    "end_time": "2026-12-12",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "南社明清古村落",
+    "address": "东莞市茶山镇西甫巷20号",
+    "price_info": null,
+    "description": "有采香仪式、斋醮巡游、家风传承、千叟宴等丰富民俗活动。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 0,
+    "days_to_start": -1,
+    "source_url": "https://dg.bendibao.com/xiuxian/20261210/184034.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "fded5d3d871a",
+    "title": "东莞科学馆周末活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "科幻展"
+    ],
+    "start_time": "2026-11-14",
+    "end_time": "2026-12-13",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "东莞科学馆",
+    "address": "东莞市莞城街道新芬路38号",
+    "price_info": null,
+    "description": "看科普展览、带娃做琥珀实验，趣味二进制、把科学玩起来。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 1,
+    "days_to_start": -28,
+    "source_url": "https://dg.bendibao.com/xiuxian/20261113/183791.shtm",
+    "source_count": 3,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": "东莞科学馆",
+    "image": ""
+  },
+  {
     "id": "bea2b07aea3b",
     "title": "东莞宠物与渔业活动免费开放活动",
     "category": "exhibition",
@@ -23,7 +79,7 @@
     "source_names": [
       "东莞·周末活动"
     ],
-    "last_verified": "2026-11-30",
+    "last_verified": "2026-12-12",
     "organizer": "东莞市动物疫病预防控制中心同沙基地",
     "image": ""
   },
@@ -51,8 +107,288 @@
     "source_names": [
       "东莞·周末活动"
     ],
-    "last_verified": "2026-11-30",
+    "last_verified": "2026-12-12",
     "organizer": "东莞文化馆",
+    "image": ""
+  },
+  {
+    "id": "a011e4a7c2c5",
+    "title": "第七届广东省森林文化周亲子嘉年华",
+    "category": "exhibition",
+    "sub_tags": [
+      "景区开放"
+    ],
+    "start_time": "2026-12-13",
+    "end_time": "2026-12-13",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "广东九洞森林公园",
+    "address": null,
+    "price_info": null,
+    "description": "走进森林，探秘自然，解锁趣味科普闯关！",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 1,
+    "days_to_start": 1,
+    "source_url": "https://dg.bendibao.com/xiuxian/20261210/184032.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "4805f7bc4b11",
+    "title": "飞越东莞—候鸟迁飞通道上的野生动物朋友自然教育活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "景区开放"
+    ],
+    "start_time": "2026-12-13",
+    "end_time": "2026-12-13",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "大岭山森林公园",
+    "address": "东莞市大岭山怀林路尽头往西直走500米",
+    "price_info": null,
+    "description": "候鸟科普课堂、鸟屋拼接·涂鸦小手工、竞答赢奖品",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 1,
+    "days_to_start": 1,
+    "source_url": "https://dg.bendibao.com/xiuxian/20261211/184051.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "2d6a0106a21d",
+    "title": "绿美广东公益创投活动 探访华阳湖的湿地朋友圈",
+    "category": "exhibition",
+    "sub_tags": [
+      "景区开放"
+    ],
+    "start_time": "2026-12-13",
+    "end_time": "2026-12-13",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "华阳湖国家湿地公园",
+    "address": "东莞市麻涌镇兴华路",
+    "price_info": null,
+    "description": "认识华阳湖的水文脉络、水生植物、生态修复的湿地生态环境",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 1,
+    "days_to_start": 1,
+    "source_url": "https://dg.bendibao.com/xiuxian/20261211/184052.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "761ff49970bd",
+    "title": "2026-2027赛季CBA联赛东莞赛区赛事",
+    "category": "exhibition",
+    "sub_tags": [
+      "球赛"
+    ],
+    "start_time": "2026-12-17",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "东莞银行篮球中心",
+    "address": "东部快速路与松山湖大道交汇处",
+    "price_info": null,
+    "description": "一起为主队广东队加油助威！",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 19,
+    "days_to_start": 5,
+    "source_url": "https://dg.bendibao.com/xiuxian/2025321/175691.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "2a64de5f6ac3",
+    "title": "第四届莞企莞货(东莞优品)交易会",
+    "category": "exhibition",
+    "sub_tags": [
+      "行业展"
+    ],
+    "start_time": "2026-12-18",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "广东现代国际展览中心",
+    "address": "广东省东莞市厚街镇家具大道1号",
+    "price_info": null,
+    "description": "预计面积达20,000平方米，计划邀约400家参展商。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 8,
+    "days_to_start": 6,
+    "source_url": "https://dg.bendibao.com/xiuxian/20251126/180332.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "059c9f4ba77d",
+    "title": "2026第七届中国创新食品大会暨中国烘焙休闲食品展",
+    "category": "exhibition",
+    "sub_tags": [
+      "食博会"
+    ],
+    "start_time": "2026-12-18",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "广东现代国际展览中心",
+    "address": "广东省东莞市厚街镇家具大道1号",
+    "price_info": null,
+    "description": "3万平方米展馆、拟邀500多家厂商、1000余个品牌",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 8,
+    "days_to_start": 6,
+    "source_url": "https://dg.bendibao.com/xiuxian/2025625/177485.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "f31f89c1730b",
+    "title": "第14届道滘美食文化周",
+    "category": "market",
+    "sub_tags": [
+      "美食市集"
+    ],
+    "start_time": "2026-12-30",
+    "end_time": "2027-01-04",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "济川广场",
+    "address": "东莞市桥东大街1号",
+    "price_info": null,
+    "description": "老广情怀、异域风味老字号、夜市爆款等",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 23,
+    "days_to_start": 18,
+    "source_url": "https://dg.bendibao.com/xiuxian/2026129/184022.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "ea32eabc2ea1",
+    "title": "东莞科普竞赛潮玩嘉年华海陆空争霸赛",
+    "category": "exhibition",
+    "sub_tags": [
+      "机器人大赛"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-02",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "中国潮玩之都·漫博中心展览馆",
+    "address": "东莞市石排镇东园大道石排段321号~323号",
+    "price_info": null,
+    "description": "无人机足球／车辆模型／航海模型科技竞技比赛",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 21,
+    "days_to_start": 20,
+    "source_url": "https://dg.bendibao.com/xiuxian/20261210/184031.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "96c3046fd7c2",
+    "title": "2027虎门迎春花市",
+    "category": "exhibition",
+    "sub_tags": [
+      "花市"
+    ],
+    "start_time": "2027-01-05",
+    "end_time": "2027-02-05",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "虎门会展中心",
+    "address": "东莞市虎门镇连升中路和教育路交界处",
+    "price_info": null,
+    "description": "各式年桔、高档盆花、春联福字、新年节庆好物一站式配齐。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 55,
+    "days_to_start": 24,
+    "source_url": "https://dg.bendibao.com/xiuxian/20261211/184049.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "ee5f1e9c7057",
+    "title": "东莞迎春花市",
+    "category": "exhibition",
+    "sub_tags": [
+      "年货会"
+    ],
+    "start_time": "2027-01-28",
+    "end_time": "2027-02-05",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "东莞中心公园",
+    "address": "东莞市南城街道规划二路与规划四路交叉路口",
+    "price_info": null,
+    "description": "整条花街铺成年味，本土小吃和各地风味、逛吃之间就是过年。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 55,
+    "days_to_start": 47,
+    "source_url": "https://dg.bendibao.com/xiuxian/20241029/174566.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": null,
     "image": ""
   }
 ]
