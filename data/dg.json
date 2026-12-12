@@ -1,33 +1,5 @@
 [
   {
-    "id": "a9881490808c",
-    "title": "东莞茶山南社第十届忠孝文化活动",
-    "category": "exhibition",
-    "sub_tags": [
-      "文化节"
-    ],
-    "start_time": "2026-12-11",
-    "end_time": "2026-12-12",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "南社明清古村落",
-    "address": "东莞市茶山镇西甫巷20号",
-    "price_info": null,
-    "description": "有采香仪式、斋醮巡游、家风传承、千叟宴等丰富民俗活动。",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 0,
-    "days_to_start": -1,
-    "source_url": "https://dg.bendibao.com/xiuxian/20261210/184034.shtm",
-    "source_count": 1,
-    "source_names": [
-      "东莞·周末活动"
-    ],
-    "last_verified": "2026-12-12",
-    "organizer": null,
-    "image": ""
-  },
-  {
     "id": "fded5d3d871a",
     "title": "东莞科学馆周末活动",
     "category": "exhibition",
@@ -44,8 +16,8 @@
     "description": "看科普展览、带娃做琥珀实验，趣味二进制、把科学玩起来。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 1,
-    "days_to_start": -28,
+    "days_left": 0,
+    "days_to_start": -29,
     "source_url": "https://dg.bendibao.com/xiuxian/20261113/183791.shtm",
     "source_count": 3,
     "source_names": [
@@ -72,8 +44,8 @@
     "description": "探秘爬宠、莞产鳗鱼和锦鲤，宠物与渔业活动免费开放",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 1,
-    "days_to_start": -7,
+    "days_left": 0,
+    "days_to_start": -8,
     "source_url": "https://dg.bendibao.com/xiuxian/20261127/183915.shtm",
     "source_count": 1,
     "source_names": [
@@ -81,34 +53,6 @@
     ],
     "last_verified": "2026-12-12",
     "organizer": "东莞市动物疫病预防控制中心同沙基地",
-    "image": ""
-  },
-  {
-    "id": "33faf10f6619",
-    "title": "东莞市文化馆活动汇总",
-    "category": "exhibition",
-    "sub_tags": [
-      "兴趣培训"
-    ],
-    "start_time": "2026-01-01",
-    "end_time": "2026-12-31",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "东莞文化馆",
-    "address": "东莞市万江街道鸿福西路6号",
-    "price_info": null,
-    "description": "看晚会、听讲座、逛市集…",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 19,
-    "days_to_start": -345,
-    "source_url": "http://dg.bendibao.com/xiuxian/2025626/177529.shtm",
-    "source_count": 2,
-    "source_names": [
-      "东莞·周末活动"
-    ],
-    "last_verified": "2026-12-12",
-    "organizer": "东莞文化馆",
     "image": ""
   },
   {
@@ -127,9 +71,9 @@
     "price_info": null,
     "description": "走进森林，探秘自然，解锁趣味科普闯关！",
     "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 1,
-    "days_to_start": 1,
+    "status": "ongoing",
+    "days_left": 0,
+    "days_to_start": 0,
     "source_url": "https://dg.bendibao.com/xiuxian/20261210/184032.shtm",
     "source_count": 1,
     "source_names": [
@@ -155,9 +99,9 @@
     "price_info": null,
     "description": "候鸟科普课堂、鸟屋拼接·涂鸦小手工、竞答赢奖品",
     "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 1,
-    "days_to_start": 1,
+    "status": "ongoing",
+    "days_left": 0,
+    "days_to_start": 0,
     "source_url": "https://dg.bendibao.com/xiuxian/20261211/184051.shtm",
     "source_count": 1,
     "source_names": [
@@ -183,9 +127,9 @@
     "price_info": null,
     "description": "认识华阳湖的水文脉络、水生植物、生态修复的湿地生态环境",
     "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 1,
-    "days_to_start": 1,
+    "status": "ongoing",
+    "days_left": 0,
+    "days_to_start": 0,
     "source_url": "https://dg.bendibao.com/xiuxian/20261211/184052.shtm",
     "source_count": 1,
     "source_names": [
@@ -193,6 +137,34 @@
     ],
     "last_verified": "2026-12-12",
     "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "33faf10f6619",
+    "title": "东莞市文化馆活动汇总",
+    "category": "exhibition",
+    "sub_tags": [
+      "兴趣培训"
+    ],
+    "start_time": "2026-01-01",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "东莞文化馆",
+    "address": "东莞市万江街道鸿福西路6号",
+    "price_info": null,
+    "description": "看晚会、听讲座、逛市集…",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 18,
+    "days_to_start": -346,
+    "source_url": "http://dg.bendibao.com/xiuxian/2025626/177529.shtm",
+    "source_count": 2,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-12",
+    "organizer": "东莞文化馆",
     "image": ""
   },
   {
@@ -212,8 +184,8 @@
     "description": "一起为主队广东队加油助威！",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 19,
-    "days_to_start": 5,
+    "days_left": 18,
+    "days_to_start": 4,
     "source_url": "https://dg.bendibao.com/xiuxian/2025321/175691.shtm",
     "source_count": 1,
     "source_names": [
@@ -240,8 +212,8 @@
     "description": "预计面积达20,000平方米，计划邀约400家参展商。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 8,
-    "days_to_start": 6,
+    "days_left": 7,
+    "days_to_start": 5,
     "source_url": "https://dg.bendibao.com/xiuxian/20251126/180332.shtm",
     "source_count": 1,
     "source_names": [
@@ -268,8 +240,8 @@
     "description": "3万平方米展馆、拟邀500多家厂商、1000余个品牌",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 8,
-    "days_to_start": 6,
+    "days_left": 7,
+    "days_to_start": 5,
     "source_url": "https://dg.bendibao.com/xiuxian/2025625/177485.shtm",
     "source_count": 1,
     "source_names": [
@@ -296,8 +268,8 @@
     "description": "老广情怀、异域风味老字号、夜市爆款等",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 23,
-    "days_to_start": 18,
+    "days_left": 22,
+    "days_to_start": 17,
     "source_url": "https://dg.bendibao.com/xiuxian/2026129/184022.shtm",
     "source_count": 1,
     "source_names": [
@@ -324,8 +296,8 @@
     "description": "无人机足球／车辆模型／航海模型科技竞技比赛",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 21,
-    "days_to_start": 20,
+    "days_left": 20,
+    "days_to_start": 19,
     "source_url": "https://dg.bendibao.com/xiuxian/20261210/184031.shtm",
     "source_count": 1,
     "source_names": [
@@ -352,8 +324,8 @@
     "description": "各式年桔、高档盆花、春联福字、新年节庆好物一站式配齐。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 55,
-    "days_to_start": 24,
+    "days_left": 54,
+    "days_to_start": 23,
     "source_url": "https://dg.bendibao.com/xiuxian/20261211/184049.shtm",
     "source_count": 1,
     "source_names": [
@@ -380,8 +352,8 @@
     "description": "整条花街铺成年味，本土小吃和各地风味、逛吃之间就是过年。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 55,
-    "days_to_start": 47,
+    "days_left": 54,
+    "days_to_start": 46,
     "source_url": "https://dg.bendibao.com/xiuxian/20241029/174566.shtm",
     "source_count": 1,
     "source_names": [
