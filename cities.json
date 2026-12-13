@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T20:32:39+08:00",
+  "generated_at": "2026-12-14T01:08:32+08:00",
   "city_count": 75,
-  "total_published": 176,
+  "total_published": 165,
   "cities": [
     {
       "code": "sh",
       "name": "上海",
       "tier": 1,
       "tier_label": "一线",
-      "published": 37,
-      "ongoing": 21,
+      "published": 34,
+      "ongoing": 18,
       "upcoming": 9,
       "unknown": 7
     },
@@ -18,8 +18,8 @@
       "name": "广州",
       "tier": 1,
       "tier_label": "一线",
-      "published": 14,
-      "ongoing": 10,
+      "published": 13,
+      "ongoing": 9,
       "upcoming": 4,
       "unknown": 0
     },
@@ -54,16 +54,6 @@
       "unknown": 0
     },
     {
-      "code": "dg",
-      "name": "东莞",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 13,
-      "ongoing": 6,
-      "upcoming": 7,
-      "unknown": 0
-    },
-    {
       "code": "km",
       "name": "昆明",
       "tier": 2,
@@ -74,13 +64,13 @@
       "unknown": 0
     },
     {
-      "code": "cs",
-      "name": "长沙",
+      "code": "dg",
+      "name": "东莞",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 9,
-      "ongoing": 9,
-      "upcoming": 0,
+      "published": 8,
+      "ongoing": 1,
+      "upcoming": 7,
       "unknown": 0
     },
     {
@@ -91,6 +81,16 @@
       "published": 8,
       "ongoing": 4,
       "upcoming": 4,
+      "unknown": 0
+    },
+    {
+      "code": "cs",
+      "name": "长沙",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 8,
+      "ongoing": 8,
+      "upcoming": 0,
       "unknown": 0
     },
     {
@@ -254,16 +254,6 @@
       "unknown": 0
     },
     {
-      "code": "xm",
-      "name": "厦门",
-      "tier": 3,
-      "tier_label": "二线",
-      "published": 1,
-      "ongoing": 1,
-      "upcoming": 0,
-      "unknown": 0
-    },
-    {
       "code": "tz",
       "name": "台州",
       "tier": 3,
@@ -356,6 +346,16 @@
     {
       "code": "nt",
       "name": "南通",
+      "tier": 3,
+      "tier_label": "二线",
+      "published": 0,
+      "ongoing": 0,
+      "upcoming": 0,
+      "unknown": 0
+    },
+    {
+      "code": "xm",
+      "name": "厦门",
       "tier": 3,
       "tier_label": "二线",
       "published": 0,

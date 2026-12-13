@@ -1,33 +1,5 @@
 [
   {
-    "id": "f0bf944d31b3",
-    "title": "2026年第十届亚宠华南展",
-    "category": "exhibition",
-    "sub_tags": [
-      "宠物展"
-    ],
-    "start_time": "2026-12-11",
-    "end_time": "2026-12-13",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "广州广交会展馆B区",
-    "address": "广州市海珠区阅江中路382号",
-    "price_info": null,
-    "description": "，展会将以53,000平方米展示规模，汇聚350+家优质宠物企业，以及2,000+国内外品牌，集中呈现爆款产品、国潮宠物产品、全球好物。",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 0,
-    "days_to_start": -2,
-    "source_url": "https://gz.bendibao.com/xiuxian/20261126/374411.shtm",
-    "source_count": 1,
-    "source_names": [
-      "广州·周末活动"
-    ],
-    "last_verified": "2026-12-12",
-    "organizer": "广州广交会展馆B区",
-    "image": ""
-  },
-  {
     "id": "8c6b9b3bbe5c",
     "title": "2026年广州国际灯光秀",
     "category": "exhibition",
@@ -44,8 +16,8 @@
     "description": "本届灯光节设置灯光艺术、灯光装置、城市楼宇影像、城市幻光森林、建筑3D Mapping五大赛道",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 1,
-    "days_to_start": -9,
+    "days_left": 0,
+    "days_to_start": -10,
     "source_url": "http://gz.bendibao.com/xiuxian/2026114/373785.shtm",
     "source_count": 2,
     "source_names": [
@@ -72,8 +44,8 @@
     "description": "今年园博会首次将核心主场设在融德里城市更新片区及历史文化街区周边，园区融合岭南园艺美学、绿色花卉产业、科创宜居场景，创新打造“景、文、商、旅、科”一体融合的全新园博范式。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 1,
-    "days_to_start": -23,
+    "days_left": 0,
+    "days_to_start": -24,
     "source_url": "http://gz.bendibao.com/xiuxian/20261116/374104.shtm",
     "source_count": 2,
     "source_names": [
@@ -101,8 +73,8 @@
     "description": "作品部分以“集萃·呈变”为题，分为“承续与开拓”“吸纳与破壁”“深耕与拓域”“新锐与未来”四个板块，百年陕西油画，一次看完。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 5,
-    "days_to_start": -37,
+    "days_left": 4,
+    "days_to_start": -38,
     "source_url": "https://gz.bendibao.com/xiuxian/20261210/374733.shtm",
     "source_count": 1,
     "source_names": [
@@ -129,8 +101,8 @@
     "description": "1996年，青州龙兴寺窖藏惊世出土，400余尊沉睡了近千年的佛造像重见天日，震惊世界，2026年这抹穿越千年的中国微笑，终于抵达了广州！",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 6,
-    "days_to_start": -3,
+    "days_left": 5,
+    "days_to_start": -4,
     "source_url": "https://gz.bendibao.com/xiuxian/20261210/374735.shtm",
     "source_count": 1,
     "source_names": [
@@ -157,8 +129,8 @@
     "description": "精心遴选广东省博物馆及全国多家文博机构珍藏的逾200件（套）文物，以广东千年外贸发展脉络为主线，通过文物实证与制度演进的双重叙事。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 63,
-    "days_to_start": -3,
+    "days_left": 62,
+    "days_to_start": -4,
     "source_url": "https://gz.bendibao.com/xiuxian/20261210/374737.shtm",
     "source_count": 1,
     "source_names": [
@@ -185,8 +157,8 @@
     "description": "从“闺门内外”“善持中馈”“比翼连枝”三部分展开，120余件（套）文物来自广州、洛阳、山西等地，结合文人笔记、方志、墓志、绘画及场景复原。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 77,
-    "days_to_start": -3,
+    "days_left": 76,
+    "days_to_start": -4,
     "source_url": "https://gz.bendibao.com/xiuxian/20261210/374738.shtm",
     "source_count": 1,
     "source_names": [
@@ -213,8 +185,8 @@
     "description": "利用数字多媒体技术，打破历史文物与观众之间的时空边界，引领观者走入画卷之中，探寻《千里江山图》可行、可游、可望、可居的美学意境，还可以随手缩放，想看哪段看哪段。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 133,
-    "days_to_start": -28,
+    "days_left": 132,
+    "days_to_start": -29,
     "source_url": "https://gz.bendibao.com/xiuxian/20261210/374734.shtm",
     "source_count": 1,
     "source_names": [
@@ -241,8 +213,8 @@
     "description": "展览以西村窑产品为主，联合广州其他唐宋窑址产品、城市考古遗址出土各地窑口瓷器、海外沉船文物及现代非遗作品，通过约370件文物，构建“背景一生产一流通一交流一传承”的叙事脉络。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 161,
-    "days_to_start": -36,
+    "days_left": 160,
+    "days_to_start": -37,
     "source_url": "https://gz.bendibao.com/xiuxian/20261210/374739.shtm",
     "source_count": 1,
     "source_names": [
@@ -269,8 +241,8 @@
     "description": "年度重磅大展，展览分“岭南福地”“千年商都”“人文荟萃”“进步大门”“勇立潮头”五大篇章，展出文物410余件（套），含一级文物51件，全国独一份的丝缕玉衣也在其中。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 252,
-    "days_to_start": -3,
+    "days_left": 251,
+    "days_to_start": -4,
     "source_url": "https://gz.bendibao.com/xiuxian/20261210/374736.shtm",
     "source_count": 1,
     "source_names": [
@@ -297,8 +269,8 @@
     "description": "本届美食节以“食在广州·和遇全球”为主题，以美食为纽带、文化为内核、科技为支撑、惠民为导向。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 9,
-    "days_to_start": 3,
+    "days_left": 8,
+    "days_to_start": 2,
     "source_url": "https://gz.bendibao.com/xiuxian/20261211/374763.shtm",
     "source_count": 1,
     "source_names": [
@@ -325,8 +297,8 @@
     "description": "预计汽车品牌涵盖豪华、合资、自主、新能源多个细分领域热门车型",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 7,
-    "days_to_start": 6,
+    "days_left": 6,
+    "days_to_start": 5,
     "source_url": "https://gz.bendibao.com/xiuxian/20261125/374317.shtm",
     "source_count": 1,
     "source_names": [
@@ -353,8 +325,8 @@
     "description": "丰富票种随心选择，花式玩转漫展不烧心！元旦Happy行程，虫娘全包啦！",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 21,
-    "days_to_start": 19,
+    "days_left": 20,
+    "days_to_start": 18,
     "source_url": "https://gz.bendibao.com/xiuxian/20261112/374029.shtm",
     "source_count": 2,
     "source_names": [
@@ -381,8 +353,8 @@
     "description": "2027年云山登新高白云山启岁迎新跑跑进2027，把新年跑得热气腾腾",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 19,
-    "days_to_start": 19,
+    "days_left": 18,
+    "days_to_start": 18,
     "source_url": "https://gz.bendibao.com/xiuxian/2026128/374661.shtm",
     "source_count": 1,
     "source_names": [
