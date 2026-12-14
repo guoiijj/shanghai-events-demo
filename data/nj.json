@@ -23,8 +23,36 @@
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-14",
     "organizer": "南京栖霞山风景名胜区",
+    "image": ""
+  },
+  {
+    "id": "0d867e24148b",
+    "title": "红山森林动物园惠民游园活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "景区开放"
+    ],
+    "start_time": "2026-12-14",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "红山森林动物园",
+    "address": "和燕路168号南京市红山森林动物园",
+    "price_info": null,
+    "description": "免费开放日",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 6,
+    "days_to_start": 0,
+    "source_url": "https://nj.bendibao.com/xiuxian/20241119/168855.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
     "image": ""
   },
   {
@@ -51,7 +79,7 @@
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-14",
     "organizer": "南京大学",
     "image": ""
   },
@@ -79,7 +107,7 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-14",
     "organizer": "上秦淮国际文化交流中心",
     "image": ""
   },
@@ -107,7 +135,7 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-14",
     "organizer": "南京六角广场",
     "image": ""
   },
@@ -135,7 +163,7 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-14",
     "organizer": "环亚凯瑟琳广场",
     "image": ""
   },
@@ -163,8 +191,64 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-14",
     "organizer": "御和圆大酒店",
+    "image": ""
+  },
+  {
+    "id": "92b7e2326690",
+    "title": "牛首山跨年活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "无人机"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "牛首山文化旅游区",
+    "address": "江苏省南京市江宁区宁丹大道18号",
+    "price_info": null,
+    "description": "鱼灯巡游、无人机表演、跨年音乐会、撞钟祈福等活动",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 17,
+    "days_to_start": 17,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261211/184687.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "0f325e0c29ee",
+    "title": "栖霞山·银河左岸跨年音乐节",
+    "category": "exhibition",
+    "sub_tags": [
+      "音乐节"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "南京栖霞山风景名胜区",
+    "address": "江苏省南京市栖霞区栖霞街88号",
+    "price_info": null,
+    "description": "南京栖霞山·银河左岸音乐节将迎来跨年专场，痛仰、二手玫瑰、梁博、逃跑计划等13组艺人轮番登台，零点倒计时跨年",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 17,
+    "days_to_start": 17,
+    "source_url": "https://nj.bendibao.com/xiuxian/2026127/184572.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
     "image": ""
   }
 ]
