@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T20:23:23+08:00",
+  "generated_at": "2026-12-15T01:08:48+08:00",
   "city_count": 75,
-  "total_published": 176,
+  "total_published": 171,
   "cities": [
     {
       "code": "sh",
@@ -18,8 +18,8 @@
       "name": "广州",
       "tier": 1,
       "tier_label": "一线",
-      "published": 13,
-      "ongoing": 9,
+      "published": 11,
+      "ongoing": 7,
       "upcoming": 4,
       "unknown": 0
     },
@@ -44,18 +44,18 @@
       "unknown": 0
     },
     {
-      "code": "suzhou",
-      "name": "苏州",
+      "code": "km",
+      "name": "昆明",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 19,
-      "ongoing": 11,
+      "published": 18,
+      "ongoing": 10,
       "upcoming": 8,
       "unknown": 0
     },
     {
-      "code": "km",
-      "name": "昆明",
+      "code": "suzhou",
+      "name": "苏州",
       "tier": 2,
       "tier_label": "新一线",
       "published": 18,
@@ -98,8 +98,8 @@
       "name": "长沙",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 8,
-      "ongoing": 8,
+      "published": 7,
+      "ongoing": 7,
       "upcoming": 0,
       "unknown": 0
     },
@@ -498,8 +498,8 @@
       "name": "中山",
       "tier": 4,
       "tier_label": "三线热门",
-      "published": 2,
-      "ongoing": 2,
+      "published": 1,
+      "ongoing": 1,
       "upcoming": 0,
       "unknown": 0
     },
