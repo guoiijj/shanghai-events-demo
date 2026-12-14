@@ -23,7 +23,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-14",
     "organizer": "昆明植物园",
     "image": ""
   },
@@ -51,7 +51,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-14",
     "organizer": "呈贡文体中心",
     "image": ""
   },
@@ -79,8 +79,34 @@
     "source_names": [
       "昆明·免费活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-14",
     "organizer": "昆明植物园",
+    "image": ""
+  },
+  {
+    "id": "e8dd3dbc57fe",
+    "title": "百里·春秋12月活动月历",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2026-12-01",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "百里春秋春城会客厅",
+    "address": "昆明市官渡区滇池湖滨半岛云南省昆明市官渡区海华街与通福路交叉口西北方向85米",
+    "price_info": null,
+    "description": "12月整月推出合唱团、科普讲座、纪录片鉴赏、观星、亲子戏剧工作坊、研学工坊等系列活动，免费入场无需预约",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 17,
+    "days_to_start": -13,
+    "source_url": "https://km.bendibao.com/xiuxian/2026121/108852.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
     "image": ""
   },
   {
@@ -107,7 +133,7 @@
     "source_names": [
       "昆明·市集"
     ],
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-14",
     "organizer": null,
     "image": ""
   },
@@ -135,7 +161,7 @@
     "source_names": [
       "昆明·市集"
     ],
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-14",
     "organizer": null,
     "image": ""
   },
@@ -161,7 +187,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-14",
     "organizer": "金马碧鸡坊",
     "image": ""
   },
@@ -189,7 +215,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-14",
     "organizer": "云南省博物馆",
     "image": ""
   },
@@ -217,7 +243,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-14",
     "organizer": "昆明双桥夜市",
     "image": ""
   },
@@ -243,8 +269,204 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-14",
     "organizer": "昆明融创海世界",
+    "image": ""
+  },
+  {
+    "id": "46e0d2847e5f",
+    "title": "奔赴新光2027-星光派对-青春流行音乐现场",
+    "category": "exhibition",
+    "sub_tags": [
+      "livehouse"
+    ],
+    "start_time": "2026-12-25",
+    "end_time": "2026-12-25",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "昆明空格现场(新迎店)",
+    "address": "昆明市盘龙区东华街道办事处白云路168号瑞鼎城悦容汇购物公园B1008B-1号商铺",
+    "price_info": null,
+    "description": "青春流行音乐现场，站席观演，实名制购票入场",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 11,
+    "days_to_start": 11,
+    "source_url": "https://km.bendibao.com/xiuxian/20261125/108750.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "612f87fa8326",
+    "title": "昆明恐龙嗨跨年音乐节",
+    "category": "exhibition",
+    "sub_tags": [
+      "音乐节"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "云南省昆明滇池国际会展中心",
+    "address": "云南省昆明市官渡区环湖东路",
+    "price_info": null,
+    "description": "跨年音乐节双日演出，房东的猫、筷子兄弟、马思唯等众多艺人轮番登台，PRO票含前排观演、专属礼包、独立休息区等权益",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 18,
+    "days_to_start": 17,
+    "source_url": "https://km.bendibao.com/xiuxian/20261211/109062.shtm",
+    "source_count": 2,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "038d5c26b070",
+    "title": "「在你声边」昆明跨年音乐嘉年华",
+    "category": "exhibition",
+    "sub_tags": [
+      "音乐节"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "七彩云南欢乐世界",
+    "address": "昆明市晋宁区环湖南路",
+    "price_info": null,
+    "description": "两日多组独立乐队齐聚春城跨年，一票可看演出、畅玩七彩云南欢乐世界80余项游乐设施，并享摩天轮下的跨年烟花秀。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 18,
+    "days_to_start": 17,
+    "source_url": "https://km.bendibao.com/xiuxian/2026122/108866.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "3fa7c27876c0",
+    "title": "第九届XNP跨年音乐节",
+    "category": "exhibition",
+    "sub_tags": [
+      "音乐节"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "七彩云南第壹城购物中心",
+    "address": "昆明市呈贡区谊康北路",
+    "price_info": null,
+    "description": "第九届XNP跨年音乐节演出定档啦！其中本次活动在12月31日昆明七彩云南·第壹城举办。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 17,
+    "days_to_start": 17,
+    "source_url": "https://km.bendibao.com/xiuxian/2026122/108867.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "7be3815c3191",
+    "title": "昆明融创滇池后海《滇池夜月》跨年打铁花活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "打铁花"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "昆明融创滇池后海",
+    "address": "云南省昆明市西山区碧鸡路2999号",
+    "price_info": null,
+    "description": "粼粼波光之上，可见 \"云津桥上灯火万家\" 的古昆明市井，也可感受 \"滇池夜月金波荡漾\" 的诗意景致，航程中还穿插打铁花、水上婚仪等场景。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 17,
+    "days_to_start": 17,
+    "source_url": "https://km.bendibao.com/xiuxian/2026129/109023.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "170b0a4e42f7",
+    "title": "2027年巫家坝跨年打铁花活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "打铁花"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "Alive Park巫家坝中央公园",
+    "address": "云南省昆明市官渡区广福路与和美路交汇处（广福路与巫家坝路交叉口附近）",
+    "price_info": null,
+    "description": "当1600度的铁水洒向夜空，化作漫天繁星，这种属于中国人的极致浪漫，你必须亲眼见证一次！",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 17,
+    "days_to_start": 17,
+    "source_url": "https://km.bendibao.com/xiuxian/2026129/109024.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "9f16ca7b2f74",
+    "title": "昆明·WACGW新年动漫节",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-02",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "昆明世博园",
+    "address": "云南省昆明市盘龙区白龙路439号",
+    "price_info": null,
+    "description": "2027年昆明·WACGW新年动漫节来啦！2027年昆明第一场大型漫展将于2027.01.01-01.02在昆明世博园举办。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 19,
+    "days_to_start": 18,
+    "source_url": "https://km.bendibao.com/xiuxian/2026123/108892.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
     "image": ""
   },
   {
@@ -271,7 +493,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-14",
     "organizer": "云南省昆明滇池国际会展中心",
     "image": ""
   }

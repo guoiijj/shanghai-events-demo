@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T08:32:20+08:00",
+  "generated_at": "2026-12-14T20:23:23+08:00",
   "city_count": 75,
-  "total_published": 168,
+  "total_published": 176,
   "cities": [
     {
       "code": "sh",
@@ -58,9 +58,9 @@
       "name": "昆明",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 10,
-      "ongoing": 9,
-      "upcoming": 1,
+      "published": 18,
+      "ongoing": 10,
+      "upcoming": 8,
       "unknown": 0
     },
     {
