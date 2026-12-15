@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T16:32:28+08:00",
+  "generated_at": "2026-12-15T20:32:45+08:00",
   "counts": {
     "published": 34,
     "ongoing": 18,
     "upcoming": 9,
     "unknown": 7,
-    "total_db": 500,
+    "total_db": 501,
     "all_cities": {
-      "published": 171,
-      "ongoing": 103,
+      "published": 172,
+      "ongoing": 104,
       "upcoming": 61,
       "unknown": 7
     }
@@ -18,8 +18,8 @@
     "mode": "sweep",
     "cities": 15,
     "channels": 1,
-    "new": 0,
+    "new": 1,
     "blocked": 0,
-    "seconds": 146
+    "seconds": 163
   }
 }
