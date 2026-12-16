@@ -16,8 +16,8 @@
     "description": "看晚会、听讲座、逛市集…",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 15,
-    "days_to_start": -349,
+    "days_left": 14,
+    "days_to_start": -350,
     "source_url": "http://dg.bendibao.com/xiuxian/2025626/177529.shtm",
     "source_count": 2,
     "source_names": [
@@ -43,9 +43,9 @@
     "price_info": null,
     "description": "一起为主队广东队加油助威！",
     "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 15,
-    "days_to_start": 1,
+    "status": "ongoing",
+    "days_left": 14,
+    "days_to_start": 0,
     "source_url": "https://dg.bendibao.com/xiuxian/2025321/175691.shtm",
     "source_count": 1,
     "source_names": [
@@ -72,8 +72,8 @@
     "description": "预计面积达20,000平方米，计划邀约400家参展商。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 4,
-    "days_to_start": 2,
+    "days_left": 3,
+    "days_to_start": 1,
     "source_url": "https://dg.bendibao.com/xiuxian/20251126/180332.shtm",
     "source_count": 1,
     "source_names": [
@@ -100,8 +100,8 @@
     "description": "3万平方米展馆、拟邀500多家厂商、1000余个品牌",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 4,
-    "days_to_start": 2,
+    "days_left": 3,
+    "days_to_start": 1,
     "source_url": "https://dg.bendibao.com/xiuxian/2025625/177485.shtm",
     "source_count": 1,
     "source_names": [
@@ -128,14 +128,14 @@
     "description": "老广情怀、异域风味老字号、夜市爆款等",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 19,
-    "days_to_start": 14,
+    "days_left": 18,
+    "days_to_start": 13,
     "source_url": "https://dg.bendibao.com/xiuxian/2026129/184022.shtm",
     "source_count": 1,
     "source_names": [
       "东莞·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-17",
     "organizer": null,
     "image": ""
   },
@@ -156,8 +156,8 @@
     "description": "无人机足球／车辆模型／航海模型科技竞技比赛",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 17,
-    "days_to_start": 16,
+    "days_left": 16,
+    "days_to_start": 15,
     "source_url": "https://dg.bendibao.com/xiuxian/20261210/184031.shtm",
     "source_count": 1,
     "source_names": [
@@ -184,14 +184,14 @@
     "description": "各式年桔、高档盆花、春联福字、新年节庆好物一站式配齐。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 51,
-    "days_to_start": 20,
+    "days_left": 50,
+    "days_to_start": 19,
     "source_url": "https://dg.bendibao.com/xiuxian/20261211/184049.shtm",
     "source_count": 1,
     "source_names": [
       "东莞·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-17",
     "organizer": null,
     "image": ""
   },
@@ -212,14 +212,14 @@
     "description": "整条花街铺成年味，本土小吃和各地风味、逛吃之间就是过年。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 51,
-    "days_to_start": 43,
+    "days_left": 50,
+    "days_to_start": 42,
     "source_url": "https://dg.bendibao.com/xiuxian/20241029/174566.shtm",
     "source_count": 1,
     "source_names": [
       "东莞·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-17",
     "organizer": null,
     "image": ""
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:32:18+08:00",
+  "generated_at": "2026-12-17T01:08:47+08:00",
   "city_count": 75,
   "total_published": 193,
   "cities": [
@@ -109,8 +109,8 @@
       "tier": 2,
       "tier_label": "新一线",
       "published": 8,
-      "ongoing": 1,
-      "upcoming": 7,
+      "ongoing": 2,
+      "upcoming": 6,
       "unknown": 0
     },
     {
