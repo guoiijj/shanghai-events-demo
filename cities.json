@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T16:32:19+08:00",
+  "generated_at": "2026-12-16T20:32:18+08:00",
   "city_count": 75,
-  "total_published": 179,
+  "total_published": 193,
   "cities": [
     {
       "code": "sh",
@@ -61,6 +61,16 @@
       "published": 17,
       "ongoing": 9,
       "upcoming": 8,
+      "unknown": 0
+    },
+    {
+      "code": "cq",
+      "name": "重庆",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 15,
+      "ongoing": 3,
+      "upcoming": 12,
       "unknown": 0
     },
     {
@@ -161,16 +171,6 @@
       "published": 1,
       "ongoing": 0,
       "upcoming": 1,
-      "unknown": 0
-    },
-    {
-      "code": "cq",
-      "name": "重庆",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 1,
-      "ongoing": 1,
-      "upcoming": 0,
       "unknown": 0
     },
     {

@@ -26,5 +26,397 @@
     "last_verified": "2026-12-13",
     "organizer": "重庆来福士",
     "image": ""
+  },
+  {
+    "id": "16dbc2d71da9",
+    "title": "重庆新世纪金源购物中心鱼灯会",
+    "category": "other",
+    "sub_tags": [
+      "鱼灯"
+    ],
+    "start_time": "2026-12-01",
+    "end_time": "2027-01-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "重庆新世纪金源购物中心",
+    "address": "重庆市两江新区北滨一路368号",
+    "price_info": null,
+    "description": "100+鱼灯漫舞，新动C-PARK绝美鱼灯亮灯，搭配300㎡巨型灯阵，随手出片。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 46,
+    "days_to_start": -15,
+    "source_url": "https://cq.bendibao.com/xiuxian/2026123/169404.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "75344c8e9228",
+    "title": "重庆新天地灯会",
+    "category": "exhibition",
+    "sub_tags": [
+      "灯会"
+    ],
+    "start_time": "2026-12-08",
+    "end_time": "2027-02-28",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "重庆新天地",
+    "address": "重庆市渝中区瑞天路156号",
+    "price_info": null,
+    "description": "把世界的灯火收进重庆的冬夜。万千灯火，世界同明，2026重庆新天地千灯漫游季，即将启幕。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 74,
+    "days_to_start": -8,
+    "source_url": "https://cq.bendibao.com/xiuxian/2026123/169400.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "09ee2cb027d5",
+    "title": "涪陵—德粮油队VS南岸队",
+    "category": "other",
+    "sub_tags": [
+      "球赛"
+    ],
+    "start_time": "2026-12-18",
+    "end_time": "2026-12-18",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "涪陵区奥体中心体育场",
+    "address": "重庆市涪陵区新城区奥体路1号",
+    "price_info": null,
+    "description": "渝超联赛1/4决赛涪陵主场迎战南岸队",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 2,
+    "days_to_start": 2,
+    "source_url": "https://cq.bendibao.com/xiuxian/20261215/169613.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "d8c9e10b1fe7",
+    "title": "渝乐小镇璀璨跨年季",
+    "category": "other",
+    "sub_tags": [
+      "游园会"
+    ],
+    "start_time": "2026-12-18",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "重庆融创渝乐小镇",
+    "address": "重庆市沙坪坝区土主镇文兴大道9号",
+    "price_info": null,
+    "description": "渝乐小镇璀璨跨年季，可看重庆冬天的第一场雪",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 18,
+    "days_to_start": 2,
+    "source_url": "https://cq.bendibao.com/xiuxian/2026124/169420.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "2a491b35d880",
+    "title": "两江临空队VS江津云宸新能源队",
+    "category": "other",
+    "sub_tags": [
+      "球赛"
+    ],
+    "start_time": "2026-12-19",
+    "end_time": "2026-12-19",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "黄山体育公园足球场",
+    "address": "重庆市两江新区十八街区西北黄山体育公园",
+    "price_info": null,
+    "description": "渝超1/4决赛，两江临空队对阵江津云宸新能源队",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 3,
+    "days_to_start": 3,
+    "source_url": "https://cq.bendibao.com/xiuxian/20261215/169611.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "9389dc1fce74",
+    "title": "合川钓鱼城队VS渝中红蜻蜓队",
+    "category": "other",
+    "sub_tags": [
+      "球赛"
+    ],
+    "start_time": "2026-12-20",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "合川区体育中心",
+    "address": "重庆市合川区博萃大道与濮湖大道交叉路口东北侧约200米",
+    "price_info": null,
+    "description": "渝超联赛1/4决赛八强对决，合川钓鱼城队主场迎战渝中红蜻蜓队",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 4,
+    "days_to_start": 4,
+    "source_url": "https://cq.bendibao.com/xiuxian/20261215/169612.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "5a9ff44f4989",
+    "title": "重庆欢乐谷火人节",
+    "category": "other",
+    "sub_tags": [
+      "文化节"
+    ],
+    "start_time": "2026-12-24",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "重庆欢乐谷",
+    "address": "重庆市渝北区金渝大道29号",
+    "price_info": null,
+    "description": "重庆主城唯一火主题跨年，千架无人机星空秀、篝火派对、年代秀音乐舞台、流光千禧大巡游、非遗喷火与打铁花轮番上演，还有飘雪、尖叫屋返场、万元锦鲤大礼包抽奖等跨年玩法。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 18,
+    "days_to_start": 8,
+    "source_url": "https://cq.bendibao.com/xiuxian/20261214/169596.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "c925d8b600a5",
+    "title": "重庆跨年元旦无人机表演",
+    "category": "other",
+    "sub_tags": [
+      "无人机"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "重庆市规划展览馆",
+    "address": "重庆市南岸区南滨路131号",
+    "price_info": null,
+    "description": "跨年、元旦重庆无人机表演",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 15,
+    "source_url": "https://cq.bendibao.com/xiuxian/20261126/169256.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "bc923e2b74a4",
+    "title": "铜梁跨年元旦许愿夜 2.0",
+    "category": "other",
+    "sub_tags": [
+      "文化节"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-02",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "铜梁奇彩梦园景区",
+    "address": "重庆市铜梁区南城街道办事处黄门村12社(富家桥)",
+    "price_info": null,
+    "description": "跨年夜五小时狂欢，乐队Live、DJ蹦迪、互动抽奖、零点倒计时、彩带雨、百米银河瀑布秀、铜梁非遗火龙铁花秀、千灯许愿，1月1日-2日狂欢续场",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 17,
+    "days_to_start": 15,
+    "source_url": "https://cq.bendibao.com/xiuxian/20261210/169536.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "b4aecadf8d42",
+    "title": "2027义渡古镇国际光影艺术季",
+    "category": "other",
+    "sub_tags": [
+      "灯光秀"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-10",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "义渡古镇",
+    "address": "重庆市大渡口区九宫庙街道内环快速路",
+    "price_info": null,
+    "description": "来自20个国家的65组创作团队以义渡古镇为画布打造光影艺术盛宴，还有长街宴与非遗表演可参与。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 25,
+    "days_to_start": 15,
+    "source_url": "https://cq.bendibao.com/xiuxian/20261216/169630.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "8b789e2b2a54",
+    "title": "焰遇重庆·跨年烟花许愿夜",
+    "category": "other",
+    "sub_tags": [
+      "烟花秀"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "重庆天空剧院",
+    "address": null,
+    "price_info": null,
+    "description": "焰遇重庆·跨年烟花许愿夜，我们一起跨年吧！",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 15,
+    "source_url": "https://cq.bendibao.com/xiuxian/2026123/169403.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "a9f756d48ddd",
+    "title": "李润祺「发条鸟的幻想曲」2026巡演-重庆站",
+    "category": "other",
+    "sub_tags": [
+      "livehouse"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "蜚声LIVEHOUSE",
+    "address": "重庆市沙坪坝区磁器口街道宝轮路5号附8号",
+    "price_info": null,
+    "description": "李润祺携全新IP《发条鸟的幻想曲》巡演重庆站，沉浸式音乐秀",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 16,
+    "days_to_start": 16,
+    "source_url": "https://cq.bendibao.com/xiuxian/2026129/169494.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "05ce282b50ae",
+    "title": "「贰话不说」贰佰2026巡演-重庆站",
+    "category": "other",
+    "sub_tags": [
+      "livehouse"
+    ],
+    "start_time": "2027-01-03",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "千极CHIZHAO LIVEHOUSE",
+    "address": "龙门浩街道重庆开埠遗址公园9号楼1层(开埠公园3号门进入)",
+    "price_info": null,
+    "description": "贰佰2026巡演Part.4重庆站现场演出，秀动、大麦、猫眼等平台售票",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 18,
+    "days_to_start": 18,
+    "source_url": "https://cq.bendibao.com/xiuxian/2026128/169479.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "d724e8922a8b",
+    "title": "第二十二届重庆梦乡动漫展",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2027-02-13",
+    "end_time": "2027-02-14",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "重庆国际博览中心",
+    "address": "重庆市渝北区悦来大道66号",
+    "price_info": null,
+    "description": "第二十二届重庆梦乡动漫展将于2月13日至14日在重庆国际博览中心举行",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 60,
+    "days_to_start": 59,
+    "source_url": "https://cq.bendibao.com/xiuxian/2026123/169408.shtm",
+    "source_count": 1,
+    "source_names": [
+      "重庆·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
   }
 ]
