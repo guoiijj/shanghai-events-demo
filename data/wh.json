@@ -23,7 +23,7 @@
     "source_names": [
       "武汉·展览"
     ],
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-16",
     "organizer": null,
     "image": ""
   },
@@ -49,7 +49,7 @@
     "source_names": [
       "武汉·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-16",
     "organizer": "武汉恒隆广场",
     "image": ""
   },
@@ -77,7 +77,7 @@
     "source_names": [
       "武汉·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-16",
     "organizer": "武汉滨江天街",
     "image": ""
   },
@@ -105,7 +105,35 @@
     "source_names": [
       "武汉·展览"
     ],
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "460f0477f1a8",
+    "title": "比美高F1模型快闪华中首站",
+    "category": "popup_store",
+    "sub_tags": [
+      "快闪"
+    ],
+    "start_time": "2026-12-04",
+    "end_time": "2027-01-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "武汉大悦城",
+    "address": "湖北省武汉市洪山区高新大道718号",
+    "price_info": null,
+    "description": "F1赛车文化体验场，超多全新模型亮相！更有武汉限定款发售",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 46,
+    "days_to_start": -12,
+    "source_url": "https://wh.bendibao.com/xiuxian/20261211/202166.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·免费活动"
+    ],
+    "last_verified": "2026-12-16",
     "organizer": null,
     "image": ""
   },
@@ -129,11 +157,11 @@
     "days_left": 66,
     "days_to_start": -18,
     "source_url": "https://wh.bendibao.com/xiuxian/20261123/201957.shtm",
-    "source_count": 1,
+    "source_count": 2,
     "source_names": [
       "武汉·免费活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-16",
     "organizer": "武汉花博汇",
     "image": ""
   },
@@ -149,8 +177,8 @@
     "end_time": "2027-05-30",
     "time_detail": null,
     "is_time_fuzzy": false,
-    "location_name": "武汉美术馆(琴台馆)",
-    "address": "武汉市汉阳区知音大道77号",
+    "location_name": "武汉美术馆(汉口馆)",
+    "address": "武汉市中山大道保华街2号(中山大道南京路口三角岛)",
     "price_info": null,
     "description": "主题“偶×遇 Walk & Talk”，设八大核心板块及两大特别单元，汇聚22个国家370余位艺术家500余件（组）作品，涵盖绘画、雕塑、装置、影像等，采用“1+1+N”双馆主展、全城辐射模式，联动武汉三镇文旅街区与商业",
     "confidence": 0.9,
@@ -162,8 +190,148 @@
     "source_names": [
       "武汉·周末活动"
     ],
-    "last_verified": "2026-12-13",
+    "last_verified": "2026-12-16",
     "organizer": "武汉美术馆(汉口馆)",
+    "image": ""
+  },
+  {
+    "id": "eadf0f1765c7",
+    "title": "音乐剧《潜伏》全国巡演-武汉站",
+    "category": "other",
+    "sub_tags": [
+      "音乐剧"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "武汉琴台大剧院",
+    "address": "武汉市汉阳区知音大道7号",
+    "price_info": null,
+    "description": "根据龙一小说《潜伏》改编、国民谍战IP首次音乐剧化，跨年档在琴台大剧院上演，谍战题材与音乐剧舞台表达结合，蒙太奇式时空跳转呈现黎明之前的舞台幻境。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 16,
+    "days_to_start": 15,
+    "source_url": "https://wh.bendibao.com/xiuxian/2026124/202109.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "d4ae2e0d8827",
+    "title": "2027花博汇「花汇星海·知音盛焰」元旦狂欢",
+    "category": "other",
+    "sub_tags": [
+      "烟花秀"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "武汉花博汇",
+    "address": "武汉市蔡甸区天星村1号",
+    "price_info": null,
+    "description": "连续四晚烟花盛放，三大篇章层层递进，七彩祥云、高空大爱心、鎏金瀑布、冬日雪花、蓝色水母等特效轮番升空；白天有通关文牒NPC闯关、15大互动点位与实景剧目，入夜有民族巡游、篝火晚会、实景大剧《盛世楚歌》及法式小镇烟花秀，吃",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 18,
+    "days_to_start": 15,
+    "source_url": "https://wh.bendibao.com/xiuxian/20261216/202282.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "027424b191d6",
+    "title": "2027跨年演唱会「最美好的相遇」—武汉站",
+    "category": "other",
+    "sub_tags": [
+      "livehouse"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "看见展演",
+    "address": "武汉市武昌区东湖路181号楚天181文化创意产业园6号楼",
+    "price_info": null,
+    "description": "千人齐声跨年倒数，殿堂级LIVE演绎与顶配光影舞美，高燃乐队现场大合唱，含跨年倒计时与告白环节",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 16,
+    "days_to_start": 15,
+    "source_url": "https://wh.bendibao.com/xiuxian/20261210/202142.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "7f573b15e8d7",
+    "title": "2027跨年演唱会「以爱之名」—武汉站",
+    "category": "other",
+    "sub_tags": [
+      "livehouse"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "看见展演",
+    "address": "武汉市武昌区东湖路181号楚天181文化创意产业园6号楼",
+    "price_info": null,
+    "description": "跨年夜在Livehouse听超人气乐队演绎《告白气球》《小幸运》等情歌，含跨年倒计时、银河邮筒脱单互动、跨年告白环节与限量玩偶空投，氛围浪漫热烈",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 15,
+    "source_url": "https://wh.bendibao.com/xiuxian/20261210/202143.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "33403196c5d0",
+    "title": "2027跨年演唱会『我们的明天』经典情歌&流行金曲狂欢夜-武汉站",
+    "category": "other",
+    "sub_tags": [
+      "livehouse"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "ThreeLive",
+    "address": "武汉市洪山区乐都汇时尚购物广场（石牌岭路店）3 楼-ThreeLive",
+    "price_info": null,
+    "description": "跨年夜在Livehouse听乐队演绎20首经典情歌与流行金曲全场大合唱，还有写给未来的自己、烦恼粉碎仪式、纸飞机许愿2027、告白时刻、跨年乱舞大会等五大特别跨年仪式。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 15,
+    "source_url": "https://wh.bendibao.com/xiuxian/20261210/202145.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·免费活动"
+    ],
+    "last_verified": "2026-12-16",
+    "organizer": null,
     "image": ""
   }
 ]

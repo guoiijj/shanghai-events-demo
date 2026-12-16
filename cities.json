@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T01:08:43+08:00",
+  "generated_at": "2026-12-16T15:05:04+08:00",
   "city_count": 75,
-  "total_published": 171,
+  "total_published": 179,
   "cities": [
     {
       "code": "sh",
@@ -64,6 +64,26 @@
       "unknown": 0
     },
     {
+      "code": "wh",
+      "name": "武汉",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 12,
+      "ongoing": 7,
+      "upcoming": 5,
+      "unknown": 0
+    },
+    {
+      "code": "xa",
+      "name": "西安",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 10,
+      "ongoing": 4,
+      "upcoming": 6,
+      "unknown": 0
+    },
+    {
       "code": "nj",
       "name": "南京",
       "tier": 2,
@@ -84,32 +104,12 @@
       "unknown": 0
     },
     {
-      "code": "xa",
-      "name": "西安",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 8,
-      "ongoing": 4,
-      "upcoming": 4,
-      "unknown": 0
-    },
-    {
       "code": "cs",
       "name": "长沙",
       "tier": 2,
       "tier_label": "新一线",
       "published": 8,
       "ongoing": 8,
-      "upcoming": 0,
-      "unknown": 0
-    },
-    {
-      "code": "wh",
-      "name": "武汉",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 6,
-      "ongoing": 6,
       "upcoming": 0,
       "unknown": 0
     },
