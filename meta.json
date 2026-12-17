@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:32:36+08:00",
+  "generated_at": "2026-12-17T20:32:44+08:00",
   "counts": {
     "published": 34,
     "ongoing": 19,
@@ -18,8 +18,8 @@
     "mode": "sweep",
     "cities": 15,
     "channels": 1,
-    "new": 2,
+    "new": 0,
     "blocked": 0,
-    "seconds": 153
+    "seconds": 161
   }
 }
