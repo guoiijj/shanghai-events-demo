@@ -1,5 +1,61 @@
 [
   {
+    "id": "2a64de5f6ac3",
+    "title": "第四届莞企莞货(东莞优品)交易会",
+    "category": "exhibition",
+    "sub_tags": [
+      "行业展"
+    ],
+    "start_time": "2026-12-18",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "广东现代国际展览中心",
+    "address": "广东省东莞市厚街镇家具大道1号",
+    "price_info": null,
+    "description": "预计面积达20,000平方米，计划邀约400家参展商。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 2,
+    "days_to_start": 0,
+    "source_url": "https://dg.bendibao.com/xiuxian/20251126/180332.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "059c9f4ba77d",
+    "title": "2026第七届中国创新食品大会暨中国烘焙休闲食品展",
+    "category": "exhibition",
+    "sub_tags": [
+      "食博会"
+    ],
+    "start_time": "2026-12-18",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "广东现代国际展览中心",
+    "address": "广东省东莞市厚街镇家具大道1号",
+    "price_info": null,
+    "description": "3万平方米展馆、拟邀500多家厂商、1000余个品牌",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 2,
+    "days_to_start": 0,
+    "source_url": "https://dg.bendibao.com/xiuxian/2025625/177485.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-14",
+    "organizer": null,
+    "image": ""
+  },
+  {
     "id": "33faf10f6619",
     "title": "东莞市文化馆活动汇总",
     "category": "exhibition",
@@ -16,8 +72,8 @@
     "description": "看晚会、听讲座、逛市集…",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 14,
-    "days_to_start": -350,
+    "days_left": 13,
+    "days_to_start": -351,
     "source_url": "http://dg.bendibao.com/xiuxian/2025626/177529.shtm",
     "source_count": 2,
     "source_names": [
@@ -44,65 +100,9 @@
     "description": "一起为主队广东队加油助威！",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 14,
-    "days_to_start": 0,
+    "days_left": 13,
+    "days_to_start": -1,
     "source_url": "https://dg.bendibao.com/xiuxian/2025321/175691.shtm",
-    "source_count": 1,
-    "source_names": [
-      "东莞·周末活动"
-    ],
-    "last_verified": "2026-12-14",
-    "organizer": null,
-    "image": ""
-  },
-  {
-    "id": "2a64de5f6ac3",
-    "title": "第四届莞企莞货(东莞优品)交易会",
-    "category": "exhibition",
-    "sub_tags": [
-      "行业展"
-    ],
-    "start_time": "2026-12-18",
-    "end_time": "2026-12-20",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "广东现代国际展览中心",
-    "address": "广东省东莞市厚街镇家具大道1号",
-    "price_info": null,
-    "description": "预计面积达20,000平方米，计划邀约400家参展商。",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 3,
-    "days_to_start": 1,
-    "source_url": "https://dg.bendibao.com/xiuxian/20251126/180332.shtm",
-    "source_count": 1,
-    "source_names": [
-      "东莞·周末活动"
-    ],
-    "last_verified": "2026-12-14",
-    "organizer": null,
-    "image": ""
-  },
-  {
-    "id": "059c9f4ba77d",
-    "title": "2026第七届中国创新食品大会暨中国烘焙休闲食品展",
-    "category": "exhibition",
-    "sub_tags": [
-      "食博会"
-    ],
-    "start_time": "2026-12-18",
-    "end_time": "2026-12-20",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "广东现代国际展览中心",
-    "address": "广东省东莞市厚街镇家具大道1号",
-    "price_info": null,
-    "description": "3万平方米展馆、拟邀500多家厂商、1000余个品牌",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 3,
-    "days_to_start": 1,
-    "source_url": "https://dg.bendibao.com/xiuxian/2025625/177485.shtm",
     "source_count": 1,
     "source_names": [
       "东莞·周末活动"
@@ -128,8 +128,8 @@
     "description": "老广情怀、异域风味老字号、夜市爆款等",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 18,
-    "days_to_start": 13,
+    "days_left": 17,
+    "days_to_start": 12,
     "source_url": "https://dg.bendibao.com/xiuxian/2026129/184022.shtm",
     "source_count": 1,
     "source_names": [
@@ -156,8 +156,8 @@
     "description": "无人机足球／车辆模型／航海模型科技竞技比赛",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 16,
-    "days_to_start": 15,
+    "days_left": 15,
+    "days_to_start": 14,
     "source_url": "https://dg.bendibao.com/xiuxian/20261210/184031.shtm",
     "source_count": 1,
     "source_names": [
@@ -184,8 +184,8 @@
     "description": "各式年桔、高档盆花、春联福字、新年节庆好物一站式配齐。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 50,
-    "days_to_start": 19,
+    "days_left": 49,
+    "days_to_start": 18,
     "source_url": "https://dg.bendibao.com/xiuxian/20261211/184049.shtm",
     "source_count": 1,
     "source_names": [
@@ -212,8 +212,8 @@
     "description": "整条花街铺成年味，本土小吃和各地风味、逛吃之间就是过年。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 50,
-    "days_to_start": 42,
+    "days_left": 49,
+    "days_to_start": 41,
     "source_url": "https://dg.bendibao.com/xiuxian/20241029/174566.shtm",
     "source_count": 1,
     "source_names": [

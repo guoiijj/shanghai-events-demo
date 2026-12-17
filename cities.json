@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:32:44+08:00",
+  "generated_at": "2026-12-18T01:08:13+08:00",
   "city_count": 75,
   "total_published": 195,
   "cities": [
@@ -9,8 +9,8 @@
       "tier": 1,
       "tier_label": "一线",
       "published": 34,
-      "ongoing": 19,
-      "upcoming": 8,
+      "ongoing": 20,
+      "upcoming": 7,
       "unknown": 7
     },
     {
@@ -69,8 +69,8 @@
       "tier": 2,
       "tier_label": "新一线",
       "published": 15,
-      "ongoing": 3,
-      "upcoming": 12,
+      "ongoing": 5,
+      "upcoming": 10,
       "unknown": 0
     },
     {
@@ -119,8 +119,8 @@
       "tier": 2,
       "tier_label": "新一线",
       "published": 8,
-      "ongoing": 2,
-      "upcoming": 6,
+      "ongoing": 4,
+      "upcoming": 4,
       "unknown": 0
     },
     {
