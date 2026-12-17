@@ -23,7 +23,7 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-17",
     "organizer": "扬帆夜市",
     "image": ""
   },
@@ -51,7 +51,7 @@
     "source_names": [
       "长沙·周末活动"
     ],
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-17",
     "organizer": "四方坪夜市",
     "image": ""
   },
@@ -212,6 +212,62 @@
       "长沙·展览"
     ],
     "last_verified": "2026-12-15",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "00cbe30ebaa7",
+    "title": "跨年狂欢夜·草帽派对",
+    "category": "market",
+    "sub_tags": [
+      "综合市集"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "长沙月亮岛草帽派对",
+    "address": "湖南省长沙市望城区月亮岛街道月亮岛社区银星村月亮岛房车营地",
+    "price_info": null,
+    "description": "融合杀猪宴、包饺子、打糍粑、写福字等年俗体验，配套乐队演出、非遗喷火变脸、DJ舞池、篝火晚会及烤串烤肉酒水自助；零点设气球烟花倒计时放飞环节，可从2026年12月31日13:00持续狂欢至次日02:00。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 14,
+    "days_to_start": 14,
+    "source_url": "https://cs.bendibao.com/xiuxian/20261215/139707.shtm",
+    "source_count": 1,
+    "source_names": [
+      "长沙·市集"
+    ],
+    "last_verified": "2026-12-17",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "00fa0139563f",
+    "title": "贝拉小镇元旦星空狂欢夜",
+    "category": "market",
+    "sub_tags": [
+      "综合市集"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-02",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "贝拉小镇",
+    "address": null,
+    "price_info": null,
+    "description": "全套儿童游乐设施，园区无限畅玩。不用排队赶场，不用额外掏钱，这份快乐简单又尽兴。分批次手工课，成品直接带回家。儿童电影专场，玩累了就歇一会儿。棋牌房、自由K歌、烧烤自助畅吃畅饮，一天怎么过，双线都精彩。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 16,
+    "days_to_start": 15,
+    "source_url": "https://cs.bendibao.com/xiuxian/20261215/139709.shtm",
+    "source_count": 1,
+    "source_names": [
+      "长沙·市集"
+    ],
+    "last_verified": "2026-12-17",
     "organizer": null,
     "image": ""
   }
