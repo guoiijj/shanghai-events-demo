@@ -17,8 +17,8 @@
     "description": "凡几品牌十周年主题市集，在上海A.F.A-ROJO艺文空间举办，为期三天，现场同步招募兼职工作人员。",
     "confidence": 0.8,
     "status": "ongoing",
-    "days_left": 2,
-    "days_to_start": 0,
+    "days_left": 1,
+    "days_to_start": -1,
     "source_url": "https://www.xiaohongshu.com/search_result/6b15223c0000000004026bc9",
     "source_count": 1,
     "source_names": [
@@ -45,14 +45,14 @@
     "description": "320米高空蓝白冰屋造型与上海天际线相映，现场有特色酒饮、星辰心愿互动和音乐演出，还可沿途抽取五幕卡牌集齐后参与抽奖。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 7,
-    "days_to_start": -12,
+    "days_left": 6,
+    "days_to_start": -13,
     "source_url": "https://sh.bendibao.com/xiuxian/2026127/310781.shtm",
     "source_count": 1,
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -71,8 +71,8 @@
     "description": "",
     "confidence": 0.85,
     "status": "ongoing",
-    "days_left": 12,
-    "days_to_start": -2,
+    "days_left": 11,
+    "days_to_start": -3,
     "source_url": "https://www.douban.com/event/36976894/",
     "source_count": 1,
     "source_names": [
@@ -99,14 +99,14 @@
     "description": "双子山蘑力乐园二期全新开放，新增国内首台以13种上海本土动物为原型的艺术旋转木马「蘑都飞旋」和森林高空闯关乐园「丛林迷踪」，一期经典项目全部免费开放，适合亲子家庭探险游玩。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 13,
-    "days_to_start": -90,
+    "days_left": 12,
+    "days_to_start": -91,
     "source_url": "http://sh.bendibao.com/xiuxian/2026918/309296.shtm",
     "source_count": 2,
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "上海世博文化公园",
     "image": ""
   },
@@ -125,8 +125,8 @@
     "description": "",
     "confidence": 0.85,
     "status": "ongoing",
-    "days_left": 13,
-    "days_to_start": -809,
+    "days_left": 12,
+    "days_to_start": -810,
     "source_url": "https://www.douban.com/event/36703024/",
     "source_count": 1,
     "source_names": [
@@ -153,14 +153,14 @@
     "description": "2026年，精彩绝伦的烟花盛宴将继续点亮夜空",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 14,
-    "days_to_start": -352,
+    "days_left": 13,
+    "days_to_start": -353,
     "source_url": "http://sh.bendibao.com/xiuxian/20251222/302943.shtm",
     "source_count": 4,
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "滴水湖",
     "image": ""
   },
@@ -181,14 +181,42 @@
     "description": "联动国际剑联花剑世界杯，以击剑文化为主题打造宋韵灯会，有宋韵论剑、喵扎特等灯组，可夜游赏灯、参与迎新游园体验",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 16,
-    "days_to_start": -12,
+    "days_left": 15,
+    "days_to_start": -13,
     "source_url": "https://sh.bendibao.com/xiuxian/2026128/310802.shtm",
     "source_count": 1,
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "2826168d23b9",
+    "title": "PAC第二届“自在烘焙节”",
+    "category": "market",
+    "sub_tags": [
+      "美食市集"
+    ],
+    "start_time": "2026-12-19",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "PAC购物中心",
+    "address": "上海市静安区常德路688号",
+    "price_info": null,
+    "description": "集结45+沪上顶流烘焙品牌摊位，含黑珍珠、米其林餐厅团队出品，设“面包树”打卡点与烘焙主题街区，可领取“甜蜜攻略报纸”一站式游逛。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 15,
+    "days_to_start": 0,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261210/310829.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·市集"
+    ],
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -207,8 +235,8 @@
     "description": "",
     "confidence": 0.85,
     "status": "ongoing",
-    "days_left": 16,
-    "days_to_start": -7,
+    "days_left": 15,
+    "days_to_start": -8,
     "source_url": "https://www.douban.com/event/38001772/",
     "source_count": 1,
     "source_names": [
@@ -237,8 +265,8 @@
     "description": "迪士尼小镇布置超大圣诞树，无需购买乐园门票即可打卡，夜晚亮灯后氛围感十足。",
     "confidence": 0.8,
     "status": "ongoing",
-    "days_left": 16,
-    "days_to_start": -7,
+    "days_left": 15,
+    "days_to_start": -8,
     "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
     "source_count": 1,
     "source_names": [
@@ -267,8 +295,8 @@
     "description": "现场还原逼真的霍格沃茨特快列车，哈迷可穿魔法袍前往重温魔法世界。",
     "confidence": 0.8,
     "status": "ongoing",
-    "days_left": 16,
-    "days_to_start": -7,
+    "days_left": 15,
+    "days_to_start": -8,
     "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
     "source_count": 1,
     "source_names": [
@@ -297,8 +325,8 @@
     "description": "星星人主题展，设有毛茸茸的巨型装置，治愈感强，适合泡泡玛特粉丝打卡。",
     "confidence": 0.85,
     "status": "ongoing",
-    "days_left": 23,
-    "days_to_start": -8,
+    "days_left": 22,
+    "days_to_start": -9,
     "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
     "source_count": 1,
     "source_names": [
@@ -325,14 +353,14 @@
     "description": "汇集花卉、绿植、文创好物300多个品种，设新春吉祥如意区、优雅兰韵区、鲜花浪漫区、热植体验区、亲子花艺体验区等六大花境分区，可赏花打卡、花艺手作、参与打卡抽礼包，是上海冬日赏花与年宵采购的好去处。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 47,
-    "days_to_start": -6,
+    "days_left": 46,
+    "days_to_start": -7,
     "source_url": "https://sh.bendibao.com/xiuxian/20261211/310862.shtm",
     "source_count": 1,
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -355,8 +383,8 @@
     "description": "芝麻街联名快闪全国首展，色彩鲜艳的小怪兽装置充满活力。",
     "confidence": 0.8,
     "status": "ongoing",
-    "days_left": 65,
-    "days_to_start": -7,
+    "days_left": 64,
+    "days_to_start": -8,
     "source_url": "https://www.xiaohongshu.com/search_result/6b1a2941000000001003c808",
     "source_count": 1,
     "source_names": [
@@ -381,8 +409,8 @@
     "description": "",
     "confidence": 0.85,
     "status": "ongoing",
-    "days_left": 72,
-    "days_to_start": -8,
+    "days_left": 71,
+    "days_to_start": -9,
     "source_url": "https://www.douban.com/event/38200743/",
     "source_count": 1,
     "source_names": [
@@ -407,14 +435,14 @@
     "description": "超1000㎡实景姆明场景，设暖冬派对、姆明手绘线稿展、雪境冒险、姆明之家四大主题场景，还有500㎡露天冰乐园、人偶巡游、快闪店与手工坊等互动体验",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 75,
-    "days_to_start": -17,
+    "days_left": 74,
+    "days_to_start": -18,
     "source_url": "https://sh.bendibao.com/xiuxian/2026121/310700.shtm",
     "source_count": 1,
     "source_names": [
       "上海·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "陆家嘴中心L+mall",
     "image": ""
   },
@@ -439,15 +467,15 @@
     "description": "上海博物馆与大都会艺术博物馆共同主办，展出192件/组大都会馆藏珠宝珍品，并联动上博遴选20余件中国古代珠宝文物，分六大单元呈现五千年珠宝文明。",
     "confidence": 0.95,
     "status": "ongoing",
-    "days_left": 138,
-    "days_to_start": -30,
+    "days_left": 137,
+    "days_to_start": -31,
     "source_url": "http://sh.bendibao.com/xiuxian/2026114/310221.shtm",
     "source_count": 2,
     "source_names": [
       "上海本地宝 · 休闲",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "上海博物馆东馆",
     "image": ""
   },
@@ -468,15 +496,15 @@
     "description": "上海科技馆首次以科幻为核心主题打造的沉浸体验空间，由600平方米艺术展、500平方米VR大空间体验区及文创空间构成，含光之走廊、烧火工工坊、鲸骨殿堂、登天海滩、星海月船等打卡点，融合超高清视听、实时渲染等技术，最高可支持",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 256,
-    "days_to_start": -78,
+    "days_left": 255,
+    "days_to_start": -79,
     "source_url": "http://sh.bendibao.com/xiuxian/2026108/309659.shtm",
     "source_count": 2,
     "source_names": [
       "上海本地宝 · 展览",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "上海科技馆",
     "image": ""
   },
@@ -502,15 +530,15 @@
     "description": "上博继古埃及大展后再推全球古代文明大展，联合墨西哥、秘鲁文博机构，汇聚1129组近3000件文物，展陈超7000平方米，分“神圣时空”“黄金帝国”两大板块。",
     "confidence": 0.95,
     "status": "ongoing",
-    "days_left": 331,
-    "days_to_start": -162,
+    "days_left": 330,
+    "days_to_start": -163,
     "source_url": "http://sh.bendibao.com/xiuxian/202659/305770.shtm",
     "source_count": 2,
     "source_names": [
       "上海本地宝 · 展览",
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "上海博物馆人民广场馆",
     "image": ""
   },
@@ -535,7 +563,7 @@
     "confidence": 0.8,
     "status": "ongoing",
     "days_left": null,
-    "days_to_start": -28,
+    "days_to_start": -29,
     "source_url": "https://www.xiaohongshu.com/search_result/6b002e1e00000000250091d7",
     "source_count": 1,
     "source_names": [
@@ -568,7 +596,7 @@
     "confidence": 0.75,
     "status": "ongoing",
     "days_left": null,
-    "days_to_start": -59,
+    "days_to_start": -60,
     "source_url": "http://sh.bendibao.com/xiuxian/202698/309073.shtm",
     "source_count": 1,
     "source_names": [
@@ -576,34 +604,6 @@
     ],
     "last_verified": "2026-10-29",
     "organizer": "放鹤谷鲜花农场",
-    "image": ""
-  },
-  {
-    "id": "2826168d23b9",
-    "title": "PAC第二届“自在烘焙节”",
-    "category": "market",
-    "sub_tags": [
-      "美食市集"
-    ],
-    "start_time": "2026-12-19",
-    "end_time": "2027-01-03",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "PAC购物中心",
-    "address": "上海市静安区常德路688号",
-    "price_info": null,
-    "description": "集结45+沪上顶流烘焙品牌摊位，含黑珍珠、米其林餐厅团队出品，设“面包树”打卡点与烘焙主题街区，可领取“甜蜜攻略报纸”一站式游逛。",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 16,
-    "days_to_start": 1,
-    "source_url": "https://sh.bendibao.com/xiuxian/20261210/310829.shtm",
-    "source_count": 1,
-    "source_names": [
-      "上海·市集"
-    ],
-    "last_verified": "2026-12-17",
-    "organizer": null,
     "image": ""
   },
   {
@@ -626,8 +626,8 @@
     "description": "以“冬日暖阳，创作火种”为主题，展馆面积近25万平方米，设1万多个创作摊位，含非遗换新、皮影小舞台、独立动画放映及国漫33年主题展等板块。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 9,
-    "days_to_start": 8,
+    "days_left": 8,
+    "days_to_start": 7,
     "source_url": "http://sh.bendibao.com/xiuxian/20261012/309775.shtm",
     "source_count": 1,
     "source_names": [
@@ -635,6 +635,34 @@
     ],
     "last_verified": "2026-10-28",
     "organizer": "国家会展中心（上海）",
+    "image": ""
+  },
+  {
+    "id": "547b93cfc090",
+    "title": "梦圆东方・2027东方卫视跨年盛典",
+    "category": "exhibition",
+    "sub_tags": [
+      "唱歌活动"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海梅赛德斯奔驰文化中心",
+    "address": null,
+    "price_info": null,
+    "description": "以“奔赴City，让更好发生”为主题",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 12,
+    "days_to_start": 12,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261216/310930.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
     "image": ""
   },
   {
@@ -652,14 +680,14 @@
     "description": "元旦登高赛，从B1攀至18层、垂直高度180米，设精英组、大众组、团体组，完赛可获奖牌，精英组前三名有奖金",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 14,
-    "days_to_start": 14,
+    "days_left": 13,
+    "days_to_start": 13,
     "source_url": "https://sh.bendibao.com/xiuxian/2026129/310808.shtm",
     "source_count": 1,
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -680,14 +708,14 @@
     "description": "首次向全民开放的职业越野赛道，设10公里精英组（芯片计时）、长者健步走、亲子越野跑家庭组，报名即享赛事包、纪念T恤、完赛奖牌等礼包，现场还有迎新市集、AI海湾头条定制报纸等互动",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 14,
-    "days_to_start": 14,
+    "days_left": 13,
+    "days_to_start": 13,
     "source_url": "https://sh.bendibao.com/xiuxian/20261211/310851.shtm",
     "source_count": 1,
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -708,14 +736,70 @@
     "description": "年宵花市集设喜气影棚全家福/宠物拍摄、年花与9.9元植物超市、四驱车竞速、非遗手作与轻食，购福袋可抽奖，三届元老可免费拍全家福",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 37,
-    "days_to_start": 14,
+    "days_left": 36,
+    "days_to_start": 13,
     "source_url": "https://sh.bendibao.com/xiuxian/20261211/310861.shtm",
     "source_count": 1,
     "source_names": [
       "上海·周末活动"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "56c93e00c7b1",
+    "title": "2027“招商银行杯”东方明珠元旦登高祝福跑",
+    "category": "exhibition",
+    "sub_tags": [
+      "马拉松"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "上海东方明珠",
+    "address": null,
+    "price_info": null,
+    "description": "2027年开年第一场挑战",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 13,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261216/310927.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "3633749ccefe",
+    "title": "2027年青浦区元旦迎新徒步",
+    "category": "exhibition",
+    "sub_tags": [
+      "徒步"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "青浦区环城水系水城门水域",
+    "address": null,
+    "price_info": null,
+    "description": "8周岁—65周岁市民均可参加",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 13,
+    "source_url": "https://sh.bendibao.com/xiuxian/20261216/310928.shtm",
+    "source_count": 1,
+    "source_names": [
+      "上海·周末活动"
+    ],
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -736,14 +820,14 @@
     "description": "横跨思南公馆与复兴公园两大场地，汇聚超百家展位，含年宵花市集、美食、音乐演出、IP快闪、艺术装置与互动游戏，并设「年度好礼」原创手作品牌专区",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 37,
-    "days_to_start": 28,
+    "days_left": 36,
+    "days_to_start": 27,
     "source_url": "https://sh.bendibao.com/xiuxian/20261210/310821.shtm",
     "source_count": 1,
     "source_names": [
       "上海·市集"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -762,8 +846,8 @@
     "description": "",
     "confidence": 0.85,
     "status": "upcoming",
-    "days_left": 44,
-    "days_to_start": 29,
+    "days_left": 43,
+    "days_to_start": 28,
     "source_url": "https://www.douban.com/event/37420412/",
     "source_count": 1,
     "source_names": [
@@ -795,7 +879,7 @@
     "confidence": 0.9,
     "status": "unknown",
     "days_left": null,
-    "days_to_start": -86,
+    "days_to_start": -87,
     "source_url": "http://sh.bendibao.com/xiuxian/2026924/309499.shtm",
     "source_count": 1,
     "source_names": [
@@ -828,7 +912,7 @@
     "confidence": 0.7,
     "status": "unknown",
     "days_left": null,
-    "days_to_start": -85,
+    "days_to_start": -86,
     "source_url": "http://sh.bendibao.com/xiuxian/2026924/309471.shtm",
     "source_count": 1,
     "source_names": [
