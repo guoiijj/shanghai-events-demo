@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T12:32:30+08:00",
+  "generated_at": "2026-12-19T16:32:19+08:00",
   "city_count": 75,
-  "total_published": 227,
+  "total_published": 233,
   "cities": [
     {
       "code": "sh",
@@ -74,6 +74,16 @@
       "unknown": 0
     },
     {
+      "code": "dg",
+      "name": "东莞",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 14,
+      "ongoing": 8,
+      "upcoming": 6,
+      "unknown": 0
+    },
+    {
       "code": "cq",
       "name": "重庆",
       "tier": 2,
@@ -121,16 +131,6 @@
       "published": 10,
       "ongoing": 8,
       "upcoming": 2,
-      "unknown": 0
-    },
-    {
-      "code": "dg",
-      "name": "东莞",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 8,
-      "ongoing": 4,
-      "upcoming": 4,
       "unknown": 0
     },
     {
