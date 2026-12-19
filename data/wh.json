@@ -23,7 +23,7 @@
     "source_names": [
       "武汉·展览"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -49,7 +49,7 @@
     "source_names": [
       "武汉·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "武汉恒隆广场",
     "image": ""
   },
@@ -77,7 +77,7 @@
     "source_names": [
       "武汉·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "武汉滨江天街",
     "image": ""
   },
@@ -105,7 +105,7 @@
     "source_names": [
       "武汉·展览"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -133,7 +133,7 @@
     "source_names": [
       "武汉·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -161,7 +161,7 @@
     "source_names": [
       "武汉·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "武汉花博汇",
     "image": ""
   },
@@ -190,7 +190,7 @@
     "source_names": [
       "武汉·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "武汉美术馆(汉口馆)",
     "image": ""
   },
@@ -218,7 +218,7 @@
     "source_names": [
       "武汉·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -246,7 +246,7 @@
     "source_names": [
       "武汉·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -274,7 +274,7 @@
     "source_names": [
       "武汉·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -302,7 +302,7 @@
     "source_names": [
       "武汉·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -330,7 +330,91 @@
     "source_names": [
       "武汉·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "c25e8d502e47",
+    "title": "2026-2027元旦跨年武汉木兰草原20周年梦幻烟花秀",
+    "category": "exhibition",
+    "sub_tags": [
+      "烟花秀"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-02",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "木兰草原",
+    "address": "武汉市黄陂区王家河街木兰草原景区",
+    "price_info": null,
+    "description": "木兰草原20周年献上40分钟沉浸式大型烟花秀，7个焰章依次点亮草原夜空，12月31日限定50000发烟花与千架无人机升空，另有4小时舞台演艺、草原赶烤市集和抓猪比赛，1月1日至2日晚还有小型烟花秀与1小时舞台演艺延续浪漫",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 14,
+    "days_to_start": 12,
+    "source_url": "https://wh.bendibao.com/xiuxian/20261218/202326.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "8a155948072f",
+    "title": "2027武汉·第十八届CGF动漫游戏节",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-02",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "中国光谷科技会展中心",
+    "address": "武汉市洪山区高新大道787号",
+    "price_info": null,
+    "description": "第十八届CGF动漫游戏节，设4大舞台（走秀、新春联欢会、LoveLive!与世界计划随舞专场、ACG音乐演奏）、同人手工与社团街道、真人NPC沉浸式互动、打卡游戏、16大官方棚景与免费妆造存包补给，还有众多漫画作者与co",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 14,
+    "days_to_start": 13,
+    "source_url": "https://wh.bendibao.com/xiuxian/20261218/202309.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "14dfc5a0a357",
+    "title": "武汉·萤火虫动漫游戏嘉年华SP",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "武汉国际博览中心",
+    "address": "武汉市汉阳区鹦鹉大道619号",
+    "price_info": null,
+    "description": "萤火虫动漫游戏嘉年华SP武汉站，设早鸟票、普通票、双人票、3日联票及SP-VIP票、联动礼盒套票、大乎乎套票、预约签售券等多种票种，含提前入场、纪念礼盒、专场签售等权益，强实名制入场。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 13,
+    "source_url": "https://wh.bendibao.com/xiuxian/20261218/202334.shtm",
+    "source_count": 1,
+    "source_names": [
+      "武汉·周末活动"
+    ],
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   }

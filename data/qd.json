@@ -23,7 +23,7 @@
     "source_names": [
       "青岛·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "张家楼新集贸市场",
     "image": ""
   },
@@ -51,7 +51,7 @@
     "source_names": [
       "青岛·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "青岛奥帆中心",
     "image": ""
   },
@@ -77,7 +77,7 @@
     "source_names": [
       "青岛·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "青岛奥帆中心",
     "image": ""
   },
@@ -105,8 +105,36 @@
     "source_names": [
       "青岛·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-19",
     "organizer": "即墨古城",
+    "image": ""
+  },
+  {
+    "id": "8ed33ac65e57",
+    "title": "元旦假期虎宝见面会",
+    "category": "exhibition",
+    "sub_tags": [
+      "景区开放"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "青岛森林野生动物世界",
+    "address": "青岛市黄岛区珠山风景区（灵珠山）",
+    "price_info": null,
+    "description": "元旦假期在V熊部落近距离观看两只幼虎，听奶妈讲述小虎成长故事，适合亲子家庭打卡拍照，园区还可漫步观赏各类动物。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 13,
+    "source_url": "https://qd.bendibao.com/xiuxian/20261216/103841.shtm",
+    "source_count": 1,
+    "source_names": [
+      "青岛·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
     "image": ""
   }
 ]
