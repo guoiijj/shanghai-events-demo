@@ -23,7 +23,7 @@
     "source_names": [
       "成都·周末活动"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-19",
     "organizer": "成都博物馆",
     "image": ""
   },
@@ -51,8 +51,316 @@
     "source_names": [
       "成都·周末活动"
     ],
-    "last_verified": "2026-11-25",
+    "last_verified": "2026-12-19",
     "organizer": "成都交子大道天府双塔",
+    "image": ""
+  },
+  {
+    "id": "e1a9ad5411d5",
+    "title": "麓镇圣诞新年季庆典",
+    "category": "market",
+    "sub_tags": [
+      "综合市集"
+    ],
+    "start_time": "2026-12-12",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "成都麓镇山顶广场&ARCH SPACE",
+    "address": "麓山大道二段麓镇山顶广场",
+    "price_info": null,
+    "description": "光之塔亮灯、STEFF圣诞树点灯、浪漫飘雪、奇幻巡游、howhowfriends音乐节、冬日唱诗班与节日礼遇，圣诞新年氛围浓厚",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 13,
+    "days_to_start": -7,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261211/216728.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "96d4ee07f4ba",
+    "title": "国色天乡陆地乐园冬日奇妙夜",
+    "category": "exhibition",
+    "sub_tags": [
+      "冰雪节"
+    ],
+    "start_time": "2026-12-19",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "国色天乡陆地乐园",
+    "address": "成都市温江区万春镇天乡路二段88号",
+    "price_info": null,
+    "description": "一票集齐浪漫飘雪、篝火派对、欢乐演艺、50+NPC互动、30+设备畅玩与摩天轮跨年狂欢夜，含激光雾门、全息纱幕、零点倒数、气球放飞及抽奖等跨年环节。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 15,
+    "days_to_start": 0,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261217/216841.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "acd6853dc4c2",
+    "title": "成都冬草莓采摘",
+    "category": "exhibition",
+    "sub_tags": [
+      "冰雪节"
+    ],
+    "start_time": "2026-12-02",
+    "end_time": "2027-02-28",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "姚渡草莓基地",
+    "address": "青白江区姚渡镇",
+    "price_info": null,
+    "description": "成都冬草莓采摘好去处",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 71,
+    "days_to_start": -17,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261218/216876.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "484a48d22978",
+    "title": "2027成都新春非遗灯会",
+    "category": "exhibition",
+    "sub_tags": [
+      "灯会"
+    ],
+    "start_time": "2026-12-24",
+    "end_time": "2027-02-25",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "成都非物质文化遗产博览园",
+    "address": "成都市青羊区光华大道二段601号",
+    "price_info": null,
+    "description": "逛市集、看大戏、观打铁花、赏歌舞表演，感受地道巴蜀非遗年，好看好吃好玩一站尽享",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 68,
+    "days_to_start": 5,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261214/216758.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "2e5266321388",
+    "title": "第56届成都灯会",
+    "category": "exhibition",
+    "sub_tags": [
+      "灯会"
+    ],
+    "start_time": "2026-12-26",
+    "end_time": "2027-02-04",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "东安湖溪峰岛",
+    "address": "湖岸北路与竹语巷交叉口西南420米",
+    "price_info": null,
+    "description": "六大主题灯光、3大沉浸舞台剧、10大节点演绎、8大神仙NPC互动，还有非遗铁花、变脸、吐火、舞狮等表演及节日限定大戏",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 47,
+    "days_to_start": 7,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261215/216785.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "f18e9cf97620",
+    "title": "2027年第三届世博园新春灯会",
+    "category": "exhibition",
+    "sub_tags": [
+      "灯会"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-02-21",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "成都世界园艺博览会主会场",
+    "address": "四川省成都市简阳市2024成都世园会招商展示中心东北侧150米",
+    "price_info": null,
+    "description": "四大灯区超200组灯景，含60米巨型宫灯门楼、糖灯九龙壁、20米凤凰、16米神羊等；80名多民族演员带来民俗大秀与三大定点演艺，临湖剧场有冷焰瀑布、打铁花与火壶，另有南北烟火市集。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 64,
+    "days_to_start": 12,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261215/216775.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "6a2f4ae6a3cf",
+    "title": "成都·第七届TIA•JH动漫电竞展",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "天府国际动漫城",
+    "address": "昭青路333号",
+    "price_info": null,
+    "description": "元旦期间举办的动漫电竞展，设MINI票、普票、VIP票多种票种，可参与嘉宾签售、展台互动，VIP票还可参加夜场活动。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 13,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261211/216733.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "87bfb4aec920",
+    "title": "2027年郫都区第四十届元旦迎新越野跑",
+    "category": "exhibition",
+    "sub_tags": [
+      "越野赛"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "成都科幻馆",
+    "address": "成都市郫都区科幻大道596号",
+    "price_info": null,
+    "description": "连续举办四十届的全民健身品牌活动，以“科创郫都 健行未来”为主题，赛道设在充满未来感的成都科幻馆旁，设5公里越野跑及趣味乒乓、趣味保龄球、你划我猜等趣味体育体验，完赛可凭标识领取纪念品。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 13,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261216/216807.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "22c6a5598bc7",
+    "title": "2027年蒲江县迎新春·氧里橘香欢乐跑",
+    "category": "exhibition",
+    "sub_tags": [
+      "健康跑"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "西来镇人民政府",
+    "address": "蒲江县西来镇寿卧路166号",
+    "price_info": null,
+    "description": "4.7公里非竞速欢乐跑，不计时不排名，跑在柑橘园村道间可远望雪山；免费报名含单日人身意外险，限1000人，6-14岁需监护人陪同。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 13,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261216/216809.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "9ff2814f1dff",
+    "title": "成都·第九届炽元熊数字游戏动漫展",
+    "category": "exhibition",
+    "sub_tags": [
+      "漫展"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-02",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "新东方会展中心",
+    "address": "光华大道二段601号非物质遗产博览园内",
+    "price_info": null,
+    "description": "第九届炽元熊数字游戏动漫展，20位嘉宾到场，设早鸟票、预售票、VIP及SVIP多档票种，可现场购票入场",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 14,
+    "days_to_start": 13,
+    "source_url": "https://cd.bendibao.com/xiuxian/2026128/216589.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "d53f067efcb9",
+    "title": "第30届四川新春年货购物展",
+    "category": "exhibition",
+    "sub_tags": [
+      "食博会"
+    ],
+    "start_time": "2027-01-20",
+    "end_time": "2027-02-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "成都世纪城新国际会展中心",
+    "address": "成都市高新区世纪城路198号",
+    "price_info": null,
+    "description": "汇聚40余个国家和地区、10万余款优质年货商品，设8大主题展馆和5大特色展区，涵盖进口商品、名酒名茶、休闲食品、特色农产品、汽车等，还有开幕盛典、欢乐巡游、打卡抽奖、民俗文化体验等六大主题活动，是置办年货、感受年味的新春",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 44,
+    "days_to_start": 32,
+    "source_url": "https://cd.bendibao.com/xiuxian/20261210/216701.shtm",
+    "source_count": 1,
+    "source_names": [
+      "成都·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
     "image": ""
   }
 ]
