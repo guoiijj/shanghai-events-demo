@@ -23,7 +23,7 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "上秦淮国际文化交流中心",
     "image": ""
   },
@@ -51,7 +51,7 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "南京六角广场",
     "image": ""
   },
@@ -79,7 +79,7 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "环亚凯瑟琳广场",
     "image": ""
   },
@@ -107,7 +107,7 @@
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -135,8 +135,36 @@
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "南京大学",
+    "image": ""
+  },
+  {
+    "id": "face79385d26",
+    "title": "白鹭洲公园秦淮灯会",
+    "category": "exhibition",
+    "sub_tags": [
+      "灯会"
+    ],
+    "start_time": "2026-12-18",
+    "end_time": "2027-05-05",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "白鹭洲公园",
+    "address": "秦淮区夫子庙白鹭村1号",
+    "price_info": null,
+    "description": "第41届秦淮灯会主会场精品展区",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 137,
+    "days_to_start": -1,
+    "source_url": "https://nj.bendibao.com/xiuxian/20251229/178102.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
     "image": ""
   },
   {
@@ -163,7 +191,7 @@
     "source_names": [
       "南京·免费活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "御和圆大酒店",
     "image": ""
   },
@@ -191,7 +219,7 @@
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -219,7 +247,175 @@
     "source_names": [
       "南京·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "db9af03c9dd0",
+    "title": "江苏园博园六国跨年焰火盛典",
+    "category": "exhibition",
+    "sub_tags": [
+      "烟花秀"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "江苏园博园",
+    "address": "南京市江宁区汤山街道圣湖路8号",
+    "price_info": null,
+    "description": "五大洲六个国家烟花同台绽放，2027架无人机震撼升空，218分钟沉浸式电影级焰火秀",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 12,
+    "source_url": "https://nj.bendibao.com/xiuxian/2026918/183167.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "7d3467e52afe",
+    "title": "栖霞山跨年活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "无人机"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "南京栖霞山风景名胜区",
+    "address": "江苏省南京市栖霞区栖霞街88号",
+    "price_info": null,
+    "description": "新春灯会、震撼无人机大秀、盛大跨年倒数、零点撞钟纳福、千盏祈愿水灯免费派",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 12,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261218/184793.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "c65aa7f5d639",
+    "title": "南京大报恩寺跨年元旦活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "灯光秀"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "大报恩寺遗址景区",
+    "address": "江苏省南京市秦淮区雨花路1号",
+    "price_info": null,
+    "description": "逛大明灯市、撞钟、灯塔、点灯、倒计时",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 12,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261218/184794.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "5a8b1352a583",
+    "title": "2027南京银杏湖第七届花火音乐狂欢节",
+    "category": "exhibition",
+    "sub_tags": [
+      "音乐节"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "银杏湖乐园",
+    "address": "江苏省南京市江宁区银杏湖大道520号",
+    "price_info": null,
+    "description": "21:00预热许愿和00:00零点跨年两场定制烟花，隔壁老樊、符龙飞、Ice Paper魏然、后弦等艺人轮番登台",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 12,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261214/184707.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "a9982d2dc417",
+    "title": "元旦跨年佛顶骨舍利公开瞻礼",
+    "category": "exhibition",
+    "sub_tags": [
+      "庙会"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "牛首山文化旅游区",
+    "address": "江苏省南京市江宁区宁丹大道18号",
+    "price_info": null,
+    "description": "许下关于健康、事业、学业或姻缘的心愿。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 13,
+    "source_url": "https://nj.bendibao.com/xiuxian/20251212/177787.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "8a579e03212f",
+    "title": "南部新城MOSS野苔新年特别场",
+    "category": "exhibition",
+    "sub_tags": [
+      "音乐节"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "南部新城",
+    "address": "南京市秦淮区红花街道大明路211号",
+    "price_info": null,
+    "description": "19组乐队与音乐人登台，三天演出分别以“金陵甜心”“江河同频”“不眠飞行”为主题，同期还有黄小厨市集，全国30余家美食主理人齐聚。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 15,
+    "days_to_start": 13,
+    "source_url": "https://nj.bendibao.com/xiuxian/20261216/184753.shtm",
+    "source_count": 1,
+    "source_names": [
+      "南京·周末活动"
+    ],
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   }

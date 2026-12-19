@@ -23,7 +23,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "呈贡文体中心",
     "image": ""
   },
@@ -51,7 +51,7 @@
     "source_names": [
       "昆明·免费活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "昆明植物园",
     "image": ""
   },
@@ -77,7 +77,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -105,7 +105,7 @@
     "source_names": [
       "昆明·市集"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -133,7 +133,7 @@
     "source_names": [
       "昆明·市集"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -159,8 +159,62 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "金马碧鸡坊",
+    "image": ""
+  },
+  {
+    "id": "946533c5f23d",
+    "title": "《念念昆明》一纸家书里的城市记忆展",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2026-12-19",
+    "end_time": "2027-02-14",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "璞玉书店",
+    "address": "昆明市东风东路C86山茶坊",
+    "price_info": null,
+    "description": "以策展人王君武外婆家三代人跨越半个世纪的数百封家书为线索，编织成十二个情感篇章，呈现一席跨越大半个世纪的春城家宴，回望昆明城市记忆；开幕当天策展人亲临现场分享展览背后的故事。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 57,
+    "days_to_start": 0,
+    "source_url": "https://km.bendibao.com/xiuxian/20261217/109172.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "550475c2da5f",
+    "title": "云南讲好五个故事暨纪念中国工农红军长征胜利90周年“金沙水拍云崖暖”美术书法作品展",
+    "category": "exhibition",
+    "sub_tags": [
+      "美术展"
+    ],
+    "start_time": "2026-12-19",
+    "end_time": "2027-02-21",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "云南文学艺术馆",
+    "address": "云南省昆明市官渡区广福路4066号",
+    "price_info": null,
+    "description": "展览汇集曾在中国美术馆展出的长征主题美术佳作及“讲好五个故事”主题创作，分“征途史诗”“云岭飞歌”“京华焕彩”三个单元，展出美术作品150余件、书法作品80件（含线上30件），以丹青笔墨回望长征历史、呈现云岭红色记忆。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 64,
+    "days_to_start": 0,
+    "source_url": "https://km.bendibao.com/xiuxian/20261216/109167.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
     "image": ""
   },
   {
@@ -187,7 +241,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "云南省博物馆",
     "image": ""
   },
@@ -215,8 +269,36 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "昆明双桥夜市",
+    "image": ""
+  },
+  {
+    "id": "400f1b24f0a0",
+    "title": "鸥栖海洪·杉水有约-鸥创文集",
+    "category": "market",
+    "sub_tags": [
+      "文创市集"
+    ],
+    "start_time": "2026-12-10",
+    "end_time": "2027-03-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "海洪湿地公园",
+    "address": "云南省昆明市西山区湖滨路（昆明滇池水务股份有限公司西南 50 米）",
+    "price_info": null,
+    "description": "市集选址湖光街，紧邻海洪湿地森林船景点，50余个特色摊位涵盖本土风味小吃、非遗手作（竹编、扎染、面塑、瓦猫）与红嘴鸥主题原创周边；开街当日有红嘴鸥主题民族歌舞大联欢、小提琴演绎、本土歌手连唱及巡游互动派发小礼品，可赏水上",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 102,
+    "days_to_start": -9,
+    "source_url": "https://km.bendibao.com/xiuxian/20261217/109180.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
     "image": ""
   },
   {
@@ -241,8 +323,62 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "昆明融创海世界",
+    "image": ""
+  },
+  {
+    "id": "cadf55f70616",
+    "title": "城市三万步——郭倍倍《十万》昆明分享会",
+    "category": "exhibition",
+    "sub_tags": [],
+    "start_time": "2026-12-20",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "斗南森林花神剧场",
+    "address": "云南省昆明市呈贡区斗南街道斗南村内",
+    "price_info": null,
+    "description": "鹿先森乐队主唱郭倍倍携新书《十万》来到昆明斗南森林，与乐队成员及好友一起聊十年创作与音乐之路，现场有不插电弹唱和签售环节，免费参与、座位有限先到先得。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 1,
+    "days_to_start": 1,
+    "source_url": "https://km.bendibao.com/xiuxian/20261218/109197.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "4c566f1b9ed5",
+    "title": "公益电影放映会《捉妖记》",
+    "category": "exhibition",
+    "sub_tags": [
+      "影展"
+    ],
+    "start_time": "2026-12-20",
+    "end_time": "2026-12-20",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "五华区图书馆",
+    "address": "云南省昆明市西山区东寺街114号",
+    "price_info": null,
+    "description": "五华区图书馆免费公益电影放映，放映3D奇幻喜剧《捉妖记》，一楼多功能厅观影",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 1,
+    "days_to_start": 1,
+    "source_url": "https://km.bendibao.com/xiuxian/20261217/109178.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
     "image": ""
   },
   {
@@ -269,7 +405,35 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "97209bfdc7a3",
+    "title": "昆明西部世界「百戏开镇·雪夜狂欢」雪季跨年",
+    "category": "exhibition",
+    "sub_tags": [
+      "冰雪节"
+    ],
+    "start_time": "2026-12-25",
+    "end_time": "2027-01-02",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "昆明西部世界",
+    "address": "云南省昆明市西山区碧鸡街道长坡社区夹马槽001号（原自然乐乐园旧址）",
+    "price_info": null,
+    "description": "雪季开启后可在马蹄镇入戏游玩：剧情指引、NPC互动、西币任务、喷雪大战与雪景合影；跨年夜场有围炉烤肉、电音与乐队双舞台、激光秀、火把巡游、水母烟花、极光光束及12月31日零点倒数。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 14,
+    "days_to_start": 6,
+    "source_url": "https://km.bendibao.com/xiuxian/20261217/109177.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -297,7 +461,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -325,7 +489,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -353,7 +517,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -381,7 +545,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -409,7 +573,35 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "01b7cfc3c8e9",
+    "title": "滇池后海烟火百戏跨年夜",
+    "category": "exhibition",
+    "sub_tags": [
+      "烟花秀"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "昆明融创滇池后海",
+    "address": "云南省昆明市西山区碧鸡路2999号",
+    "price_info": null,
+    "description": "跨年夜可看烟花、打铁花，还有海雪畅玩，99元一票玩三园",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 12,
+    "days_to_start": 12,
+    "source_url": "https://km.bendibao.com/xiuxian/20261217/109181.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -437,7 +629,35 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "057c21eaa06f",
+    "title": "Z纪元OnFire Hip-Hop之夜昆明站",
+    "category": "exhibition",
+    "sub_tags": [
+      "音乐节"
+    ],
+    "start_time": "2027-01-16",
+    "end_time": "2027-01-16",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "昆明市新亚洲体育场",
+    "address": "昆明市官渡区新亚洲体育城(彩云北路)3号门进100米",
+    "price_info": null,
+    "description": "Z纪元OnFire Hip-Hop之夜昆明站，Hip-Hop主题现场演出，实名制购票入场",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 28,
+    "days_to_start": 28,
+    "source_url": "https://km.bendibao.com/xiuxian/20261217/109184.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·周末活动"
+    ],
+    "last_verified": "2026-12-19",
     "organizer": null,
     "image": ""
   },
@@ -465,7 +685,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "organizer": "云南省昆明滇池国际会展中心",
     "image": ""
   }
