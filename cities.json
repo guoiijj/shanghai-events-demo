@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-20T20:32:44+08:00",
+  "generated_at": "2026-12-21T01:09:07+08:00",
   "city_count": 75,
-  "total_published": 237,
+  "total_published": 227,
   "cities": [
     {
       "code": "sh",
       "name": "上海",
       "tier": 1,
       "tier_label": "一线",
-      "published": 37,
-      "ongoing": 20,
+      "published": 36,
+      "ongoing": 19,
       "upcoming": 9,
       "unknown": 8
-    },
-    {
-      "code": "gz",
-      "name": "广州",
-      "tier": 1,
-      "tier_label": "一线",
-      "published": 9,
-      "ongoing": 7,
-      "upcoming": 2,
-      "unknown": 0
     },
     {
       "code": "bj",
       "name": "北京",
       "tier": 1,
       "tier_label": "一线",
-      "published": 6,
-      "ongoing": 3,
-      "upcoming": 3,
+      "published": 8,
+      "ongoing": 4,
+      "upcoming": 4,
+      "unknown": 0
+    },
+    {
+      "code": "gz",
+      "name": "广州",
+      "tier": 1,
+      "tier_label": "一线",
+      "published": 8,
+      "ongoing": 6,
+      "upcoming": 2,
       "unknown": 0
     },
     {
@@ -48,8 +48,8 @@
       "name": "昆明",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 25,
-      "ongoing": 14,
+      "published": 23,
+      "ongoing": 12,
       "upcoming": 11,
       "unknown": 0
     },
@@ -58,8 +58,8 @@
       "name": "苏州",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 22,
-      "ongoing": 10,
+      "published": 21,
+      "ongoing": 9,
       "upcoming": 12,
       "unknown": 0
     },
@@ -84,16 +84,6 @@
       "unknown": 0
     },
     {
-      "code": "nj",
-      "name": "南京",
-      "tier": 2,
-      "tier_label": "新一线",
-      "published": 13,
-      "ongoing": 5,
-      "upcoming": 8,
-      "unknown": 0
-    },
-    {
       "code": "cd",
       "name": "成都",
       "tier": 2,
@@ -108,19 +98,19 @@
       "name": "重庆",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 13,
-      "ongoing": 5,
+      "published": 12,
+      "ongoing": 4,
       "upcoming": 8,
       "unknown": 0
     },
     {
-      "code": "dg",
-      "name": "东莞",
+      "code": "nj",
+      "name": "南京",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 12,
-      "ongoing": 6,
-      "upcoming": 6,
+      "published": 10,
+      "ongoing": 2,
+      "upcoming": 8,
       "unknown": 0
     },
     {
@@ -134,13 +124,23 @@
       "unknown": 0
     },
     {
+      "code": "dg",
+      "name": "东莞",
+      "tier": 2,
+      "tier_label": "新一线",
+      "published": 8,
+      "ongoing": 2,
+      "upcoming": 6,
+      "unknown": 0
+    },
+    {
       "code": "hz",
       "name": "杭州",
       "tier": 2,
       "tier_label": "新一线",
-      "published": 5,
-      "ongoing": 0,
-      "upcoming": 5,
+      "published": 7,
+      "ongoing": 1,
+      "upcoming": 6,
       "unknown": 0
     },
     {
@@ -198,8 +198,8 @@
       "name": "南昌",
       "tier": 3,
       "tier_label": "二线",
-      "published": 9,
-      "ongoing": 6,
+      "published": 8,
+      "ongoing": 5,
       "upcoming": 3,
       "unknown": 0
     },

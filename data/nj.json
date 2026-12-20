@@ -1,89 +1,5 @@
 [
   {
-    "id": "b253f0674fde",
-    "title": "南京·XJ米家同人only",
-    "category": "exhibition",
-    "sub_tags": [
-      "漫展"
-    ],
-    "start_time": "2026-12-19",
-    "end_time": "2026-12-20",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "环亚凯瑟琳广场",
-    "address": "玄武区北京东路1号（鼓楼地铁站4B口步行440米）",
-    "price_info": null,
-    "description": "12.19/12.20生日的朋友们，现场还有蛋糕分享快乐哦！",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 0,
-    "days_to_start": -1,
-    "source_url": "https://nj.bendibao.com/xiuxian/20261130/184427.shtm",
-    "source_count": 1,
-    "source_names": [
-      "南京·免费活动"
-    ],
-    "last_verified": "2026-12-19",
-    "organizer": "环亚凯瑟琳广场",
-    "image": ""
-  },
-  {
-    "id": "3d930e015e12",
-    "title": "南京·THO同人only9·国潮来袭",
-    "category": "exhibition",
-    "sub_tags": [
-      "漫展"
-    ],
-    "start_time": "2026-12-20",
-    "end_time": "2026-12-20",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "御和圆大酒店",
-    "address": null,
-    "price_info": null,
-    "description": "COS红美铃可以免票入场",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 0,
-    "days_to_start": 0,
-    "source_url": "https://nj.bendibao.com/xiuxian/20261130/184426.shtm",
-    "source_count": 1,
-    "source_names": [
-      "南京·免费活动"
-    ],
-    "last_verified": "2026-12-19",
-    "organizer": "御和圆大酒店",
-    "image": ""
-  },
-  {
-    "id": "0d867e24148b",
-    "title": "红山森林动物园惠民游园活动",
-    "category": "exhibition",
-    "sub_tags": [
-      "景区开放"
-    ],
-    "start_time": "2026-12-14",
-    "end_time": "2026-12-20",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "红山森林动物园",
-    "address": "和燕路168号南京市红山森林动物园",
-    "price_info": null,
-    "description": "免费开放日",
-    "confidence": 0.9,
-    "status": "ongoing",
-    "days_left": 0,
-    "days_to_start": -6,
-    "source_url": "https://nj.bendibao.com/xiuxian/20241119/168855.shtm",
-    "source_count": 1,
-    "source_names": [
-      "南京·周末活动"
-    ],
-    "last_verified": "2026-12-19",
-    "organizer": null,
-    "image": ""
-  },
-  {
     "id": "279b7be16d30",
     "title": "南京大学春假校园开放日",
     "category": "exhibition",
@@ -100,8 +16,8 @@
     "description": "亲历校园风采，在最美春光里漫步百年学府。",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 11,
-    "days_to_start": -353,
+    "days_left": 10,
+    "days_to_start": -354,
     "source_url": "http://nj.bendibao.com/xiuxian/2026327/179649.shtm",
     "source_count": 2,
     "source_names": [
@@ -128,8 +44,8 @@
     "description": "第41届秦淮灯会主会场精品展区",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 136,
-    "days_to_start": -2,
+    "days_left": 135,
+    "days_to_start": -3,
     "source_url": "https://nj.bendibao.com/xiuxian/20251229/178102.shtm",
     "source_count": 1,
     "source_names": [
@@ -156,8 +72,8 @@
     "description": "鱼灯巡游、无人机表演、跨年音乐会、撞钟祈福等活动",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 11,
-    "days_to_start": 11,
+    "days_left": 10,
+    "days_to_start": 10,
     "source_url": "https://nj.bendibao.com/xiuxian/20261211/184687.shtm",
     "source_count": 1,
     "source_names": [
@@ -184,8 +100,8 @@
     "description": "南京栖霞山·银河左岸音乐节将迎来跨年专场，痛仰、二手玫瑰、梁博、逃跑计划等13组艺人轮番登台，零点倒计时跨年",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 11,
-    "days_to_start": 11,
+    "days_left": 10,
+    "days_to_start": 10,
     "source_url": "https://nj.bendibao.com/xiuxian/2026127/184572.shtm",
     "source_count": 1,
     "source_names": [
@@ -212,8 +128,8 @@
     "description": "五大洲六个国家烟花同台绽放，2027架无人机震撼升空，218分钟沉浸式电影级焰火秀",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 12,
-    "days_to_start": 11,
+    "days_left": 11,
+    "days_to_start": 10,
     "source_url": "https://nj.bendibao.com/xiuxian/2026918/183167.shtm",
     "source_count": 1,
     "source_names": [
@@ -240,8 +156,8 @@
     "description": "新春灯会、震撼无人机大秀、盛大跨年倒数、零点撞钟纳福、千盏祈愿水灯免费派",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 12,
-    "days_to_start": 11,
+    "days_left": 11,
+    "days_to_start": 10,
     "source_url": "https://nj.bendibao.com/xiuxian/20261218/184793.shtm",
     "source_count": 1,
     "source_names": [
@@ -268,8 +184,8 @@
     "description": "逛大明灯市、撞钟、灯塔、点灯、倒计时",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 14,
-    "days_to_start": 11,
+    "days_left": 13,
+    "days_to_start": 10,
     "source_url": "https://nj.bendibao.com/xiuxian/20261218/184794.shtm",
     "source_count": 1,
     "source_names": [
@@ -296,8 +212,8 @@
     "description": "21:00预热许愿和00:00零点跨年两场定制烟花，隔壁老樊、符龙飞、Ice Paper魏然、后弦等艺人轮番登台",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 12,
-    "days_to_start": 11,
+    "days_left": 11,
+    "days_to_start": 10,
     "source_url": "https://nj.bendibao.com/xiuxian/20261214/184707.shtm",
     "source_count": 1,
     "source_names": [
@@ -324,8 +240,8 @@
     "description": "许下关于健康、事业、学业或姻缘的心愿。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 14,
-    "days_to_start": 12,
+    "days_left": 13,
+    "days_to_start": 11,
     "source_url": "https://nj.bendibao.com/xiuxian/20251212/177787.shtm",
     "source_count": 1,
     "source_names": [
@@ -352,8 +268,8 @@
     "description": "19组乐队与音乐人登台，三天演出分别以“金陵甜心”“江河同频”“不眠飞行”为主题，同期还有黄小厨市集，全国30余家美食主理人齐聚。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 14,
-    "days_to_start": 12,
+    "days_left": 13,
+    "days_to_start": 11,
     "source_url": "https://nj.bendibao.com/xiuxian/20261216/184753.shtm",
     "source_count": 1,
     "source_names": [
