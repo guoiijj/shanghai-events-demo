@@ -23,7 +23,7 @@
     "source_names": [
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
     "organizer": "西安万象城",
     "image": ""
   },
@@ -52,7 +52,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
     "organizer": "西安万象城",
     "image": ""
   },
@@ -81,7 +81,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
     "organizer": "西安交通大学",
     "image": ""
   },
@@ -110,7 +110,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
     "organizer": "大雁塔广场音乐喷泉",
     "image": ""
   },
@@ -138,7 +138,35 @@
     "source_names": [
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "a44b6e2f471a",
+    "title": "2027西安太乙城奇妙雪夜party",
+    "category": "exhibition",
+    "sub_tags": [
+      "点灯仪式"
+    ],
+    "start_time": "2026-12-31",
+    "end_time": "2027-01-01",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "西安太乙城购物中心",
+    "address": "陕西省西安市碑林区太乙路1号",
+    "price_info": null,
+    "description": "飞天高空秀、飘雪音乐派对、许愿灯会，写心愿、放孔明灯，仪式感拉满。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 11,
+    "days_to_start": 10,
+    "source_url": "https://xa.bendibao.com/xiuxian/20261221/156079.shtm",
+    "source_count": 1,
+    "source_names": [
+      "西安·周末活动"
+    ],
+    "last_verified": "2026-12-21",
     "organizer": null,
     "image": ""
   },
@@ -167,7 +195,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
     "organizer": "西安浐灞丝路国际文化艺术中心",
     "image": ""
   },
@@ -195,7 +223,7 @@
     "source_names": [
       "西安·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
     "organizer": null,
     "image": ""
   },
@@ -223,7 +251,119 @@
     "source_names": [
       "西安·免费活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "5f99f84ef4d5",
+    "title": "2027西安城墙新春灯会",
+    "category": "exhibition",
+    "sub_tags": [
+      "龙灯"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-04-05",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "西安城墙",
+    "address": "西安市新城区南大街2号",
+    "price_info": null,
+    "description": "国宝、生肖、唐诗，还有小朋友的创意头脑，更多灯组巧思，留待启幕时慢慢揭晓。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 105,
+    "days_to_start": 11,
+    "source_url": "https://xa.bendibao.com/xiuxian/202517/136782.shtm",
+    "source_count": 1,
+    "source_names": [
+      "西安·周末活动"
+    ],
+    "last_verified": "2026-12-21",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "09ed3871d6af",
+    "title": "2027长安灯会",
+    "category": "exhibition",
+    "sub_tags": [
+      "灯会"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-04-05",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "西安城墙",
+    "address": "西安市新城区南大街2号",
+    "price_info": null,
+    "description": "长安灯会包括西安城墙灯会、大唐芙蓉园灯会等，好玩好吃好逛，一站式打卡长安风情！",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 105,
+    "days_to_start": 11,
+    "source_url": "https://xa.bendibao.com/xiuxian/202517/136780.shtm",
+    "source_count": 1,
+    "source_names": [
+      "西安·周末活动"
+    ],
+    "last_verified": "2026-12-21",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "36c2fcf4a235",
+    "title": "诗经里景区2027年元旦民俗会活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "游园会"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "诗经里小镇",
+    "address": "长安区沣东新城沣河东路818号",
+    "price_info": null,
+    "description": "“一席诗经·元旦民俗会”期间 ，流水席·三段礼序正式开席 ，茶礼入席、酒礼宴乐、饭礼散席 ，一席吃尽古礼年味。",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 11,
+    "source_url": "https://xa.bendibao.com/xiuxian/20261218/156063.shtm",
+    "source_count": 1,
+    "source_names": [
+      "西安·周末活动"
+    ],
+    "last_verified": "2026-12-21",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "8d48c1cc0817",
+    "title": "2027西安华清宫元旦畅玩活动攻略",
+    "category": "exhibition",
+    "sub_tags": [
+      "景区开放"
+    ],
+    "start_time": "2027-01-02",
+    "end_time": "2027-01-03",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "华清宫景区",
+    "address": "西安市临潼区华清路38号",
+    "price_info": null,
+    "description": "独立完成背诵《长恨歌》，通关即可领取通关圣旨，免门票福利",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 13,
+    "days_to_start": 12,
+    "source_url": "https://xa.bendibao.com/xiuxian/20261221/156090.shtm",
+    "source_count": 1,
+    "source_names": [
+      "西安·周末活动"
+    ],
+    "last_verified": "2026-12-21",
     "organizer": null,
     "image": ""
   },
@@ -251,7 +391,7 @@
     "source_names": [
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
     "organizer": "西安国际会展中心",
     "image": ""
   },
@@ -280,7 +420,7 @@
       "西安·免费活动",
       "西安·周末活动"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-21",
     "organizer": "西安浐灞丝路国际文化艺术中心",
     "image": ""
   }
