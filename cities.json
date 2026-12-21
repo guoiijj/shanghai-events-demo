@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T16:32:23+08:00",
+  "generated_at": "2026-12-22T01:08:52+08:00",
   "city_count": 75,
-  "total_published": 232,
+  "total_published": 233,
   "cities": [
     {
       "code": "sh",
       "name": "上海",
       "tier": 1,
       "tier_label": "一线",
-      "published": 36,
-      "ongoing": 19,
+      "published": 37,
+      "ongoing": 20,
       "upcoming": 9,
       "unknown": 8
     },
@@ -59,8 +59,8 @@
       "tier": 2,
       "tier_label": "新一线",
       "published": 21,
-      "ongoing": 9,
-      "upcoming": 12,
+      "ongoing": 10,
+      "upcoming": 11,
       "unknown": 0
     },
     {
