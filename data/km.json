@@ -23,7 +23,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-22",
     "organizer": "呈贡文体中心",
     "image": ""
   },
@@ -78,6 +78,34 @@
       "昆明·周末活动"
     ],
     "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "d3f04acfb6e3",
+    "title": "云南省博物馆长期展览活动",
+    "category": "exhibition",
+    "sub_tags": [
+      "文物展"
+    ],
+    "start_time": "2024-04-19",
+    "end_time": "2026-12-31",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "云南省博物馆",
+    "address": "云南省昆明市官渡区广福路6393号",
+    "price_info": null,
+    "description": "云南省博物馆是一个综合性博物馆,截止至2021年11月15日，云南省博物馆馆藏文物230118件，其中一级文物509件，二级文物1396件，三级文物12432件。",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 9,
+    "days_to_start": -977,
+    "source_url": "https://km.bendibao.com/xiuxian/2024419/84148.shtm",
+    "source_count": 1,
+    "source_names": [
+      "昆明·展览"
+    ],
+    "last_verified": "2026-12-22",
     "organizer": null,
     "image": ""
   },
@@ -185,7 +213,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-22",
     "organizer": null,
     "image": ""
   },
@@ -213,7 +241,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-22",
     "organizer": null,
     "image": ""
   },
@@ -241,7 +269,7 @@
     "source_names": [
       "昆明·周末活动"
     ],
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-22",
     "organizer": "云南省博物馆",
     "image": ""
   },
