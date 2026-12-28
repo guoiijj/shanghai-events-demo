@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "a13b2477842e",
+    "title": "2027庐州新春灯会",
+    "category": "exhibition",
+    "sub_tags": [
+      "灯会"
+    ],
+    "start_time": "2027-01-01",
+    "end_time": "2027-02-28",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "逍遥津公园",
+    "address": "合肥市庐阳区寿春路16号",
+    "price_info": null,
+    "description": "近30万方占地，近50组中大型灯组",
+    "confidence": 0.9,
+    "status": "upcoming",
+    "days_left": 62,
+    "days_to_start": 4,
+    "source_url": "https://hf.bendibao.com/xiuxian/20261225/106453.shtm",
+    "source_count": 1,
+    "source_names": [
+      "合肥·周末活动"
+    ],
+    "last_verified": "2026-12-28",
+    "organizer": null,
+    "image": ""
+  }
+]

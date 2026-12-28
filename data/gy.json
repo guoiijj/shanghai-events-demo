@@ -16,8 +16,8 @@
     "description": "穿越时空的界限，沉浸式体验穿越无尽时空，身临其境，感受前所未有的震撼与魅力！",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 6,
-    "days_to_start": -452,
+    "days_left": 3,
+    "days_to_start": -455,
     "source_url": "https://gy.bendibao.com/xiuxian/202625/78106.shtm",
     "source_count": 1,
     "source_names": [
@@ -25,34 +25,6 @@
     ],
     "last_verified": "2026-11-21",
     "organizer": "贵阳越界影城（未来方舟店）",
-    "image": ""
-  },
-  {
-    "id": "3e700d627b28",
-    "title": "贵阳·圣诞异境夜·第五人格同人only展",
-    "category": "exhibition",
-    "sub_tags": [
-      "车展"
-    ],
-    "start_time": "2026-12-26",
-    "end_time": "2026-12-26",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "贵阳有戏·MIX演艺空间(太平路店)",
-    "address": "贵阳市云岩区人民大道北段贯城河路80号院西侧约30米",
-    "price_info": null,
-    "description": "1.2米以下儿童免费！",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 1,
-    "days_to_start": 1,
-    "source_url": "https://gy.bendibao.com/xiuxian/20261110/80551.shtm",
-    "source_count": 1,
-    "source_names": [
-      "贵阳·周末活动"
-    ],
-    "last_verified": "2026-11-21",
-    "organizer": "贵阳有戏·MIX演艺空间(太平路店)",
     "image": ""
   }
 ]
