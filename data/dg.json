@@ -16,8 +16,8 @@
     "description": "看晚会、听讲座、逛市集…",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 2,
-    "days_to_start": -362,
+    "days_left": 1,
+    "days_to_start": -363,
     "source_url": "http://dg.bendibao.com/xiuxian/2025626/177529.shtm",
     "source_count": 2,
     "source_names": [
@@ -44,9 +44,37 @@
     "description": "一起为主队广东队加油助威！",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 2,
-    "days_to_start": -12,
+    "days_left": 1,
+    "days_to_start": -13,
     "source_url": "https://dg.bendibao.com/xiuxian/2025321/175691.shtm",
+    "source_count": 1,
+    "source_names": [
+      "东莞·周末活动"
+    ],
+    "last_verified": "2026-12-19",
+    "organizer": null,
+    "image": ""
+  },
+  {
+    "id": "f31f89c1730b",
+    "title": "第14届道滘美食文化周",
+    "category": "market",
+    "sub_tags": [
+      "美食市集"
+    ],
+    "start_time": "2026-12-30",
+    "end_time": "2027-01-04",
+    "time_detail": null,
+    "is_time_fuzzy": false,
+    "location_name": "济川广场",
+    "address": "东莞市桥东大街1号",
+    "price_info": null,
+    "description": "老广情怀、异域风味老字号、夜市爆款等",
+    "confidence": 0.9,
+    "status": "ongoing",
+    "days_left": 5,
+    "days_to_start": 0,
+    "source_url": "https://dg.bendibao.com/xiuxian/2026129/184022.shtm",
     "source_count": 1,
     "source_names": [
       "东莞·周末活动"
@@ -72,37 +100,9 @@
     "description": "参与起跑仪式、人气超高的财神互动打卡、新年舞蹈表演",
     "confidence": 0.9,
     "status": "ongoing",
-    "days_left": 43,
-    "days_to_start": -3,
+    "days_left": 42,
+    "days_to_start": -4,
     "source_url": "https://dg.bendibao.com/xiuxian/20261214/184067.shtm",
-    "source_count": 1,
-    "source_names": [
-      "东莞·周末活动"
-    ],
-    "last_verified": "2026-12-19",
-    "organizer": null,
-    "image": ""
-  },
-  {
-    "id": "f31f89c1730b",
-    "title": "第14届道滘美食文化周",
-    "category": "market",
-    "sub_tags": [
-      "美食市集"
-    ],
-    "start_time": "2026-12-30",
-    "end_time": "2027-01-04",
-    "time_detail": null,
-    "is_time_fuzzy": false,
-    "location_name": "济川广场",
-    "address": "东莞市桥东大街1号",
-    "price_info": null,
-    "description": "老广情怀、异域风味老字号、夜市爆款等",
-    "confidence": 0.9,
-    "status": "upcoming",
-    "days_left": 6,
-    "days_to_start": 1,
-    "source_url": "https://dg.bendibao.com/xiuxian/2026129/184022.shtm",
     "source_count": 1,
     "source_names": [
       "东莞·周末活动"
@@ -128,8 +128,8 @@
     "description": "无人机足球／车辆模型／航海模型科技竞技比赛",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 4,
-    "days_to_start": 3,
+    "days_left": 3,
+    "days_to_start": 2,
     "source_url": "https://dg.bendibao.com/xiuxian/20261210/184031.shtm",
     "source_count": 1,
     "source_names": [
@@ -156,8 +156,8 @@
     "description": "在松山湖南湖湾元旦清晨的湖光绿意里用奔跑开启2027！",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 3,
-    "days_to_start": 3,
+    "days_left": 2,
+    "days_to_start": 2,
     "source_url": "https://dg.bendibao.com/xiuxian/20251212/180607.shtm",
     "source_count": 1,
     "source_names": [
@@ -184,8 +184,8 @@
     "description": "各式年桔、高档盆花、春联福字、新年节庆好物一站式配齐。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 38,
-    "days_to_start": 7,
+    "days_left": 37,
+    "days_to_start": 6,
     "source_url": "https://dg.bendibao.com/xiuxian/20261211/184049.shtm",
     "source_count": 1,
     "source_names": [
@@ -212,8 +212,8 @@
     "description": "整条花街铺成年味，本土小吃和各地风味、逛吃之间就是过年。",
     "confidence": 0.9,
     "status": "upcoming",
-    "days_left": 38,
-    "days_to_start": 30,
+    "days_left": 37,
+    "days_to_start": 29,
     "source_url": "https://dg.bendibao.com/xiuxian/20241029/174566.shtm",
     "source_count": 1,
     "source_names": [
